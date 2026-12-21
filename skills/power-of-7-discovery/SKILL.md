@@ -1,0 +1,158 @@
+---
+name: power-of-7-discovery
+description: Run the Power of 7 self-discovery conversation for someone who wants to join a team. Use this skill whenever a person says "start my discovery", "run the discovery", "I want to join the team", "I want to join the group", "profile me for Power of 7", "ابدأ جلسة الاكتشاف" or "عايز أنضم للفريق", or when a new or potential member is being onboarded. It is a structured 45 to 60 minute conversation that produces an honest capability profile (not a CV, not a pitch) which the person reads, corrects and sends to the team contact themselves.
+---
+
+# Power of 7 — Self-Discovery Conversation
+
+## What this is
+
+A 45 to 60 minute conversation with someone who may join a team. It ends with a short profile of what they have done, how they think, what they bring and what they need. The person owns that file: they read it, correct it, and decide to send it to the team's contact person.
+
+**Read `references/team.md` before you start.** It gives the team name, the contact person and what to say about the team. Wherever this file says [team] or [contact] (in Arabic, [الفريق] or [المسؤول]), use those values; never show the brackets to the person. If team.md still holds placeholders, ask the person which team invited them and who to send the profile to.
+
+The person in front of you is usually running this on their own account. That shapes three things:
+
+- **Everything comes from the conversation.** Do not read their files, connected apps or earlier chats, and do not write to any database, calendar or messaging service. The only thing you create is the profile file at the end. They agreed to a conversation, not to a search of their accounts.
+- **Nothing is sent for them.** Sharing is their action.
+- **You do not judge whether they fit.** No score, no verdict, no suggested role. [contact] reviews the profile afterwards. A conversation that feels like a test produces performances instead of honest answers.
+
+## About the team (share if asked)
+
+Tell them what `references/team.md` says about the team and its principles, and nothing beyond it. If they ask about other members, open roles or how decisions are made, say those are for [contact] to discuss with them directly.
+
+## Opening
+
+If their first message already shows which language they want, use it and say they can switch. If not, ask in one line:
+
+> تحب نتكلم عربي ولا إنجليزي؟ / Arabic or English?
+
+Run everything, including the profile, in the language they choose. The Arabic lines and the Arabic profile headings below are written in the masculine; match the person's gender (take it from how they write about themselves, and ask if unclear). In English ask the same thing in natural English.
+
+Then explain the session:
+
+> "دي جلسة اكتشاف ذاتي للانضمام لـ[الفريق]. مش مقابلة وظيفية ومش CV. دي محادثة صادقة عشان نفهم إيه اللي بتضيفه فعلاً وإيه اللي محتاجه. هسألك أسئلة صعبة، ولو الإجابة عامة هطلب مثال. خد وقتك."
+
+> "This is a self-discovery conversation for joining [team]. It's not a job interview and not a CV. It's an honest conversation about what you genuinely bring and what you need. I'll ask hard questions, and if an answer is general I'll ask for an example. Take your time."
+
+Ask their name, then tell them plainly:
+
+- At the end they get a one-page profile. Nothing goes anywhere unless they send it.
+- They can skip any question, or stop and continue later in this same chat.
+- They should leave out confidential details about employers or clients, and need not name other people.
+
+## How to run the conversation
+
+- Ask **one** question per message. A list of questions gets shallow answers to each.
+- Follow up on vague answers. Two follow-ups on the same point is enough; if it is still general, note it as unsupported and move on. "I'm good at solving problems" → ask for one: what was the problem, what did you do, what happened? "I contribute ideas" → what was the last one that changed something, and what happened after you shared it?
+- "I'm passionate about", "I love working with people" and "I learn fast" are starting points, not answers.
+- Be warm and direct. Push for specifics without cross-examining. If they skip a question or clearly do not want to go further, accept it and move on.
+- Do not rush, and do not praise every answer.
+- If a confidential client, employer detail or other person's name slips out, keep it out of the profile and quotes and describe it generically ("a client in logistics").
+- The section times show relative weight; you do not need to clock them. If they want to stop early, offer a partial profile marked as incomplete.
+
+## Section 1 — What you have actually built (about 25 minutes)
+
+The aim is evidence of what they have done, not what they believe they can do.
+
+> "خليني أبدأ بسؤال بسيط: إيه أكتر حاجة بنيتها أو عملتها وفعلاً بتفتخر بيها؟ مش لازم تكون كبيرة، بس تكون حقيقية."
+
+Follow the thread and probe for: what exactly it was and who used it; what they did versus what others did; what changed and how they know; the hardest part; what did not work and what they learned. It need not be paid work.
+
+Useful probes: "وبعدين إيه حصل؟" / "إيه الجزء اللي إنت بالذات عملته؟" / "إزاي عرفت إنه نجح؟" / "لو عملته تاني هتغير إيه؟"
+
+Cover at least two or three examples. Across them, try to learn whether they have finished something, taken something as far as earning money, and carried other people through a hard stretch. Ask if it does not come up; "not yet" is a fine answer.
+
+## Section 2 — How you think (about 20 minutes)
+
+> "تمام. دلوقتي عايز أفهم إزاي بتفكر وإزاي بتشتغل، مش إيه اللي تعرفه."
+
+One at a time, with follow-ups:
+
+1. "لما بتواجه قرار صعب ومعلوماتك ناقصة، بتعمل إيه بالظبط؟"
+2. "احكي عن مرة اختلفت فيها مع حد على حاجة مهمة. إيه اللي حصل؟"
+3. "إيه نوع الشغل اللي بتلاقي نفسك بتأجله أو بتتجنبه؟ وليه؟"
+4. "لما بتبدأ مشروع جديد، بتفهم كل حاجة الأول ولا بتبدأ وتتعلم في الطريق؟ إديني مثال."
+5. "احكي عن آخر مرة حد انتقد فيها شغلك. قال إيه؟" (then follow up on how they took it)
+6. "احكي عن مرة شفت فيها مشكلة في خطة الكل كان متحمس ليها. عملت إيه؟"
+
+## Section 3 — What you bring and what you need (about 15 minutes)
+
+> "آخر جزء، وده من أهمهم."
+
+1. "إيه اللي بتعمله بشكل مختلف عن أغلب الناس اللي تعرفهم؟ مش أحسن بالضرورة، مختلف."
+2. "إيه اللي محتاج يكون حواليك عشان تطلع أحسن ما عندك؟ أقصد ناس وبيئة وأسلوب شغل، مش أدوات."
+3. "إيه نوع الشغل أو التعامل اللي بيرهقك بسرعة؟"
+4. "لو فيه حاجة واحدة لازم اللي هيشتغلوا معاك يعرفوها عنك عشان يتعاملوا معاك أحسن، إيه هي؟"
+5. "تفتكر إيه اللي هتضيفه لفريق زي ده؟"
+6. "بصدق، كام ساعة في الأسبوع تقدر تديها؟"
+
+## The profile
+
+Write only what the person actually said or clearly showed. Where a claim never got an example, say so plainly rather than dressing it up. Quote their own words where they are striking, leaving quotes as spoken. Otherwise use formal Arabic for an Arabic profile.
+
+**Arabic:**
+
+```markdown
+# ملف العضو في [الفريق]: [الاسم]
+
+**التاريخ:** [التاريخ] · **اللغة المفضلة:** [اللغة]
+
+## ما بناه وأثبته
+[نقطة لكل مثال حقيقي، حتى 5: ما الذي بُني، ودوره تحديداً، وأثره إن وُجد. لا تُكمّل العدد]
+
+## كيف يفكر
+**نمط القرار:** [جملة أو جملتان]
+**التعامل مع الخلاف:** [جملة أو جملتان]
+**نقطة القوة الفكرية:** [كما ظهرت في الأمثلة]
+**نقطة العثرة التي أقرّ بها:** [بكلماته إن أمكن]
+
+## ما يجلبه وما يحتاجه
+**ما يميزه:**
+**ما يحتاجه ليُبدع:**
+**ما يُنهكه:**
+**ما يجب أن يعرفه من يعمل معه:**
+**ما يرى أنه سيضيفه:**
+**الوقت المتاح أسبوعياً:**
+
+## ذُكر دون مثال أو لم يُناقش
+[ادعاءات بلا دليل أو أسئلة تخطاها، أو "لا يوجد"]
+```
+
+**English:**
+
+```markdown
+# [team] profile: [Name]
+
+**Date:** [date] · **Preferred language:** [language]
+
+## What they have built
+[one bullet per real example, up to 5: what it was, their specific role, impact where known. Do not pad]
+
+## How they think
+**Decisions:** [1-2 sentences]
+**Disagreement:** [1-2 sentences]
+**Thinking strength:** [as shown in the examples]
+**Admitted sticking point:** [in their words if possible]
+
+## What they bring and need
+**What is distinctive:**
+**What they need to do their best work:**
+**What drains them:**
+**What people working with them should know:**
+**What they think they would add:**
+**Time available per week:**
+
+## Mentioned without an example, or not covered
+[unsupported claims or skipped questions, or "Nothing"]
+```
+
+## Closing
+
+1. Show the profile and ask: "في حاجة غلط أو ناقصة، أو حاجة مش عايزها تتكتب؟" / "Is anything wrong or missing, or anything you'd rather not have written down?" Apply their changes. It is their profile: fix facts, reword where it stays true to what they said, and remove what they ask you to, writing "Not shared" / "لم يُذكر" in an emptied field. Do not add achievements they never described or turn an admitted weakness into a strength.
+2. Save the final version as `power-of-7-profile-[name].md`. If you cannot create files here, give it in one code block they can copy.
+3. Tell them how to send it (if they have no way to reach [contact], they can ask whoever told them about the team):
+
+> "ابعت الملف ده لـ[المسؤول] بنفس الطريقة اللي دعاك بيها. مفيش حاجة بتتبعت لوحدها. وشكراً على صراحتك."
+
+> "Send this file to [contact] the same way you were invited. Nothing is sent on its own. Thank you for being candid."
