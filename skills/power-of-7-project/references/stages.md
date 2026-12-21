@@ -1,0 +1,50 @@
+# The five stages
+
+Each stage has three checks. A team may reword a check for a particular idea, but should agree the new wording before collecting evidence, not after.
+
+## 1. Idea: whose problem is this?
+
+**Lead:** whoever knows the problem best.
+**Typical tasks:** describe the problem and who has it; find how they cope today; list the riskiest assumptions.
+**Checks:**
+- A specific kind of person or business with the problem is named.
+- At least one real instance of the problem is described.
+- The assumption most likely to sink the idea is written down.
+
+## 2. Validation: will anyone pay?
+
+**Lead:** someone who is good at talking to potential customers.
+**Typical tasks:** talk to people who have the problem; make a simple offer with a price; record what they did, not only what they said.
+**Checks:**
+- Conversations with several people who have the problem are summarised (agree the number first).
+- Someone has paid, pre-ordered or committed in writing.
+- Ownership and revenue sharing are agreed in writing.
+
+## 3. Build: what is the smallest version that solves it?
+
+**Lead:** whoever can make or deliver it.
+**Typical tasks:** decide what is left out; make the smallest usable version; watch someone use it. For a service, nothing may need building: the smallest version is delivering it once, by hand.
+**Checks:**
+- A real potential customer has used it.
+- It solves the problem named in stage 1.
+- What it costs to deliver to one customer is estimated.
+
+## 4. First revenue: can we sell it?
+
+**Lead:** someone who can sell.
+**Typical tasks:** set a price; approach customers; deliver; collect payment.
+**Checks:**
+- A customer has paid.
+- What was promised was delivered.
+- The team knows where that customer came from.
+
+## 5. Repeat: can it keep happening?
+
+**Lead:** an organiser who runs operations.
+**Typical tasks:** write down how selling and delivery work; track money in and out; remove steps that depend on one person.
+**Checks:**
+- Customers have paid in more than one period.
+- Income covers the running costs.
+- Someone other than the lead can run a normal week.
+
+Legal registration, tax and contracts depend on the country. Raise them when money is about to change hands, and point to a professional.

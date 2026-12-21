@@ -4,16 +4,33 @@ A Claude skill that runs a 45 to 60 minute self-discovery conversation with some
 
 It is a conversation, not an assessment: the candidate gets no score or verdict, and nothing is sent unless they send it.
 
+| Skill | For | What it does |
+|---|---|---|
+| `power-of-7-discovery` | Candidates | The conversation, with a progress line, ending in a profile |
+| `power-of-7-member` | Accepted members | Records profiles, contributions and session decisions; optionally deepens a profile from the member's own history, with approval of every line |
+| `power-of-7-project` | Accepted members | Takes an idea through five stages to revenue, with a lead, helpers and a challenger at each, and evidence checks between stages |
+
+The [documentation protocol](skills/power-of-7-member/references/protocol.md) says what is recorded, by whom and where.
+
 ## Set up for your team
 
-1. Copy `skills/power-of-7-discovery/references/team.md` to a file outside this repo, or to `team.local.md`, and fill it in.
-2. Build the skill with your settings:
+1. Copy `team.md` to a file outside this repo, or to `team.local.md`, and fill it in.
+2. Build the skills with your settings:
 
    ```
    python package.py team.local.md
    ```
 
-3. Upload `dist/power-of-7-discovery.skill` wherever you manage your skills in Claude, and give the same file to candidates.
+3. Upload the files in `dist/` wherever you manage your skills in Claude. Give candidates `power-of-7-discovery.skill`, and give `power-of-7-member.skill` and `power-of-7-project.skill` to people you accept.
+
+## Shared space (optional)
+
+Without one, members pass files to the contact by hand. To have one:
+
+- **GitHub (recommended):** create a new **private** repository with the folders `members/`, `contributions/`, `sessions/` and `projects/` (put a short `README.md` in each, because Git does not keep empty folders), add members as collaborators, and put its address in your team settings.
+- **Drive:** create the same folders, share them with named people only, and put the link in your team settings.
+
+Never keep profiles in this repository or a fork of it: it is public.
 
 ## Reviewing profiles
 
@@ -21,7 +38,7 @@ Fill in a private copy of `review-guide-template.md` with your members and open 
 
 ## What candidates can see
 
-Everything inside the `.skill` file, including your team settings. Keep member details and selection criteria in your private review guide.
+Everything inside the discovery `.skill` file, including your team settings and the shared space address. Access to the shared space itself is what keeps it private. Keep member details and selection criteria in your private review guide.
 
 ## License
 

@@ -1,6 +1,6 @@
 # Team settings
 
-Fill this in before you share the skill. Candidates can read everything here, so keep member names, open roles and private criteria out.
+Fill this in before you share the skill. Candidates can read everything here, including the shared space address, so keep member names, open roles and private criteria out.
 
 - **Team name (English):** [your team name]
 - **Team name (Arabic):** [اسم الفريق]
@@ -18,3 +18,12 @@ Fill this in before you share the skill. Candidates can read everything here, so
 3. Build together, not in parallel.
 4. Trust is earned through contribution, not through age or seniority.
 5. Context compounds: the longer the team works together, the more it can do.
+
+## Shared space (optional)
+
+Where accepted members' profiles, contributions and session records are kept. Leave the type as `none` to pass files by hand.
+
+- **Type:** none   (`none`, `github` or `drive`; GitHub is recommended)
+- **Location:** [private repository address, or Drive folder link]
+
+The shared space must be private. Never use a public repository (including a fork of this one) or a link that anyone can open. Give access to named people only.
