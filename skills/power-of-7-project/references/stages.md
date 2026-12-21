@@ -14,6 +14,8 @@ Arabic terms, also used on the team page: الفكرة، التحقق، البن
 | 4. First revenue | The price, how to reach the next customer, what was promised | A decision record for the price | The same |
 | 5. Repeat | What depends on one person, what to stop doing | 7-running | The same |
 
+A stage is left only through its gate (`gates.md`): three checks with evidence, and the documents in this table. Inviting someone needs the first five pages as a first view, even in stage 1.
+
 Show this once when an idea is created, in their words and only as far as the current stage and the next. After that the team page shows it: the checks, the documents needed now and what is being discussed. The idea record is the only document needed from the first day; the others wait until their stage. The ownership agreement is talked through in the first week after a second person starts on the idea, whatever the stage, and must be in writing before stage 2 is passed; a one-person idea needs none.
 
 **How an idea is discussed,** at any stage: one question → each person's own view first → someone challenges it → connect it to what others know → the cheapest test that would settle it, with an owner and a date → what became of it, in "Who thought of what". `study.md` has the details. When people disagree, write down both views and the test that would decide between them; only what is hard to undo becomes a decision record.
@@ -34,7 +36,7 @@ Show this once when an idea is created, in their words and only as far as the cu
 **Checks:**
 - Conversations with several people who have the problem are summarised (agree the number first).
 - Someone has paid, pre-ordered or committed in writing.
-- Ownership and revenue sharing are agreed in writing.
+- Ownership and revenue sharing are agreed in writing. While one person works on the idea, this is met, with "one person" as the evidence; when a second person starts, it is open again until the agreement is written.
 
 ## 3. Build: what is the smallest version that solves it?
 

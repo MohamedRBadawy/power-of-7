@@ -63,6 +63,8 @@
   var T = ar ? {
     map:'صفحة الفريق', updated:'آخر تحديث', by:'بواسطة', empty:'لا توجد معلومات بعد. افتح محادثة في Claude واكتب: ابدأ Power of 7', placeAt:{computer:'هذه الصفحة على جهازك فقط، ولا يراها أحد غيرك إلا إذا شاركتها.', team:'صفحة الفريق: فيها فقط ما وافق كل عضو على مشاركته.'},
     path:['اسم الفريق','أول ملف شخصي','أول فكرة','مستودع الفريق الخاص','عضو ثانٍ','اتفاق الملكية','أول عميل دفع أو التزم'], pathOf:function(a, b){ return 'ما اكتمل: ' + a + ' من ' + b; },
+    gates:'البوابات', gateOpen:'مفتوحة', gateShut:'مغلقة', readyOf:function(a, b){ return 'جاهز ' + a + ' من ' + b; }, inviteGate:'دعوة شخص جديد', aboutYou:'عنك', aboutIdea:'عن الفكرة', stageGate:function(a, b){ return 'من ' + a + ' إلى ' + b; }, openedBy:'فُتحت بقرار مكتوب', gateHelp:'تُفتح البوابة عندما يُكتب كل ما فيها. التحدث إلى أصحاب المشكلة لا ينتظر أي بوابة.', price:'قرار السعر', fromWho:'من يدعوك', known:'ما نعرفه حتى الآن', inviteNeed:'احتياج الفكرة الذي سيغطيه، وأول مهمة وساعاتها',
+    you:['ما أنجزته ويمكن التحقق منه','لماذا هذه المشكلة ولماذا أنا','ما أقدّمه','ما سيحصل عليه الشخص','هل العمل مدفوع','ما لا أستطيعه وأحتاجه فيه'],
     detail:'كل فكرة خطوة بخطوة', problem:'المشكلة', risk:'الافتراض الأخطر', pass:'لتجتاز الفكرة هذه المرحلة', rest:'كل المراحل وشروطها', docs:'المستندات', talk:'قيد النقاش', record:'سجل الفكرة', own:'اتفاق الملكية', needNow:'مطلوب الآن', byStage:function(n){ return 'لاحقاً، في المرحلة ' + n; }, join:'الانضمام إلى الفريق', joinSteps:['ملف مختصر','القبول','الدخول إلى المستودع وتثبيت المهارات','مشاركة الملف','الأسبوع الأول: رسالة أسبوعية، ودور أو مهمة'], nextStep:'الخطوة التالية',
     tests:[['تحديد من يعاني المشكلة','وصف حالة حقيقية واحدة على الأقل','كتابة الافتراض الأخطر'],['تلخيص محادثات مع أشخاص لديهم المشكلة','شخص دفع أو طلب مسبقاً أو التزم كتابةً','اتفاق مكتوب على الملكية والإيراد'],['عميل محتمل حقيقي استخدمها','تحل المشكلة المحددة في المرحلة 1','تقدير تكلفة خدمة عميل واحد'],['عميل دفع السعر المتفق عليه','تسليم ما وُعد به','معرفة من أين جاء العميل'],['عملاء دفعوا في أكثر من فترة','الدخل يغطي تكاليف التشغيل','شخص غير القائد يستطيع إدارة أسبوع عادي']],
     questions:'أسئلة تنتظر إجابة', everyone:'الفريق كله', answerHow:'للإجابة: أرفق هذه الصفحة في محادثة جديدة مع Claude واكتب إجابتك.',
@@ -84,6 +86,8 @@
   } : {
     map:'Team page', updated:'Updated', by:'by', empty:'Nothing here yet. Open a chat in Claude and write: Start Power of 7', placeAt:{computer:'This page is only on your computer. Nobody else sees it unless you share it.', team:'The team\'s page: it holds only what each member agreed to share.'},
     path:['Team name','First profile','First idea','Private team repository','A second member','Ownership agreement','First customer who paid or committed'], pathOf:function(a, b){ return a + ' of ' + b + ' in place'; },
+    gates:'Gates', gateOpen:'Open', gateShut:'Closed', readyOf:function(a, b){ return a + ' of ' + b + ' ready'; }, inviteGate:'Invite someone new', aboutYou:'About you', aboutIdea:'About the idea', stageGate:function(a, b){ return 'From ' + a + ' to ' + b; }, openedBy:'opened by a written decision', gateHelp:'A gate opens when everything in it is written down. Talking to people who have the problem never waits for a gate.', price:'Decision on the price', fromWho:'Who is inviting you', known:'What we know so far', inviteNeed:'The need they would cover, their first task and its hours',
+    you:['What I have done that can be checked','Why this problem, and why me','What I put in','What they would get','Paid or not','What I cannot do, and need them for'],
     detail:'Each idea, step by step', problem:'Problem', risk:'Riskiest assumption', pass:'To pass this stage', rest:'All stages and their checks', docs:'Documents', talk:'Being discussed', record:'Idea record', own:'Ownership agreement', needNow:'needed now', byStage:function(n){ return 'later, in stage ' + n; }, join:'Joining the team', joinSteps:['Short profile','Accepted','Access and skills','Profile shared','First week: one weekly message, and a role or a task'], nextStep:'next step',
     tests:[['Who has the problem is named','One real case is described','The riskiest assumption is written down'],['Talks with people who have the problem are summarised','Someone paid, pre-ordered or committed in writing','Ownership and revenue are agreed in writing'],['A real potential customer has used it','It solves the problem from stage 1','The cost of serving one customer is estimated'],['A customer paid the agreed price','What was promised was delivered','The team knows where that customer came from'],['Customers paid in more than one period','Income covers the running costs','Someone other than the lead can run a normal week']],
     questions:'Questions to answer', everyone:'The whole team', answerHow:'To answer: attach this page to a new chat with Claude and write your answer.',
@@ -278,6 +282,7 @@
   function docs(p){
     var due = [1, 1, 2, 2, 3, 3, 5], list = [[T.record, 1, !p.draft, '', p.link]];
     T.pages.forEach(function(x, i){ var g = (p.pages || {})[String(i + 1)]; list.push([x, due[i], !!g, g ? [T.sure[g.sure], g.answer, g.by ? name(g.by) : ''].filter(Boolean).join(' · ') : '', g && g.link]); });
+    if (p.stage >= 4) list.push([T.price, 4, !!p.priceDecided, '', '']);
     if (team2(p)) list.push([T.own, 2, !!p.ownershipAgreed, '', '']);
     list.sort(function(x, y){ return x[1] - y[1]; });
     return el('ul', {'class':'plain'}, list.map(function(d){
@@ -285,6 +290,34 @@
       return el('li', {'class':d[2] ? '' : now ? 'warn' : 'muted'}, [d[2] ? '✓ ' : now ? '⚠ ' : '○ ', open_(d[0], d[4]), d[2] ? (d[3] ? ': ' + d[3] : '') : ' · ' + (now ? T.needNow : T.byStage(d[1]))]);
     }));
   }
+  /* 1a. gates: what must be written before a step. Worked out from the data, so it is never out of step with it */
+  function stageItems(p, s){
+    var list = T.tests[s - 1].map(function(words, i){ var k = s + '.' + (i + 1); return [(p.checkWords || {})[k] || words, met(p, k)]; });
+    function pageItem(n){ list.push([T.docs + ': ' + T.pages[n - 1], !!(p.pages || {})[String(n)]]); }
+    ({1:[1, 2], 2:[3, 4], 3:[5, 6], 4:[], 5:[7]})[s].forEach(pageItem);
+    if (s === 2 && team2(p) && !p.ownershipAgreed) list.push([T.own, false]);
+    if (s === 4) list.push([T.price, !!p.priceDecided]);
+    return list;
+  }
+  function inviteItems(p){
+    var ready = (D.about || {}).ready || [];
+    return [T.you.map(function(words, i){ return [words, ready.indexOf(String(i + 1)) >= 0]; }),
+      [[T.record, !p.draft]].concat(T.tests[0].map(function(words, i){ return [words, met(p, '1.' + (i + 1))]; }),
+        [1,2,3,4,5].map(function(n){ return [T.pages[n - 1], !!(p.pages || {})[String(n)]]; }), [[T.inviteNeed, !!p.invite]])];
+  }
+  function ticks(items){ return el('ul', {'class':'plain'}, items.map(function(x){ return el('li', {'class':x[1] ? '' : 'muted'}, (x[1] ? '✓ ' : '○ ') + x[0]); })); }
+  function gate(title, groups, note){
+    var all = [].concat.apply([], groups.map(function(g){ return g[1]; })), n = count(all, function(x){ return x[1]; }), open = n === all.length || !!note;
+    return el('details', open ? {'class':'idea small'} : {'class':'idea small', open:''}, [
+      el('summary', {}, [el('strong', {'class':open ? '' : 'warn'}, (open ? '✓ ' : '🔒 ') + title + ' · ' + (open ? T.gateOpen : T.gateShut)), ' · ' + T.readyOf(n, all.length) + (note ? ' · ' + T.openedBy + ': ' + note : '')]),
+      el('div', {'class':'cards'}, groups.map(function(g){ return el('div', {}, [g[0] ? el('h4', {}, g[0]) : '', ticks(g[1])]); }))]);
+  }
+  if (!guest && act.length) add('gates', T.gates, [el('p', {'class':'muted small'}, T.gateHelp)].concat(act.map(function(p){
+    var i = inviteItems(p), kids = [act.length > 1 ? el('h3', {}, p.name) : '', gate(T.inviteGate, [[T.aboutYou, i[0]], [T.aboutIdea, i[1]]], '')];
+    if (p.stage < 5) kids.push(gate(T.stageGate(T.stages[p.stage - 1], T.stages[p.stage]), [['', stageItems(p, p.stage)]], (p.opened || {})[String(p.stage)]));
+    return el('div', {}, kids);
+  })));
+
   if (!guest && live.length) add('detail', T.detail, live.map(function(p){
     var talk = (D.thoughts || []).filter(function(t){ return t.idea === p.name && (t.state === 'new' || t.state === 'testing'); }).map(function(t){ return t.what + ' · ' + (t.by || []).map(name).join(ar ? '، ' : ', ') + ' · ' + T.state[t.state]; })
       .concat((D.questions || []).filter(function(q){ return q.idea === p.name; }).map(function(q){ return q.ask + (q.who ? ' · ' + name(q.who) : ''); }));
@@ -292,7 +325,7 @@
       p.status !== 'active' ? el('div', {'class':'warn small'}, T[p.status] || p.status) : '',
       el('div', {'class':'path small'}, T.stages.map(function(s, i){
         var n = i + 1, all = [1,2,3].every(function(c){ return met(p, n + '.' + c); }), here = p.stage === n;
-        return el('span', {'class':here ? 'here' : n < p.stage ? '' : 'muted'}, (all ? '✓ ' : here ? '● ' : n < p.stage && p.checks ? '⚠ ' : n < p.stage ? '· ' : '○ ') + n + '. ' + s);
+        return el('span', {'class':here ? 'here' : n < p.stage ? '' : 'muted'}, (all ? '✓ ' : here ? '● ' : n < p.stage && p.checks ? '⚠ ' : n < p.stage ? '· ' : '🔒 ') + n + '. ' + s);
       })),
       el('div', {'class':'muted small'}, T.checks(checksOf(p))),
       p.problem ? el('div', {}, T.problem + ': ' + p.problem) : '', p.risk ? el('div', {}, T.risk + ': ' + p.risk) : '', p.next ? el('div', {}, T.next + ': ' + p.next) : '',
@@ -469,6 +502,13 @@
   if (guest) {
     var g = [];
     if (guest.why) g.push(el('p', {}, el('strong', {}, guest.why)));
+    var from = guest.from;
+    if (from && (from.about || []).length) add('from', T.fromWho + (from.name ? ': ' + from.name : ''), el('dl', {}, [].concat.apply([], from.about.map(function(x){ return [el('dt', {}, x[0]), el('dd', {}, x[1])]; }))));
+    projects.forEach(function(p, i){
+      var keys = Object.keys(p.pages || {}).sort();
+      if (keys.length) add('known' + (i || ''), T.known + (projects.length > 1 ? ': ' + p.name : ''), el('dl', {}, [].concat.apply([], keys.map(function(k){
+        var x = p.pages[k]; return [el('dt', {}, T.pages[k - 1]), el('dd', {}, [x.answer || '', x.sure ? el('span', {'class':'muted small'}, ' · ' + T.sure[x.sure]) : ''])]; }))));
+    });
     if ((guest.know || []).length) g.push(el('h3', {}, T.know), list(guest.know));
     if (guest.task) g.push(el('h3', {}, T.firstTask), el('p', {}, guest.task));
     if ((guest.later || []).length) g.push(el('h3', {}, T.later), list(guest.later));
@@ -485,7 +525,7 @@
 
   /* 8. the team's order. Customers can move but not be hidden. */
   var L = D.layout || {}, hide = (L.hide || []).filter(function(k){ return k !== 'customers'; });
-  var usual = ['welcome','customers','move','questions','detail','join','strength','built','who','combine','ideas','thoughts','helpers','needs','cover','members','promises','decisions','ways'];
+  var usual = ['welcome','from','known','customers','move','questions','gates','detail','join','strength','built','who','combine','ideas','thoughts','helpers','needs','cover','members','promises','decisions','ways'];
   var nav = app.appendChild(el('nav', {'class':'small'}));
   (L.order || []).concat(usual, Object.keys(parts)).forEach(function(k){
     if (parts[k] && hide.indexOf(k) < 0) {

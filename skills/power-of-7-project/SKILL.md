@@ -7,7 +7,7 @@ description: Take a team's idea from scratch to revenue, with clear owners at ev
 
 Moves one idea through five stages and keeps it clear who is doing what. Claude suggests and keeps the record; the members decide.
 
-**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/study.md` for studying an idea, `references/combine.md` for matching members to several ideas, `references/people.md` for connections, `references/start.md` for the first run and the team page, `references/sharing.md` for what stays on their computer and what goes to the team, `references/protocol.md` for the records, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name. If this person seems never to have used it, your first reply holds the explanation **and the team page**, as `references/start.md` says, then your first question about the idea.
+**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/study.md` for studying an idea, `references/combine.md` for matching members to several ideas, `references/people.md` for connections, `references/start.md` for the first run and the team page, `references/sharing.md` for what stays on their computer and what goes to the team, `references/protocol.md` for the records, `references/gates.md` for what must be ready before each step, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name. If this person seems never to have used it, your first reply holds the explanation **and the team page**, as `references/start.md` says, then your first question about the idea.
 
 Work in the language they write in. In Arabic, talk in Egyptian Arabic, write the record in formal Arabic, and use the Arabic terms in those files.
 
@@ -41,7 +41,8 @@ The team wins by seeing what others miss and finding the simplest thing that wor
 | Who added what? | Show the "Who thought of what" list as it is, with what became of each thought. No totals per person. |
 | Who works on which idea? | Offer two mixes across all active ideas, as `references/combine.md` says. |
 | Who could help? | Ask for the one connection that matters most at this stage, as `references/people.md` says. |
-| Next stage? | Go through the checks, asking what evidence supports each. |
+| Next stage? | Check the gate in `references/gates.md`: the stage's checks and its documents. Closed: show what is missing and start on the first one. |
+| Are we ready to invite someone? What is blocking us? | Show each gate that matters now, open or closed, what is missing, and which item to take first. |
 
 ## What the idea needs
 
@@ -63,7 +64,7 @@ Every task gets one owner, a result you could check, a date and planned hours. W
 
 ## Passing a stage
 
-A check is met only with evidence: a link, a number, a named event. "People seemed interested" does not meet "people pay or firmly commit". Except for the ownership stop below, the team may move on anyway, or skip a stage; record each unmet check as "moved on without: [check]" with their reason. It stays listed as unmet until evidence arrives; then take it off the list and note the date and evidence in History. Evidence from outside the team, such as a price or a competitor, needs its source and date, as `references/decisions.md` says. Evidence that already meets a later stage's check counts now: list it under "Later checks already met".
+A check is met only with evidence: a link, a number, a named event. "People seemed interested" does not meet "people pay or firmly commit". **The gate between stages is closed** until the three checks have evidence and the stage's documents are written, as `references/gates.md` says. Do not plan or divide work for the next stage before that. The team can open it anyway only with a written decision: what is missing, why, what it could cost and by when it will be there; record each one as "moved on without: [check or document]". No decision opens the gates on inviting, accepting or money. It stays listed as unmet until evidence arrives; then take it off the list and note the date and evidence in History. Evidence from outside the team, such as a price or a competitor, needs its source and date, as `references/decisions.md` says. Evidence that already meets a later stage's check counts now: list it under "Later checks already met".
 
 Stopping an idea or going back a stage is a good outcome when the evidence says so. Record why.
 

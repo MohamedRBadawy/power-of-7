@@ -84,6 +84,26 @@ Where a step in a skill says something different, "How we work" wins, in every s
 **ما يراه الشخص الجديد:** الاسم / ما يقدمه / ما بناه / الملف كاملاً / لا شيء · **لا يظهر على الخريطة:** [سطور، أو "لا شيء"]
 ```
 
+Whoever invites people adds this section to their own profile, after "What they bring and need" (gate 1 in `gates.md`):
+
+```markdown
+## Why work with me
+**What I have done that you can check:** [one real example, and a link or who can confirm it]
+**Why this problem, and why me:**
+**What I put in:** [hours a week, until when, money or tools]
+**What you would get:**
+**Paid or not:** [now / later / never; whether ownership is agreed]
+**What I cannot do, and need you for:**
+
+## لماذا تعمل معي
+**ما أنجزته ويمكنك التحقق منه:** [مثال حقيقي واحد، ورابط أو من يؤكده]
+**لماذا هذه المشكلة، ولماذا أنا:**
+**ما أقدّمه:** [ساعات أسبوعياً، وحتى متى، ومال أو أدوات]
+**ما ستحصل عليه:**
+**هل العمل مدفوع:** [الآن / لاحقاً / لا؛ وهل اتُّفق على الملكية]
+**ما لا أستطيعه وأحتاجك فيه:**
+```
+
 "Newcomers may see" is each member's own choice, about themselves, and can change at any time. If it is missing, show nothing about them until they are asked. "Not on the map" keeps a line of the profile off the team map, on every update.
 
 **Weekly message:**

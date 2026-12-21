@@ -56,7 +56,7 @@ When you update the skills, replace both files. The page ends with its version, 
 
 | Step | What happens |
 |---|---|
-| 1. Short profile | They get a short message with a link to your join page, add one small skill, and answer five questions in about 10 minutes |
+| 1. Short profile | They get a short message, a page only for them about you and the idea, and a link to your join page. They add one small skill, and answer five questions in about 10 minutes |
 | 2. Accepted | They see their own page, often try one small task, and the team says yes |
 | 3. Access and skills | They get into the team repository and upload one file, `power-of-7.zip` |
 | 4. Profile shared | They choose which lines the team may read |
@@ -72,7 +72,13 @@ When you update the skills, replace both files. The page ends with its version, 
 | 4. First revenue | The price, the next customer, what was promised | The decision on the price |
 | 5. Repeat | What depends on one person | A normal week |
 
-Each document is about one page, and none is needed before its stage. Each stage has [three checks](skills/power-of-7-project/references/stages.md) that need evidence. A discussion always goes the same way: your own view first, someone challenges it, then the cheapest test that would settle it. The team page shows, for each idea, where it stands, which checks have evidence, what still has to be written and what is being discussed.
+Each document is about one page. None is needed before its stage, except that inviting someone needs the first five as a first view. Each stage has [three checks](skills/power-of-7-project/references/stages.md) that need evidence. A discussion always goes the same way: your own view first, someone challenges it, then the cheapest test that would settle it. The team page shows, for each idea, where it stands, which checks have evidence, what still has to be written and what is being discussed.
+
+## Gates
+
+A gate stays closed until what it asks for is written down, and Claude does not work past it. [The full list](skills/power-of-7-member/references/gates.md) has four: inviting, accepting, moving to the next stage, and taking money. The team can open a stage gate early with a written decision: what is missing, why, what it could cost, and by when it will be there. The other three cannot be opened that way. Under "How we work" a team can add its own items to any gate.
+
+Claude keeps to the gates in its own work. It cannot stop someone from sending a message or giving access by hand.
 
 ## Starting another team
 

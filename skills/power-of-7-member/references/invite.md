@@ -1,36 +1,47 @@
 # Inviting someone
 
-Three things, all sent by the contact, never by you: a **short message**, the public **join page** it links to, and, once someone is accepted, a **start page**. Write each in the language of the person who gets it, and match how that person is addressed (in Arabic, feminine for a woman).
+Four things, all sent by the contact, never by you: a **short message**, the person's **own page** with the full view of who invites them and of the idea, the public **join page** the message links to, and, once someone is accepted, a **start page**. Write each in the language of the person who gets it, and match how that person is addressed (in Arabic, feminine for a woman).
 
 ## Before you write it
 
-1. **The team repository first.** If the team has none, explain it and offer to make it, as `sharing.md` says, even if they said "later" before. They may still go on without it: the invitation does not need it, but accepting someone does.
+0. **Gate 1 is open** (`gates.md`). If it is not, stop here and work on what is missing.
+1. **The team repository,** only once the gate is open. If the team has none, offer to make it, as `sharing.md` says, even if they said "later" before; if it was explained already, one line is enough. They may still go on without it: the invitation does not need it, but accepting someone does.
 2. **The join page.** If `team.md` has no "Join page", make it with them now (below). It takes about five minutes, once per team.
-3. **Why this person.** Look at what the idea needs and what nobody covers. Then ask the contact, one question at a time: "What did you see them do?", "What would you want them to do first?" and "May the message say what the problem is, in one line, or nothing about it?" If the answer would fit anyone ("smart", "hard-working"), ask once for an example. Use only what the contact says: never add praise or a skill you were not told about. If nothing links the person to a need, say so, and suggest asking them for one small thing instead (`people.md`).
+3. **Why this person.** Look at what the idea needs and what nobody covers. Then ask the contact, one question at a time: "What did you see them do?" and "May the message say what the problem is, in one line, or nothing about it?" What they would do first is already written, as item 16 of the gate: use it, do not ask again. If the answer would fit anyone ("smart", "hard-working"), ask once for an example. Use only what the contact says: never add praise or a skill you were not told about. If nothing links the person to a need, say so, and suggest asking them for one small thing instead (`people.md`).
+
+## Their own page
+
+What convinces a skilled person is seeing who asks, what is really known and what is not. So make `for-[name].html` before the message, as `people.md` and `data.md` say, from what gate 1 asked for: the six lines about the inviter, what the five study pages say with how sure each one is, what has been built, the need this person covers, the first task and its hours, and the plain answers on pay, ownership and customers. Weak points stay on it, said plainly: they are what makes the rest believable.
+
+Go through every line with the contact and wait for a yes; anyone else working on the idea must agree to what it says about the idea. If the idea could be copied from it, say so: they can leave out the solution, or send the page only after the first talk. It is a private file for one person: never on the join page or at any public address.
 
 ## The message
 
-Under 100 words, one per person: a different person gets a different reason, never the same text with another name. It says why them, what Power of 7 is and how to start, and ends with the link. It holds no other names, no address of the team repository, and nothing about the idea beyond what the contact chooses to say in the reason.
+Under 110 words, one per person: a different person gets a different reason, never the same text with another name. It says why them, what Power of 7 is and how to start, and ends with the link. It holds no other names, no address of the team repository, and nothing about the idea beyond what the contact chooses to say in the reason; the rest is on their own page, sent as a file with it. Leave out the line about the file if it is not sent.
 
 > Hi [name], I'm building a small team and thought of you, because [what I saw you do]. That is what we need for [what they would do first].
 >
-> We use Power of 7: two or three people take one real problem to a first paying customer in 30 days, with Claude helping us keep track.
+> The attached page is only for you: who I am, what you would get, and what we know and don't know yet. Open it in your browser.
 >
-> To start, follow the steps on this page, about 10 minutes. I see nothing unless you send it, and "no" is a fine answer.
+> We use Power of 7: two or three people take one real problem to a first paying customer in 30 days.
+>
+> If it interests you, follow the steps here, about 10 minutes. I see nothing unless you send it, and "no" is a fine answer.
 >
 > [inviter]
 > [join page]
 
 > أهلاً [الاسم]، بكوّن فريق صغير وفكرت فيك، عشان [حاجة شفتك بتعملها]. وده اللي محتاجينه في [أول حاجة هيعملها].
 >
-> بنشتغل بطريقة اسمها Power of 7: اتنين أو تلاتة ياخدوا مشكلة حقيقية واحدة لحد أول عميل يدفع، في 30 يوم، وبيساعدنا Claude نتابع.
+> الصفحة المرفقة ليك إنت بس: أنا مين، وهتستفيد إيه، وإيه اللي نعرفه وإيه اللي لسه منعرفوش. افتحها في المتصفح.
 >
-> عشان تبدأ، امشي على الخطوات اللي في الصفحة دي، حوالي 10 دقايق. مش هشوف حاجة إلا لو بعتهالي، و«لأ» إجابة عادية جداً.
+> بنشتغل بطريقة اسمها Power of 7: اتنين أو تلاتة ياخدوا مشكلة حقيقية واحدة لحد أول عميل يدفع، في 30 يوم.
+>
+> لو الموضوع يهمك، امشي على الخطوات اللي هنا، حوالي 10 دقايق. مش هشوف حاجة إلا لو بعتهالي، و«لأ» إجابة عادية جداً.
 >
 > [اسم صاحب الدعوة]
 > [صفحة الانضمام]
 
-Show it, let them change it, and give it as text to copy. Do not send it for them. Then offer to prepare the next step: what they may see once their profile arrives (`people.md`).
+Show it, let them change it, and give it as text to copy. Do not send it for them. When their profile arrives, gate 2 says what comes before accepting them.
 
 ## The join page
 

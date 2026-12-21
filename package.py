@@ -26,7 +26,7 @@ DISCOVERY = "power-of-7-discovery"
 # One copy of the first-run explanation, the sharing rules, the record formats, the decision method, the advice on
 # people and the team page. Every member skill gets all of them, so any of them can start a team and refresh the page.
 SHARED = {f"references/{name}": MEMBER / "references" / name
-          for name in ("start.md", "sharing.md", "protocol.md", "decisions.md", "people.md")}
+          for name in ("start.md", "sharing.md", "protocol.md", "decisions.md", "people.md", "gates.md")}
 SHARED.update({name: ROOT / "skills/power-of-7-map" / name for name in ("references/data.md", "assets/team-map.html")})
 
 

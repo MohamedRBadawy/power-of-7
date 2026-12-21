@@ -1,6 +1,6 @@
 # Studying an idea
 
-What moves an idea is thinking: seeing the gap, doubting the right thing, finding a solution or a cheaper way. So an idea is studied one short page at a time, by the people working on it, only as far as its stage needs. A page is finished when it answers its question. Never hold up a talk with a customer for a page.
+What moves an idea is thinking: seeing the gap, doubting the right thing, finding a solution or a cheaper way. So an idea is studied one short page at a time, by the people working on it, only as far as its stage needs. A page is finished when it answers its question. Two things wait for pages: moving to the next stage, and inviting someone, which needs pages 1 to 5 as a first view (`gates.md`). Never hold up a talk with a customer for a page.
 
 ## The pages
 

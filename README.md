@@ -48,7 +48,8 @@ From here you can follow Claude. Claude does not carry anything over between cha
 | Before building anything | Talk to five people who have the problem | For example, ask three shop owners how they handle it today and what it costs them |
 | At any stage | "What do we still have to write or discuss?" | The checks, documents and open questions of the stage you are in, and which to take first |
 | When you need a hand | "Who could help us?" | It finds the one introduction that matters now. That person need not join |
-| When you need a partner | "Invite someone" | A short message with your reason for choosing that person, and a link to your join page. See below |
+| Before you need a partner | "Am I ready to invite someone?" | What is still missing about you and the idea, one item at a time. The gate stays closed until it is all there |
+| When you need a partner | "Invite someone" | A page about you and the idea for that person, a short message, and a link to your join page. See below |
 | In the first week with a partner | "Let's settle ownership" | It asks the questions one by one. It will not help collect money before you have agreed |
 | Every week, each member | "My week" | What you did, what you noticed, what is next. A few short replies |
 | Every week, one member | "Prepare the weekly session" | It puts everyone's thoughts side by side, with who could answer each |
@@ -73,12 +74,25 @@ When there are two of you, neither can see what the other found. A **private Git
 
 Before anything goes there, Claude shows you the exact text and waits for your yes. A yes covers that text only. GitHub keeps old versions, so members can still open something you delete later.
 
+## Gates: what must be ready first
+
+Claude does not go past a closed gate, even if you ask. Your team's page shows each one and what is missing.
+
+| Gate | Opens when it is written down |
+|---|---|
+| **Inviting someone** | **About you:** something you did that can be checked, why this problem and why you, what you put in, what they would get, paid or not, what you need them for. **About the idea:** a real case, your riskiest guess, and one short page each on the problem, how people cope today, customers, risks and the solution |
+| **Accepting them** | Their profile, their questions answered, one small task done together, and your team's yes |
+| **Moving to the next stage** | Three checks with evidence, and that stage's documents. Only a written decision by the team can open it early |
+| **Taking money** | A written ownership agreement, when two or more people work on the idea |
+
+The first gate takes about two hours, ten minutes at a time. Talking to people who have the problem never waits for a gate.
+
 ## Bringing someone in
 
 Do these in order. **Do not give anyone access to your records before the last step.**
 
-1. **Invite.** Write "Invite someone". Claude asks why this person, then writes a short message in their language, ending with a link to your **join page**. There they add one small skill, answer five questions in about 10 minutes, and get a short profile. You see it only if they send it to you. The first time, Claude helps you make that page: it is public, it holds your name and the team's description, and never your idea.
-2. **Show a little at a time.** Write "What may a new person see?" Claude makes a page just for them: why you invited them, what has been built so far, and what the team and each member agreed to show. You approve every line, then send it.
+1. **Invite,** once the gate is open. Claude asks why this person, prepares **a page only for them** with the full view of you and the idea, and a short message in their language that ends with a link to your **join page**. You approve every line. On the join page they add one small skill, answer five questions in about 10 minutes, and get a short profile. You see it only if they send it to you. The first time, Claude helps you make that page: it is public, it holds your name and the team's description, and never your idea.
+2. **Talk.** Answer their questions. Write "What may a new person see?" to add more to their page, such as who they would work with, as each member agreed.
 3. **Try one small task together,** for a week or two. Skip this with someone you already work with.
 4. **Welcome them as a member.** Write "Make our start page". Claude gives you a page that tells them what to install and what to say, and you send it with `power-of-7.zip`, by email or in a chat, like any other file. They upload that one file, once.
 

@@ -33,18 +33,18 @@ A helper has not agreed to be in your records, so the shared record describes th
 
 A member can suggest a person at any time. Treat it first as a need, not a name: in the project's "What this idea needs", under "How to cover it", write what the person would bring ("someone who has run a bakery, known to Sara"). The name goes to the contact only, outside the shared space. Write nothing about them that they should not read one day: once they join, they can.
 
-Before inviting, check three things: the idea needs this now, nobody in the team covers it, and a smaller step (one question, one small task) would not be enough. Then use the invitation in `invite.md`.
+Before inviting, check three things: the idea needs this now, nobody in the team covers it, and a smaller step (one question, one small task) would not be enough. Then gate 1 in `gates.md`: the inviter and the idea must both be ready. Then use `invite.md`.
 
 ## What a newcomer sees, and when
 
 | Step | They get | They do not get yet |
 |---|---|---|
-| Invited | The short message and the public join page: what Power of 7 is, and why you thought of them | The idea (beyond what the contact put in the reason), figures, members' names, the shared space |
-| Getting to know each other, after their short profile | **Their own page:** why they were invited, the idea in one paragraph, what has been built so far, whether anyone has paid yet, who they would work with, what help is needed and the hours expected. Only what the team and each member agreed to show | Who the customers are, costs, and whatever nobody agreed to show |
+| Invited, once gate 1 is open | The short message, the public join page, and **their own page:** who invites them and why it is worth their time, why they were chosen, what is known about the idea and how sure it is, what has been built, whether anyone has paid yet, what help is needed and the hours. Only lines the contact, and everyone working on the idea, approved | Other members' names, who the customers are, costs, and whatever nobody agreed to show |
+| Getting to know each other, after their short profile | Answers to their questions, and their page again with who they would work with, as each member agreed | The same, except those members |
 | Trying out: one small task, one or two weeks | The task, the result expected, its date, and the lines of the records it cannot be done without | Everything else |
 | Accepted: a member | The whole shared space, including its history | Candidate reviews and members' private notes, ever |
 
-The contact decides each step, after asking the team, if there is one, before accepting anyone. "Accepted" is step 2 of the five joining steps in the member skill, and access comes only after it. A team can change these steps under "How we work" in `team.md`.
+The contact decides each step, after asking the team, if there is one, before accepting anyone. "Accepted" is step 2 of the five joining steps in the member skill, and access comes only after it, when gate 2 in `gates.md` is open. A team can change these steps under "How we work" in `team.md`.
 
 - **The shared space has no half-open door.** Whoever has access can read everything in it, old versions included, and what someone has read cannot be taken back. So until they are accepted, give no access: make their own page instead. Show the contact every line before they send it, and make a new page, approved the same way, when the step changes; the old one is deleted. When someone is accepted, record the team's yes as a decision (a contact alone writes their own). The contact keeps that file on their own device, never in the shared space. If they still want to give access now, that means accepting them: they ask the team first, and the person joins as a member.
 - **Their own page** is one file, `for-[name].html`, in the look of the team map, made with the `power-of-7-map` skill ("make a page for a new person"). It is built from nothing, adding only approved lines; it is never the team's map with parts hidden, because hidden parts can still be read in the file. What may go in:

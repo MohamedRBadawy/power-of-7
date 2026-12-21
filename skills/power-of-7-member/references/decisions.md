@@ -9,10 +9,10 @@ Take the first of these that is true. It is what holds the team back most:
 1. Private information is somewhere it should not be.
 2. Money is about to come in, or already has, and ownership is not agreed in writing.
 3. Someone has more work than the time or limits they gave, or a promise is overdue. If it is not the person asking, give only the recorded figures and suggest asking them; do not guess why.
-4. A second person has joined, or is about to, and there is no team repository (`sharing.md`).
+4. A second person has joined, or gate 1 is open and one is about to be invited, and there is no team repository (`sharing.md`). While gate 1 is closed, its first missing item comes before the repository.
 5. The 30-day check has come and no customer has paid or committed.
 6. The riskiest assumption has not been tested with a real customer.
-7. The current stage needs something nobody on the team has. Look first for one introduction (`people.md`).
+7. The current stage needs something nobody on the team has. Look first for one introduction (`people.md`). If it takes a new member, the move is the first missing item of gate 1 (`gates.md`), not the invitation.
 8. The next check of the stage has no evidence.
 
 Then choose the smallest action that would change that. Prefer one that can be undone and that teaches something. Never give someone more hours than they have left. Do not repeat a suggestion they already heard in this chat, or one that is already a dated task that is not late: give the next one. If one missing fact would change the suggestion, ask for it first, one question. Stopping or waiting is a real option: say so when the evidence points there.
@@ -43,7 +43,7 @@ You cannot change the model; the member does, in the menu next to the send butto
 |---|---|
 | Quick and routine: the weekly message, adding or removing a record | Haiku |
 | Talking it through: a profile, roles, a study page, the weekly brief, the map | Sonnet |
-| Hard thinking: the riskiest assumption, why an idea may fail, ownership, a big decision, the 30-day check | Opus, with thinking turned on |
+| Hard thinking: the riskiest assumption, why an idea may fail, ownership, the rehearsal before inviting someone, a big decision, the 30-day check | Opus, with thinking turned on |
 
 > This step needs harder thinking: choose Opus with thinking on, in the menu next to the send button, then write "go on". Sonnet is enough again after it.
 > الخطوة دي محتاجة تفكير أعمق: اختار Opus وشغّل التفكير من القايمة جنب زر الإرسال، وبعدين اكتب "كمّل". بعدها Sonnet كفاية.
