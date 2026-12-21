@@ -42,18 +42,18 @@ It needs nothing installed: the person pastes it into Claude. Ask the member for
 >
 > اكتب «لم يُناقش» مكان ما تخطيته أو حذفته، واذكره تحت العنوان الأخير بالطريقة نفسها في الحالتين؛ وإن لم يوجد شيء فاكتب «لا يوجد». لا تذكر أسماء العملاء أو أشخاص آخرين. حين أوافق عليه، أعطني إياه ملفاً إن أمكن، أو نصاً أنسخه. وأخبرني أن شيئاً لم يُرسَل، وأنني أرسله بنفسي إلى [المسؤول] بالطريقة التي وصلتني بها الدعوة، وأن كل الأعضاء يمكنهم قراءته إن انضممت.
 
-The full conversation, for people who stay, needs the `power-of-7-discovery` skill.
+The full conversation, for people who stay, needs the `power-of-7-discovery` skill: send only `power-of-7-discovery.skill` from `dist/one-by-one`, never the whole zip, because the zip holds the address of the team's space.
 
 ## 2. The start page
 
-Once someone is accepted, one address is enough: the private shared space. Its front page tells them everything. On GitHub that is the repository's `README.md`; on Drive, a file named `START-HERE`. The contact makes it once, and uploads the team's five skill files next to it (on GitHub: Add file → Upload files). Then for each new member: give access to that person only (GitHub: Settings → Collaborators → Add people, with their exact username; Drive: Share, with their own address), and send the address with "Welcome! Open this and follow the first page." With no shared space, send this page and the skill files instead.
+Once someone is accepted, one address is enough: the private shared space. Its front page tells them everything. On GitHub that is the repository's `README.md`; on Drive, a file named `START-HERE`. The contact makes it once, and uploads the team's `power-of-7.zip` next to it (on GitHub: Add file → Upload files). Then for each new member: give access to that person only (GitHub: Settings → Collaborators → Add people, with their exact username; Drive: Share, with their own address), and send the address with "Welcome! Open this and follow the first page." With no shared space, send this page and `power-of-7.zip` instead.
 
 ```markdown
 # [team]: start here
 
 This page is only for members. Do not pass on its address.
 
-1. **Install the skills.** Download the five files ending in `.skill` that are next to this page (on GitHub: open each one, then press the download button). In Claude: Customize → Skills → + → Create skill → Upload a skill, or Plugins → Add → Upload plugin. If you cannot upload, first turn on Settings → Capabilities → Code execution and file creation.
+1. **Add the skills, in one upload.** Download `power-of-7.zip`, next to this page (on GitHub: open it, then press the download button), and do not unzip it. In Claude, turn on Settings → Capabilities → Code execution and file creation. Then open Plugins on the left (or Customize → Plugins), press Add → Upload plugin, and choose the file.
 2. **Say hello.** In a new chat, attach your profile and write "Start Power of 7". Claude shows you the next step.
 3. **Once a week,** write "My week".
 
@@ -65,11 +65,11 @@ Skills version: [version]. Got a question? Ask [contact]. Everything recorded he
 
 هذه الصفحة للأعضاء فقط. لا ترسل عنوانها إلى أحد.
 
-1. **ثبّت المهارات.** نزّل الملفات الخمسة المنتهية بـ `.skill` الموجودة بجانب هذه الصفحة (على GitHub: افتح كل ملف ثم اضغط زر التنزيل). في Claude: ‏Customize ثم Skills ثم + ثم Create skill ثم Upload a skill، أو Plugins ثم Add ثم Upload plugin. إن لم تستطع الرفع، فعّل أولاً Settings ثم Capabilities ثم Code execution and file creation.
+1. **أضف المهارات دفعة واحدة.** نزّل الملف `power-of-7.zip` الموجود بجانب هذه الصفحة (على GitHub: افتحه ثم اضغط زر التنزيل)، ولا تفك ضغطه. في Claude فعّل Settings ثم Capabilities ثم Code execution and file creation. بعد ذلك افتح Plugins من القائمة الجانبية (أو Customize ثم Plugins)، واضغط Add ثم Upload plugin، واختر الملف.
 2. **ابدأ.** في محادثة جديدة، أرفق ملفك التعريفي واكتب «ابدأ Power of 7»، وسيعرض لك Claude الخطوة التالية.
 3. **مرة كل أسبوع،** اكتب «أسبوعي».
 
 إصدار المهارات: [الإصدار]. لديك سؤال؟ اسأل [المسؤول]. كل ما يُسجَّل هنا يمكن لكل الأعضاء قراءته، ويمكنك حذف ما يخصك في أي وقت.
 ```
 
-**Another team:** never pass on this team's skill files. They hold this team's settings and the address of its space. The new team makes its own: open the public Power of 7 page (their first contact has its address), and follow step 1 there with the new team's `team.md`. Until then, the people in the new team can attach that `team.md` to a chat.
+**Another team:** never pass on this team's `power-of-7.zip`. It holds this team's settings and the address of its space. The new team makes its own: open the public Power of 7 page (their first contact has its address), and follow step 1 there with the new team's `team.md`. Until then, the people in the new team can attach that `team.md` to a chat.

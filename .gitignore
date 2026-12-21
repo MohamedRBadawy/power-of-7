@@ -1,5 +1,6 @@
 dist/
 *.skill
+power-of-7*.zip
 __pycache__/
 
 # Private team files. They never belong in this public repository.

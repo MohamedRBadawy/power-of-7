@@ -35,7 +35,7 @@ Anyone can start one, alone. Begin with the explanation and the page in `referen
 
 1. **The problem first.** Ask whose problem they want to solve and how they know it is real. If they have none yet, the next move is to talk to five people who might have one, not to look for members.
 2. **The settings.** Ask only for the team's name, the contact (usually them) and where records will live. Write one or two sentences about the team from what they said, keep the principles in `references/team.md`, and let them change anything. Take nothing from any other team.
-3. Give them the finished `team.md`. If there is a team repository, it goes at the top of it. Tell them to attach `team.md` whenever they open a new chat for this team, until they make its own skill files (step 1 on the public Power of 7 page).
+3. Give them the finished `team.md`. If there is a team repository, it goes at the top of it. Tell them to attach `team.md` whenever they open a new chat for this team, until they make its own `power-of-7.zip` (step 1 on the public Power of 7 page).
 4. Their own profile: the 10-minute quick start in the `power-of-7-discovery` skill. If they have one from another team, ask line by line what this team may see.
 5. **The team repository.** Explain why the team needs one and offer to make it, as `references/sharing.md` says. They can say later.
 6. Record the idea with the `power-of-7-project` skill. What it needs shows whom to invite: one or two people, no more, before a customer has paid or committed. See "Inviting someone".

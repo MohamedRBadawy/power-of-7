@@ -82,7 +82,7 @@ This is a **new** repository for this team. It is never the public Power of 7 pa
 1. Create a free account at github.com, then **+ → New repository**.
 2. Name it, for example `harbor-crew-team`, choose **Private**, turn on **Add README**, and create it. The name should not give the idea away.
 3. Check it is private, as `protocol.md` says. Do nothing else until this is clear.
-4. Put its address in `team.md` (Type: `github`, Location: the address) and give them the new file, to replace the old one and attach in new chats until they make the skill files again with it.
+4. Put its address in `team.md` (Type: `github`, Location: the address) and give them the new file, to replace the old one and attach in new chats until they make `power-of-7.zip` again with it.
 5. Go through what is in `only-mine/`, one file at a time, with the steps above: `team.md`, their profile, the idea. Then add the team page, built from those only.
 6. When someone is accepted, add the start page and give them access, as `invite.md` says.
 

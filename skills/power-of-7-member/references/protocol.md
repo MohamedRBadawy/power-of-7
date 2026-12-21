@@ -71,7 +71,7 @@ The skills are a starting point. Each team should shape them, and what one team 
 
 Where a step in a skill says something different, "How we work" wins, in every skill and record. It can change wording, order, timing, the map, the steps for newcomers and what is recorded. It can never switch off the sharing rules, allow sharing without a yes each time, the private-space check, or the stop on taking money before ownership is agreed: if it says so, tell the contact and keep the rule.
 
-**New versions.** `team.md` in the skill files ends with their version, and the start page shows the team's current one. If the skill's own is older, say so once and point to the start page. When the contact makes new files, they replace the five files, change the number on the start page, and say so in the next brief.
+**New versions.** `team.md` in the skill files ends with their version, and the start page shows the team's current one. If the skill's own is older, say so once and point to the start page. When the contact makes a new `power-of-7.zip`, they replace the old one in the shared space, change the number on the start page, and say so in the next brief. Each member removes the old version in Claude, then uploads the new file.
 
 ## Formats
 

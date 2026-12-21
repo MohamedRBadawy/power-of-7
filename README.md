@@ -14,20 +14,21 @@ You need a Claude account and about 30 minutes. You do not need to know any code
 2. Copy the web address of this page from the top of your browser.
 3. Start a new Claude chat and paste the text below. Replace `[address]`, brackets included, with the address you copied. You do not need to understand the rest; it is for Claude:
 
-> Download the files from [address]. Ask me, one question at a time, for what `team.md` needs, and save my answers as `team.local.md`. If I am not sure where records will live, choose "none". Then run `python package.py team.local.md` and give me every file in `dist`, plus `team.local.md` and `review-guide-template.md`, to download.
+> Download the files from [address]. Ask me, one question at a time, for what `team.md` needs, and save my answers as `team.local.md`. If I am not sure where records will live, choose "none". Then run `python package.py team.local.md` and give me `dist/power-of-7.zip`, `team.local.md` and `review-guide-template.md` to download.
 
 If Claude says it cannot open the address: on this page, press the green **Code** button, then **Download ZIP**, and attach that file to the chat.
 
-Claude asks a few questions, then gives you five files ending in `.skill` and two more. Keep all of them in one folder on your computer. Leave members' names and private matters out of your answers, because people you invite can read some of them.
+Claude asks a few questions, then gives you three files. Keep them in one folder on your computer. **`power-of-7.zip` holds all the skills. Do not open or unzip it.** Leave members' names and private matters out of your answers, because people you invite can read some of them.
 
-### 2. Add them to Claude
+### 2. Add it to Claude, in one upload
 
-Look at the left side of Claude and open **Customize**. You will see one of these two:
+1. On the left side of Claude, open **Plugins**. If you see **Customize** instead, open that, then **Plugins**.
+2. Press **Add** (or **New**), then **Upload plugin**.
+3. Choose the `power-of-7.zip` Claude gave you in step 1, not the ZIP from the green **Code** button, and press **Upload**. All five skills are added together.
 
-- **Skills**: press **+ → Create skill → Upload a skill**.
-- **Plugins**: press **Add → Upload plugin**.
+If you added Power of 7 before, remove the old version first, wherever it is: in **Plugins** and in **Skills**.
 
-Choose one `.skill` file, and repeat for all five. If Claude accepts only ZIP files, ask the chat from step 1 for `.zip` copies.
+No **Upload plugin** there? See [adding the skills one by one](GUIDE.md#adding-the-skills-one-by-one).
 
 ### 3. Start
 
@@ -77,7 +78,7 @@ Do these in order. **Do not give anyone access to your records before the last s
 1. **Invite.** Write "Invite someone". Claude gives you one message to send. The person pastes it into their own Claude, answers five questions, and gets a short profile. They install nothing, and you see it only if they send it to you.
 2. **Show a little at a time.** Write "What may a new person see?" Claude makes a page just for them: why you invited them, what has been built so far, and what the team and each member agreed to show. You approve every line, then send it.
 3. **Try one small task together,** for a week or two. Skip this with someone you already work with.
-4. **Welcome them as a member.** Write "Make our start page". Claude gives you a page that tells them what to install and what to say, and you send it with the five `.skill` files, by email or in a chat, like any other file.
+4. **Welcome them as a member.** Write "Make our start page". Claude gives you a page that tells them what to install and what to say, and you send it with `power-of-7.zip`, by email or in a chat, like any other file. They upload that one file, once.
 
 Make the [team repository](GUIDE.md#the-team-repository) before this step. Until you have one, you can send each other files.
 

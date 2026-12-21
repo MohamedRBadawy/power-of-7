@@ -17,9 +17,9 @@ A private online folder that holds what members agreed to share, so nobody has t
 
 **Is it private?** Open its address in a private (incognito) browser window. You should get an error or a sign-in page, not your files. Check again whenever you change who has access.
 
-**Move in.** Start a new chat, attach your `team.local.md`, and send the text from step 1 of the first page again. When Claude asks where records live, give it the address of your shared space; your other answers are kept. You get new `.skill` files. Add them to Claude in place of the old ones, then upload to the shared space:
+**Move in.** Start a new chat, attach your `team.local.md`, and send the text from step 1 of the first page again. When Claude asks where records live, give it the address of your shared space; your other answers are kept. You get a new `power-of-7.zip`. Remove the old version from Claude, add the new one, then upload to the shared space:
 
-- the five new `.skill` files,
+- the new `power-of-7.zip`,
 - your start page,
 - a copy of the new `team.local.md`, renamed `team.md`,
 - your profile, your idea and the team page, each one after Claude shows you the exact text and you say yes.
@@ -31,7 +31,7 @@ From then on, a new member needs only two things: access, and the address. Whoev
 - **How the skills work.** When one gets in the way, a member says "The skill should ..." and Claude writes a short note. Once a month the team picks one change. It goes under "How we work" in the `team.md` at the top of your shared space, and the skills follow it from then on, with nothing to reinstall. With no shared space, send members the changed `team.md` to attach.
 - **The page.** Say "Change the map": sections can be moved, hidden or added. It has a "Try a combination" table, where you change who does what and see at once what each idea would lack and who would be over their time.
 - **For every team.** If your change would help others, Claude writes a short text with no names or ideas in it, which you can post under **Issues** at the top of the public Power of 7 page. Improvements start there.
-- **New versions.** The number in [VERSION](VERSION) is the newest. To update, start a new chat, attach your current `team.md`, and send the text from step 1 of the first page again. Your settings and changes are kept.
+- **New versions.** The number in [VERSION](VERSION) is the newest. To update, start a new chat, attach your current `team.md`, and send the text from step 1 of the first page again. Your settings and changes are kept. Remove the old version from Claude before you upload the new one, then send members the new file.
 
 ## How someone joins
 
@@ -39,7 +39,7 @@ From then on, a new member needs only two things: access, and the address. Whoev
 |---|---|
 | 1. Short profile | Five questions, about 10 minutes, with nothing installed |
 | 2. Accepted | They see their own page, often try one small task, and the team says yes |
-| 3. Access and skills | They get into the team repository and add the five `.skill` files |
+| 3. Access and skills | They get into the team repository and upload one file, `power-of-7.zip` |
 | 4. Profile shared | They choose which lines the team may read |
 | 5. First week | One weekly message, and a role or a small task |
 
@@ -59,7 +59,7 @@ Each document is about one page, and none is needed before its stage. Each stage
 
 Any member can write "Start a new team". Claude gives them a `team.md` for that team, to attach to each chat about it or keep at the top of its own shared space. Nothing carries over from the first team unless they choose it.
 
-Before inviting people, make that team's own `.skill` files with step 1 of the first page. The `.skill` files you already have belong to your first team: they hold its settings and its address, so do not send them to anyone in another team.
+Before inviting people, make that team's own `power-of-7.zip` with step 1 of the first page. The one you already have belongs to your first team: it holds its settings and its address, so do not send it to anyone in another team. If you are in two teams, keep one installed and attach the other team's `team.md` to its chats.
 
 ## Reviewing someone you do not know
 
@@ -88,5 +88,9 @@ The [documentation protocol](skills/power-of-7-member/references/protocol.md) sa
 | `power-of-7-project` | One idea through five stages to revenue: studies, credit for each thought, needs, roles, ownership, evidence; matching people to several ideas |
 | `power-of-7-synthesis` | The weekly session: thoughts that need an answer, one introduction, decisions, promises |
 | `power-of-7-map` | The team's one page from day one: what is known, next steps, open questions; and a separate page for each new person |
+
+## Adding the skills one by one
+
+Only if your Claude has no **Upload plugin**. On a company account, first ask whoever manages it whether members may add plugins. Otherwise, ask the chat that made your files for the five files in `dist/one-by-one`. Then open **Customize → Skills → + → Create skill → Upload a skill**, and add them one after another.
 
 If you use Python: copy `team.md` to `team.local.md`, fill it in, and run `python package.py team.local.md`.
