@@ -4,18 +4,37 @@
     python package.py path/to/team.md     uses your team's settings
 """
 import pathlib
+import re
 import sys
 import zipfile
 
 root = pathlib.Path(__file__).resolve().parent
 team = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else root / "team.md"
-dist = pathlib.Path("dist")
+if not team.is_file():
+    sys.exit(f"Team settings not found: {team}")
+settings = team.read_text(encoding="utf-8-sig")
+blanks = re.findall(r"\[[^\]]+\]", (root / "team.md").read_text(encoding="utf-8"))
+left = sum(blank in settings for blank in blanks)
+if left:
+    print(f"Note: {left} field(s) in {team.name} are not filled in. The skills will ask for what they need.")
+# Candidates only need to know whether there is a shared space, not where it is.
+for_candidates = re.sub(r"(?mi)^.*\*\*Location.*\n?", "", settings)
+
+# One copy of the record formats, used by both skills that write session records.
+shared = {"power-of-7-synthesis": root / "skills/power-of-7-member/references/protocol.md"}
+
+dist = root / "dist"
 dist.mkdir(exist_ok=True)
 
-for skill in sorted((root / "skills").iterdir()):
+for skill in sorted(p.parent for p in (root / "skills").glob("*/SKILL.md")):
     out = dist / f"{skill.name}.skill"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-        for f in sorted(skill.rglob("*.md")):
-            z.write(f, f"{skill.name}/{f.relative_to(skill).as_posix()}")
-        z.write(team, f"{skill.name}/references/team.md")
-    print(out)
+        for f in sorted(skill.rglob("*")):
+            name = f.relative_to(skill)
+            hidden = any(part.startswith((".", "__")) for part in name.parts)
+            if f.is_file() and not hidden and name.as_posix() != "references/team.md":
+                z.write(f, f"{skill.name}/{name.as_posix()}")
+        z.writestr(f"{skill.name}/references/team.md", for_candidates if skill.name == "power-of-7-discovery" else settings)
+        if skill.name in shared:
+            z.write(shared[skill.name], f"{skill.name}/references/{shared[skill.name].name}")
+    print(out.relative_to(root))

@@ -1,6 +1,8 @@
 # Project record
 
-One file per idea: `projects/short-name.md`.
+One file per idea: `projects/short-name.md`, named in Latin letters. Other skills read it, so keep the labels and their order, in one language. Write names exactly as in people's profiles, and dates as YYYY-MM-DD.
+
+**English:**
 
 ```markdown
 # [Idea name]
@@ -8,6 +10,8 @@ One file per idea: `projects/short-name.md`.
 **Created:** YYYY-MM-DD · **Last updated:** YYYY-MM-DD by [name]
 **Status:** active / paused / stopped
 **Stage:** [1-5 and name]
+**Checks met:** [n] of 15
+**Next step:** [one line]
 **Problem and who has it:**
 **Riskiest assumption:**
 **Ownership agreement:** [where it is kept, or "not agreed yet"]
@@ -24,16 +28,64 @@ One file per idea: `projects/short-name.md`.
 ## Tasks
 | Task | Owner | Done when | By | Status |
 |---|---|---|---|---|
+| | | | | open / done |
 
 ## Checks for this stage
 | Check | Met? | Evidence |
 |---|---|---|
+| | yes / no | |
 
 ## Earlier checks still unmet
-- [stage: check, moved on because ...]
+- [stage: check, moved on without it because ...]
+
+## Later checks already met
+- [stage: check, evidence]
 
 ## History
 - YYYY-MM-DD: [decision or stage change]
 ```
 
-When a stage is passed, keep the earlier roles and checks under History before starting the new ones.
+**Arabic:**
+
+```markdown
+# [اسم الفكرة]
+
+**أُنشئ:** YYYY-MM-DD · **آخر تحديث:** YYYY-MM-DD بواسطة [الاسم]
+**الحالة:** نشط / متوقف مؤقتاً / متوقف
+**المرحلة:** [1-5 والاسم]
+**الشروط المتحققة:** [ن] من 15
+**الخطوة التالية:** [سطر واحد]
+**المشكلة ومن يعانيها:**
+**الافتراض الأخطر:**
+**اتفاق الملكية:** [مكان حفظه، أو "لم يُتفق عليه بعد"]
+
+## أدوار هذه المرحلة
+| الدور | من | مقترح أم موافَق عليه | ساعات أسبوعياً | السبب |
+|---|---|---|---|---|
+| قائد | | | | |
+| مساعد | | | | |
+| ناقد | | | | |
+
+**ما ينقص الفريق:**
+
+## المهام
+| المهمة | المسؤول | تكتمل عندما | الموعد | الحالة |
+|---|---|---|---|---|
+| | | | | مفتوحة / منجزة |
+
+## شروط هذه المرحلة
+| الشرط | تحقق؟ | الدليل |
+|---|---|---|
+| | نعم / لا | |
+
+## شروط سابقة لم تتحقق
+- [المرحلة: الشرط، وسبب تجاوزه]
+
+## شروط لاحقة تحققت مبكراً
+- [المرحلة: الشرط، الدليل]
+
+## السجل
+- YYYY-MM-DD: [قرار أو تغيير مرحلة]
+```
+
+When a stage is passed, keep the earlier roles and checks, with their evidence, under History before starting the new ones.

@@ -2,6 +2,8 @@
 
 Each stage has three checks. A team may reword a check for a particular idea, but should agree the new wording before collecting evidence, not after.
 
+Arabic terms, also used on the team map: الفكرة، التحقق، البناء، أول إيراد، التكرار; lead قائد, helper مساعد, challenger ناقد.
+
 ## 1. Idea: whose problem is this?
 
 **Lead:** whoever knows the problem best.
@@ -34,8 +36,8 @@ Each stage has three checks. A team may reword a check for a particular idea, bu
 **Lead:** someone who can sell.
 **Typical tasks:** set a price; approach customers; deliver; collect payment.
 **Checks:**
-- A customer has paid.
-- What was promised was delivered.
+- A customer has paid the agreed price (a deposit or pre-order counts only for stage 2).
+- What that customer was promised was delivered.
 - The team knows where that customer came from.
 
 ## 5. Repeat: can it keep happening?

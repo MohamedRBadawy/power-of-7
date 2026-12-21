@@ -1,0 +1,20 @@
+# Map data
+
+Keep the shape of the sample in `assets/team-map.html`. Records may be in Arabic or English: match them by their labels and by people's names. If a name in a record matches no profile, or could match two, ask who it is; a member with no profile goes in with a name only.
+
+| Field | Take it from | Notes |
+|---|---|---|
+| `lang` | The team's working language | `en` or `ar`; `ar` turns the page right to left |
+| `team`, `updated`, `updatedBy` | `team.md`, today, the person asking | |
+| `sources` | What you actually read | For example "4 profiles, 2 projects; no session records" |
+| `members[].id`, `name` | Profile | `id` is a short unique word |
+| `members[].brings`, `needs` | Profile | One short line each; empty if the profile has none |
+| `members[].hours` | Profile, hours a week | One number: the lower end of a range, or `null` if not given |
+| `members[].evidence` | "What they have built", or evidence in a project record that names them | Keys `"1"` to `"5"`, the stages. Add one only for something they have done that fits that stage, in a few words. No example, no key. |
+| `projects[]` | Project records | `stage` 1 to 5, `status` `active`/`paused`/`stopped`, `checksMet` from "Checks met", `ownershipAgreed` true/false, `next` from "Next step" |
+| `projects[].roles[]` | Roles table | `member` is an `id`; `role` is `lead`/`helper`/`challenger`, one entry per role; if a later session record says something different, say so and offer to update the project first; `agreed` is false while proposed; `hours` a week |
+| `promises[]` | The latest session record only, since open promises are carried into it | Open ones only: `member`, `what`, `by` (YYYY-MM-DD), `done` false |
+
+Write the text values in the map's language, and keep names as they are in the profiles.
+
+Stages for `evidence`: 1 understanding a problem, 2 getting people to pay or commit, 3 building or delivering, 4 selling and collecting payment, 5 running something repeatedly.

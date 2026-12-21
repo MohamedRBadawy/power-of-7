@@ -1,4 +1,15 @@
 dist/
 *.skill
-*.local.md
 __pycache__/
+
+# Private team files. They never belong in this public repository.
+*.local.md
+skills/*/references/team.md
+/members/
+/contributions/
+/sessions/
+/projects/
+/team-map*.html
+power-of-7-profile-*
+review-guide*
+!review-guide-template.md

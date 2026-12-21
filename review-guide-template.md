@@ -14,6 +14,8 @@ Keep your filled-in copy private. Do not commit it or send it to candidates.
 
 The decision stays with the team. Do not give a join or reject verdict unless asked.
 
+If the candidate is not accepted, or asks you to, delete their profile and this review.
+
 ## Questions to hold against the profile
 
 - Which gap does this person fill?

@@ -1,6 +1,6 @@
 # Team settings
 
-Fill this in before you share the skill. Candidates can read everything here, including the shared space address, so keep member names, open roles and private criteria out.
+Fill this in before you share the skill. Candidates can read everything here except the shared space address, which is left out of their skill, so keep member names, open roles and private criteria out.
 
 - **Team name (English):** [your team name]
 - **Team name (Arabic):** [اسم الفريق]
