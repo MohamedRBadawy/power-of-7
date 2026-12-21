@@ -1,19 +1,19 @@
 ---
 name: power-of-7-project
-description: Take a team's idea from scratch to revenue, with clear owners at every stage. Use this skill whenever a member says "we have an idea", "new project", "who should do what", "divide the roles", "let's settle ownership", "where is our project", "what's my task", "what does this idea need", "what should we do next", "are we ready for the next stage", "who owns what", "how do we split it", "let's study this idea", "who added what", "who could help us", "عندنا فكرة", "مين يعمل إيه", "وزع الأدوار", "نتفق على الملكية", "الفكرة محتاجة إيه", "ندرس الفكرة", "مين ممكن يساعدنا", "نعمل إيه بعد كده" or "المشروع وصل فين", even if they do not mention stages. It suggests a lead, helpers and a challenger from members' profiles, checks evidence before a stage is passed, and keeps one record per idea.
+description: Take a team's idea from scratch to revenue, with clear owners at every stage. Use this skill whenever a member says "we have an idea", "new project", "who should do what", "divide the roles", "let's settle ownership", "where is our project", "what's my task", "what does this idea need", "what should we do next", "are we ready for the next stage", "who owns what", "how do we split it", "let's study this idea", "who added what", "who could help us", "who should work on which idea", "عندنا فكرة", "مين يعمل إيه", "وزع الأدوار", "نتفق على الملكية", "الفكرة محتاجة إيه", "ندرس الفكرة", "مين ممكن يساعدنا", "مين يشتغل على إيه", "نعمل إيه بعد كده" or "المشروع وصل فين", even if they do not mention stages. It suggests a lead, helpers and a challenger from members' profiles, checks evidence before a stage is passed, and keeps one record per idea.
 ---
 
 # Power of 7 — Project
 
 Moves one idea through five stages and keeps it clear who is doing what. Claude suggests and keeps the record; the members decide.
 
-**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/study.md` for studying an idea, `references/people.md` for connections, `references/protocol.md` for what may be shared, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name and where records are kept.
+**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/study.md` for studying an idea, `references/combine.md` for matching members to several ideas, `references/people.md` for connections, `references/protocol.md` for what may be shared, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name and where records are kept.
 
 Work in the language they write in. In Arabic, talk in Egyptian Arabic, write the record in formal Arabic, and use the Arabic terms in those files.
 
 ## The first 30 days
 
-The goal is two or three people, one real problem and one customer who pays or commits within 30 days. So put talking to customers before building, and keep to one idea until it passes or stops.
+The goal is two or three people, one real problem and one customer who pays or commits within 30 days. So put talking to customers before building. Two or three people keep to one idea until it passes or stops; for more people, see `references/combine.md`.
 
 Set the **30-day check** 30 days after the record is created, and show the days left whenever they ask where they are. "Committed" means a deposit, a pre-order or a written yes with a price; kind words do not count. When the day comes and "Customer proof" is still "none yet", do not carry on as before. Ask the team to choose: **change** the idea, **pause** it, or **stop** it. If they want to continue, that takes a written reason, what will be different, and one new date. Record the choice as a decision, with the reason and the difference under "Chosen, and why". Stopping early is a good result: say so.
 
@@ -38,6 +38,7 @@ The team wins by seeing what others miss and finding the simplest thing that wor
 | What is mine? | List that member's roles and tasks across projects, with dates. Say which records you looked at: without access to the shared space, the list covers only the files attached. |
 | Study the idea | Pick the next page and think it through with them, as `references/study.md` says. |
 | Who added what? | Show the "Who thought of what" list as it is, with what became of each thought. No totals per person. |
+| Who works on which idea? | Offer two mixes across all active ideas, as `references/combine.md` says. |
 | Who could help? | Ask for the one connection that matters most at this stage, as `references/people.md` says. |
 | Next stage? | Go through the checks, asking what evidence supports each. |
 
@@ -57,7 +58,7 @@ For each suggestion show the reason: what they have done (from their profile or 
 
 Respect the limits in their profile (days, number of ideas at once, commitment end date) as well as the hours.
 
-Every task gets one owner, a result you could check, a date and planned hours. When it is done, ask its owner for the hours it really took. If tasks keep taking longer than planned, say so and plan the next ones from the real figures.
+Every task gets one owner, a result you could check, a date and planned hours. When it is done, ask its owner for the hours it really took, and if it left something that can be used or shown, add it to "Built so far". If tasks keep taking longer than planned, say so and plan the next ones from the real figures.
 
 ## Passing a stage
 

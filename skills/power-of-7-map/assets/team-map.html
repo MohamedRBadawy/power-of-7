@@ -35,6 +35,8 @@
   .total{font-size:28px}
   .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
   details summary{cursor:pointer;margin-top:8px}
+  .cards{align-items:start} .cards>.idea:has(details[open]){grid-column:1/-1} ul{margin:4px 0;padding-inline-start:20px} dl{margin:8px 0;display:grid;grid-template-columns:minmax(110px,200px) 1fr;gap:4px 12px} dt{color:var(--muted)} dd{margin:0} @media (max-width:600px){dl{grid-template-columns:1fr} dd{margin-bottom:6px}}
+  select,button,textarea{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:4px 6px} textarea{width:100%;min-height:90px}
   nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px} nav a{color:var(--lead)} section{scroll-margin-top:8px}
 </style>
 </head>
@@ -52,7 +54,7 @@
   "updatedBy": "Sara",
   "sources": "Made-up data that shows the layout",
   "members": [
-    {"id": "sara", "name": "Sara", "brings": "Finds the real problem behind a request", "needs": "A clear decision owner", "hours": 6, "until": "2026-06-30", "limits": "Not on Fridays",
+    {"id": "sara", "name": "Sara", "brings": "Finds the real problem behind a request", "needs": "A clear decision owner", "built": ["Ran 12 interviews for a clinic booking tool", "Got two clinics to pre-pay"], "profile": [["Decisions", "Asks the people involved first"], ["What drains them", "Long group chats"], ["What people working with them should know", "Call rather than write"]], "maxIdeas": 2, "hours": 6, "until": "2026-06-30", "limits": "Not on Fridays",
      "evidence": {"1": "Ran 12 interviews for a clinic booking tool", "2": "Got two clinics to pre-pay"}},
     {"id": "omar", "name": "Omar", "brings": "Builds working prototypes quickly", "needs": "Quiet blocks of time", "hours": 8, "spent": 7,
      "evidence": {"3": "Shipped an inventory app used daily"}},
@@ -63,13 +65,15 @@
   "projects": [
     {"name": "Clinic reminders", "stage": 3, "status": "active", "checksMet": 6, "ownershipAgreed": true, "next": "One clinic uses it for a week",
      "proof": {"level": "paid", "what": "Two clinics paid for a one-month trial", "date": "2026-01-22"}, "check30": "2026-02-01",
+     "built": [{"date": "2026-01-20", "what": "A test version one clinic can open", "by": ["omar"], "link": ""}],
+     "interest": {"omar": "lead", "sara": "help", "lina": "no"},
      "pages": {"1": {"sure": "high", "by": "sara", "answer": "Clinics lose about 5 visits a week to no-shows"}, "3": {"sure": "medium", "by": "lina", "answer": "Small clinics pay for a trial"}, "6": {"sure": "low", "by": "karim", "answer": "About 2 hours of support per clinic"}},
-     "needs": [{"what": "Building web tools", "kind": "skill", "covered": true}, {"what": "Clinic front-desk work", "kind": "experience", "covered": false}],
+     "needs": [{"what": "Building web tools", "kind": "skill", "covered": true, "by": ["omar"]}, {"what": "Clinic front-desk work", "kind": "experience", "covered": false}],
      "roles": [{"member": "omar", "role": "lead", "agreed": true, "hours": 6}, {"member": "sara", "role": "helper", "agreed": true, "hours": 2},
                {"member": "karim", "role": "challenger", "agreed": true, "hours": 1}]},
     {"name": "Supplier price tracker", "stage": 2, "status": "active", "checksMet": 3, "ownershipAgreed": false, "next": "Five conversations with shop owners",
      "proof": {"level": "none", "what": "", "date": ""}, "check30": "2026-02-20",
-     "needs": [{"what": "Selling to shop owners", "kind": "experience", "covered": true}, {"what": "Wholesale food trade", "kind": "field", "covered": false}],
+     "needs": [{"what": "Selling to shop owners", "kind": "experience", "covered": true, "by": ["lina"]}, {"what": "Wholesale food trade", "kind": "field", "covered": false}],
      "roles": [{"member": "lina", "role": "lead", "agreed": true, "hours": 3}, {"member": "karim", "role": "helper", "agreed": false, "hours": 3},
                {"member": "sara", "role": "challenger", "agreed": false, "hours": 5}]}
   ],
@@ -105,15 +109,18 @@
     who:'من يعمل على ماذا', lead:'قائد', helper:'مساعد', challenger:'ناقد', proposed:'مقترح (لم يوافق بعد)', table:'اعرضها كجدول',
     stages:['الفكرة','التحقق','البناء','أول إيراد','التكرار'], ideas:'الأفكار حسب المرحلة', checks:function(n){ return 'تحقق ' + n + ' من 15 شرطاً'; }, noOwn:'الملكية غير متفق عليها',
     paused:'متوقف مؤقتاً', stopped:'متوقف', next:'التالي', cover:'من يستطيع قيادة ماذا', gap:'لا أحد لديه دليل بعد', member:'العضو',
-    members:'الأعضاء', brings:'يقدم', needs:'يحتاج', hours:'ساعات أسبوعياً', over:'فوق المتاح', incl:'يشمل أدواراً مقترحة', unknown:'الساعات غير معروفة',
-    promises:'التعهدات المفتوحة', strength:'قوة الفريق', customers:'العملاء', level:{paid:'دفع', committed:'التزم', none:'لم يدفع أو يلتزم أحد بعد'}, ago:function(n){ return n === 0 ? 'اليوم' : 'عدد الأيام منذ ذلك: ' + n; }, check:'مراجعة الثلاثين يوماً', left:function(n){ return n < 0 ? 'حان موعدها: تغيير الفكرة أو إيقافها مؤقتاً أو إنهاؤها' : 'الأيام المتبقية: ' + n; },
-    stale:function(n){ return 'الخريطة قديمة: أحدث سجل عمره بالأيام ' + n + '. أرسلوا رسائل هذا الأسبوع ثم حدّثوها.'; }, hidden:'لا تُعرض النسبة لأن السجلات قديمة.', people:function(n){ return 'عدد الأعضاء: ' + n + '. يبدأ الفريق بشخص واحد ويكبر عند الحاجة، والرقم 7 اتجاه وليس شرطاً.'; },
+    members:'الأعضاء', brings:'يقدم', needs:'يحتاج', hours:'ساعات أسبوعياً', over:'أكثر من المتاح', incl:'يشمل أدواراً مقترحة', unknown:'الساعات غير معروفة',
+    promises:'التعهدات المفتوحة', strength:'قوة الفريق', customers:'العملاء', level:{paid:'دفع', committed:'التزم', none:'لم يدفع أو يلتزم أحد بعد'}, ago:function(n){ return n === 0 ? 'اليوم' : 'منذ ' + n + (n > 2 && n < 11 ? ' أيام' : ' يوماً'); }, check:'مراجعة الثلاثين يوماً', left:function(n){ return n < 0 ? 'حان الموعد، فاختاروا: تغيير الفكرة أو إيقافها مؤقتاً أو إنهاءها' : 'الأيام المتبقية: ' + n; },
+    stale:function(n){ return 'الخريطة قديمة: عمر أحدث سجل ' + n + ' يوماً. أرسلوا رسائل هذا الأسبوع ثم حدّثوها.'; }, hidden:'لا تُعرض النسبة لأن السجلات قديمة.', people:function(n){ return 'عدد الأعضاء: ' + n + '. يبدأ الفريق بشخص واحد ويكبر عند الحاجة، والرقم 7 اتجاه وليس شرطاً.'; },
     means:'تقيس ما هو مسجّل اليوم مما يحتاجه الفريق، لا الموهبة ولا احتمال النجاح، ولا تُحسب لشخص بعينه.', basis:function(n){ return 'متوسط المقاييس المتاحة: ' + n + ' من أصل 7'; }, nodata:'لا بيانات بعد', weakest:'الأولى بالتقوية', move:'أفضل خطوة تالية (اقتراح)',
-    m:['أفكار دفع لها عميل أو التزم','مراحل يغطيها دليل','مراحل يغطيها شخصان','أعضاء ضمن وقتهم','تعهدات أُنجزت','احتياجات الأفكار المغطاة','أفكار لها اتفاق ملكية'], needs2:'ما تحتاجه الأفكار', kind:{skill:'مهارة', experience:'خبرة', field:'مجال مهني'}, covered:'مغطى', open:'لا أحد بعد', until:'ملتزم حتى', limits:'الحدود', spent:'الساعات الفعلية آخر أسبوع', need:'الاحتياج', type:'النوع', none:'لا يوجد', role:'الدور', idea:'الفكرة', due:'الموعد',
+    m:['أفكار دفع لها عميل أو التزم','مراحل يغطيها دليل','مراحل يغطيها شخصان على الأقل','أعضاء ضمن وقتهم','تعهدات أُنجزت','احتياجات الأفكار المغطاة','أفكار لها اتفاق ملكية'], needs2:'ما تحتاجه الأفكار', kind:{skill:'مهارة', experience:'خبرة', field:'مجال مهني'}, covered:'مغطى', open:'لا أحد بعد', until:'ملتزم حتى', limits:'الحدود', spent:'الساعات الفعلية آخر أسبوع', need:'الاحتياج', type:'النوع', none:'لا يوجد', role:'الدور', idea:'الفكرة', due:'الموعد',
     more:function(n){ return 'عرض الباقي: ' + n; }, thoughts:'من أضاف ماذا', thoughtCol:'الإضافة', became:'ما آلت إليه', withClaude:'(مع Claude)', thought:{gap:'فجوة', doubt:'شك', solution:'حل', cheaper:'طريقة أقل تكلفة', test:'اختبار', link:'ربط'}, state:{'new':'جديدة', testing:'قيد الاختبار', used:'استُخدمت', dropped:'تُركت'},
     studies:'دراسة الأفكار', pages:['المشكلة','الوضع الحالي','العملاء','المخاطر','الحل','التكاليف','التشغيل'], sure:{high:'ثقة عالية', medium:'ثقة متوسطة', low:'ثقة منخفضة'},
     helpers:'من يمكنهم المساعدة', who2:'من', through:'عن طريق', helps:'يساعد في', stateCol:'الحالة', hstate:{idea:'مقترح', asked:'طُلب منه', helped:'ساعد', later:'ليس الآن'},
-    decisions:'القرارات', decision:'القرار', decided:'التاريخ', review:'موعد المراجعة', happened:'ما حدث', ways:'كيف نعمل'
+    decisions:'القرارات', decision:'القرار', decided:'التاريخ', review:'موعد المراجعة', happened:'ما حدث', ways:'كيف نعمل',
+    welcome:'أهلاً', only:'هذه الصفحة خاصة بك وحدك، ونرجو عدم إرسالها إلى أحد. وفيها ما اتفق الفريق على عرضه في هذه المرحلة، لا كل شيء.', whyYou:'لماذا دعوناك', know:'ما يجب معرفته قبل اتخاذ القرار', firstTask:'المهمة الأولى المقترحة', later:'ما سنعرضه لاحقاً',
+    built:'ما بُني حتى الآن', what:'ماذا', full:'الملف الكامل', builtBy:'ما بُني وأُثبت', works:'العمل الحالي', hadThoughts:'الإضافات', wrote:'صفحات الدراسة',
+    combine:'جرّبوا توزيعاً آخر', combineHelp:'غيّروا الأدوار لتروا ما ينقص كل فكرة ومن تجاوز وقته. لا يُحفظ شيء هنا، والساعات تقديرية للأدوار الجديدة. كل عضو يوافق على دوره بنفسه.', reset:'العودة إلى التوزيع الحالي', copy:'انسخوا هذا النص إلى Claude لتسجيل التوزيع:', proposal:'توزيع مقترح:', noLead:'لا يوجد قائد', twoLeads:'أكثر من قائد', noChallenger:'لا يوجد ناقد', uncovered:'احتياجات غير مغطاة', saidNo:'الرغبة المسجلة: لا', good:'الأدوار الأساسية مغطاة', maxIdeas:'أقصى عدد من الأفكار', leadsTwo:'قيادة أكثر من فكرة', wants:'الرغبة', notAsked:'لم يُسأل بعد', wish:{lead:'قيادة', help:'مساعدة', advise:'مشورة', no:'لا'}
   } : {
     map:'Team map', updated:'Updated', by:'by', sample:'Sample data, shown only to preview the layout',
     who:'Who is working on what', lead:'Lead', helper:'Helper', challenger:'Challenger', proposed:'Proposed (not yet agreed)', table:'Show as a table',
@@ -127,13 +134,18 @@
     more:function(n){ return 'Show ' + n + ' more'; }, thoughts:'Who thought of what', thoughtCol:'Thought', became:'What became of it', withClaude:'(with Claude)', thought:{gap:'Gap', doubt:'Doubt', solution:'Solution', cheaper:'Cheaper way', test:'Test', link:'Link'}, state:{'new':'New', testing:'Testing', used:'Used', dropped:'Dropped'},
     studies:'What has been studied', pages:['Problem','Today','Customers','Risks','Solution','Costs','Running'], sure:{high:'Sure', medium:'Fairly sure', low:'Not sure'},
     helpers:'People who can help', who2:'Who', through:'Through', helps:'Can help with', stateCol:'State', hstate:{idea:'Idea', asked:'Asked', helped:'Helped', later:'Not now'},
-    decisions:'Decisions', decision:'Decision', decided:'Date', review:'Review on', happened:'What happened', ways:'How we work'
+    decisions:'Decisions', decision:'Decision', decided:'Date', review:'Review on', happened:'What happened', ways:'How we work',
+    welcome:'Welcome', only:'This page was made for you only, so please do not pass it on. It holds what the team agreed to show at this step, not everything.', whyYou:'Why we invited you', know:'What to know before you decide', firstTask:'Suggested first task', later:'What we will show you later',
+    built:'Built so far', what:'What', full:'Full profile', builtBy:'What they have built', works:'Working on', hadThoughts:'Thoughts brought', wrote:'Study pages written',
+    combine:'Try a combination', combineHelp:'Change the roles to see what each idea would lack and who would be over their time. Nothing is saved here, and hours for new roles are estimates. Each member agrees to their own role.', reset:'Back to the current roles', copy:'Copy this text to Claude to record the combination:', proposal:'Proposed combination:', noLead:'No lead', twoLeads:'More than one lead', noChallenger:'No challenger', uncovered:'Needs not covered', saidNo:'does not want to work on this idea', good:'The main roles are covered', maxIdeas:'Most ideas at once', leadsTwo:'leads more than one idea', wants:'Wants to', notAsked:'Not asked yet', wish:{lead:'lead', help:'help', advise:'advise', no:'no'}
   };
   document.documentElement.lang = ar ? 'ar' : 'en';
   document.documentElement.dir = ar ? 'rtl' : 'ltr';
   document.title = T.map + ' · ' + D.team;
 
   var members = D.members || [], projects = D.projects || [], promises = D.promises || [];
+  var guest = D.guest; /* a page for one new person: shows only what is in the data, and no empty sections */
+  if (guest) document.title = T.welcome + ' ' + guest.name;
   var byId = {}; members.forEach(function(m){ byId[m.id] = m; });
   function name(id){ return byId[id] ? byId[id].name : id; }
 
@@ -153,7 +165,8 @@
   function add(id, title, kids){ parts[id] = section(title, kids); }
 
   var app = document.getElementById('app');
-  app.appendChild(el('h1', {}, T.map + ' · ' + D.team));
+  app.appendChild(el('h1', {}, (guest ? T.welcome + ' ' + guest.name : T.map) + ' · ' + D.team));
+  if (guest) app.appendChild(el('div', {'class':'banner'}, T.only));
   app.appendChild(el('div', {'class':'muted'}, T.updated + ' ' + D.updated + (D.updatedBy ? ' ' + T.by + ' ' + D.updatedBy : '')));
   if (D.sources) app.appendChild(el('div', {'class':'muted small'}, D.sources));
   if (D.sample) app.appendChild(el('div', {'class':'banner'}, T.sample));
@@ -274,10 +287,10 @@
       projects.filter(function(p){ return p.stage === i + 1; }).map(function(p){
         var fill = el('i'); fill.style.width = Math.min(100, (p.checksMet || 0) / 15 * 100) + '%';
         return el('div', {'class':'idea small'}, [
-          el('strong', {}, p.name), el('div', {'class':'bar'}, fill),
-          el('div', {'class':'muted'}, T.checks(p.checksMet || 0)),
+          el('strong', {}, p.name), guest && p.about ? el('div', {}, p.about) : '',
+          p.checksMet == null && guest ? '' : el('div', {}, [el('div', {'class':'bar'}, fill), el('div', {'class':'muted'}, T.checks(p.checksMet || 0))]),
           p.status && p.status !== 'active' ? el('div', {'class':'warn'}, T[p.status] || p.status) : '',
-          p.ownershipAgreed ? '' : el('div', {'class':'warn'}, '⚠ ' + T.noOwn),
+          p.ownershipAgreed || (guest && p.ownershipAgreed == null) ? '' : el('div', {'class':'warn'}, '⚠ ' + T.noOwn),
           p.next ? el('div', {}, T.next + ': ' + p.next) : ''
         ]);
       })));
@@ -302,19 +315,38 @@
   })));
   add('cover', T.cover, el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, coverHead)].concat(coverRows, [gapRow]))));
 
-  /* 4. members */
+  /* 4. members, each with the full profile they shared and their part in the ideas */
+  function list(items){ return el('ul', {}, items.map(function(t){ return el('li', {}, t); })); }
+  function fullProfile(m){
+    var rows = [];
+    function row(label, value){ if (value && value.length !== 0) rows.push(el('dt', {}, label), el('dd', {}, value)); }
+    if ((m.built || []).length) row(T.builtBy, list(m.built));
+    (m.profile || []).forEach(function(x){ row(x[0], x[1]); });
+    var mine = [];
+    projects.forEach(function(p){ (p.roles || []).forEach(function(r){ if (r.member === m.id && p.status !== 'stopped') mine.push(p.name + ' · ' + (T[r.role] || r.role) + (r.agreed ? '' : ' · ' + T.proposed)); }); });
+    if (mine.length) row(T.works, list(mine));
+    var had = (D.thoughts || []).filter(function(t){ return (t.by || []).indexOf(m.id) >= 0; }).map(function(t){ return t.what + ' · ' + (T.state[t.state] || t.state); });
+    if (had.length) row(T.hadThoughts, list(had));
+    var wrote = [];
+    projects.forEach(function(p){ Object.keys(p.pages || {}).forEach(function(k){ if (p.pages[k].by === m.id) wrote.push(p.name + ' · ' + T.pages[k - 1]); }); });
+    if (wrote.length) row(T.wrote, list(wrote));
+    var due = promises.filter(function(p){ return p.member === m.id && !p.done; }).map(function(p){ return p.what + (p.by ? ' · ' + p.by : ''); });
+    if (due.length) row(T.promises, list(due));
+    return rows.length ? el('details', {}, [el('summary', {}, T.full), el('dl', {}, rows)]) : '';
+  }
   add('members', T.members, el('div', {'class':'cards'}, members.map(function(m){
     var used = committed(m.id), over = m.hours && Math.max(used, m.spent || 0) > m.hours;
     var fill = el('i'); fill.style.width = m.hours ? Math.min(100, used / m.hours * 100) + '%' : '0';
-    return el('div', {'class':'idea small'}, [
+    return el('div', {'class':'idea small', id:'member-' + m.id}, [
       el('h3', {}, m.name),
       m.brings ? el('div', {}, T.brings + ': ' + m.brings) : '',
       m.needs ? el('div', {}, T.needs + ': ' + m.needs) : '',
       m.limits ? el('div', {}, T.limits + ': ' + m.limits) : '',
       m.until ? el('div', {}, T.until + ': ' + m.until) : '',
       m.spent != null ? el('div', {}, T.spent + ': ' + m.spent) : '',
-      el('div', {'class':over ? 'bar over' : 'bar'}, fill),
-      el('div', {'class':over ? 'warn' : 'muted'}, m.hours ? (over ? '⚠ ' : '') + frac(used, m.hours) + ' ' + T.hours + (over ? ' · ' + T.over : '') + (proposed(m.id) ? ' · ' + T.incl : '') : T.unknown)
+      guest && !m.hours ? '' : el('div', {'class':over ? 'bar over' : 'bar'}, fill),
+      guest && !m.hours ? '' : el('div', {'class':over ? 'warn' : 'muted'}, m.hours ? (over ? '⚠ ' : '') + frac(used, m.hours) + ' ' + T.hours + (over ? ' · ' + T.over : '') + (proposed(m.id) ? ' · ' + T.incl : '') : T.unknown),
+      fullProfile(m)
     ]);
   })));
 
@@ -355,6 +387,72 @@
 
   if ((D.ways || []).length) add('ways', T.ways, el('ul', {}, D.ways.map(function(w){ return el('li', {}, w); })));
 
+  /* 6b. what exists now */
+  var built = [];
+  projects.forEach(function(p){ (p.built || []).forEach(function(b){ built.push({p:p.name, b:b, date:b.date}); }); });
+  if (built.length) add('built', T.built, folded([T.idea, T.what, T.member, T.decided], newest(built).map(function(x){
+    var safe = /^https:\/\//.test(x.b.link || '');
+    return [x.p, el('td', {}, safe ? el('a', {href:x.b.link, rel:'noopener', target:'_blank'}, x.b.what) : x.b.what), (x.b.by || []).map(name).join(ar ? '، ' : ', '), x.b.date || ''];
+  }), 8));
+
+  /* 6c. try a combination: nothing is saved, the text goes back to Claude */
+  if (!guest && act.length && members.length) (function(){
+    var pick = {}, cells = [], box = el('div'), text = el('textarea', {readonly:'', 'aria-label':T.copy});
+    var kinds = ['lead','helper','challenger'];
+    function now(p, id){ var r = (p.roles || []).filter(function(x){ return x.member === id; })[0]; return r || null; }
+    function hoursFor(p, id, role){ var r = now(p, id); return r && r.role === role && r.hours ? r.hours : {lead:4, helper:2, challenger:1}[role]; }
+    function fillIn(){ act.forEach(function(p, i){ members.forEach(function(m){ var r = now(p, m.id); pick[i + '|' + m.id] = r ? r.role : ''; }); }); cells.forEach(function(c){ c.s.value = pick[c.k]; }); }
+    function show(){
+      box.textContent = ''; var lines = [];
+      act.forEach(function(p, i){
+        var on = members.filter(function(m){ return pick[i + '|' + m.id]; }), warn = [];
+        function has(role){ return on.filter(function(m){ return pick[i + '|' + m.id] === role; }); }
+        if (has('lead').length !== 1) warn.push(has('lead').length ? T.twoLeads : T.noLead);
+        if (!has('challenger').length) warn.push(T.noChallenger);
+        var miss = (p.needs || []).filter(function(n){ return n.by ? !n.by.some(function(id){ return pick[i + '|' + id]; }) : !n.covered; }).map(function(n){ return n.what; });
+        if (miss.length) warn.push(T.uncovered + ': ' + miss.join(ar ? '، ' : ', '));
+        on.forEach(function(m){ if ((p.interest || {})[m.id] === 'no') warn.push(m.name + ': ' + T.saidNo); });
+        box.appendChild(el('div', {'class':'idea small'}, [el('strong', {}, p.name)].concat(warn.length ? warn.map(function(w){ return el('div', {'class':'warn'}, '⚠ ' + w); }) : [el('div', {}, '✓ ' + T.good)])));
+        lines.push(p.name + ': ' + (on.map(function(m){ return m.name + ' (' + T[pick[i + '|' + m.id]] + ')'; }).join(ar ? '، ' : ', ') || T.none));
+      });
+      members.forEach(function(m){
+        var mine = act.map(function(p, i){ return [p, pick[i + '|' + m.id]]; }).filter(function(x){ return x[1]; });
+        var h = mine.reduce(function(s, x){ return s + hoursFor(x[0], m.id, x[1]); }, 0), warn = [];
+        if (m.hours && h > m.hours) warn.push(frac(h, m.hours) + ' ' + T.hours + ' · ' + T.over);
+        if (m.maxIdeas && mine.length > m.maxIdeas) warn.push(T.maxIdeas + ': ' + m.maxIdeas);
+        if (mine.filter(function(x){ return x[1] === 'lead'; }).length > 1) warn.push(T.leadsTwo);
+        if (warn.length) box.appendChild(el('div', {'class':'warn small'}, '⚠ ' + m.name + ': ' + warn.join(' · ')));
+      });
+      text.value = T.proposal + '\n' + lines.join('\n');
+    }
+    var rows = members.map(function(m){
+      return el('tr', {}, [el('th', {}, m.name)].concat(act.map(function(p, i){
+        var k = i + '|' + m.id, wish = (p.interest || {})[m.id];
+        var s = el('select', {'aria-label':m.name + ' · ' + p.name}, [el('option', {value:''}, '–')].concat(kinds.map(function(r){ return el('option', {value:r}, T[r]); })));
+        s.addEventListener('change', function(){ pick[k] = s.value; show(); }); cells.push({k:k, s:s});
+        return el('td', {}, [s, el('div', {'class':'muted small'}, wish ? T.wants + ': ' + (T.wish[wish] || wish) : T.notAsked)]);
+      })));
+    });
+    var reset = el('button', {type:'button'}, T.reset); reset.addEventListener('click', function(){ fillIn(); show(); });
+    fillIn(); show();
+    add('combine', T.combine, [el('p', {'class':'muted small'}, T.combineHelp),
+      el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, [el('th', {}, T.member)].concat(act.map(function(p){ return el('th', {}, p.name); })))].concat(rows))),
+      el('p', {}, reset), box, el('p', {'class':'small'}, T.copy), text]);
+  })();
+
+  /* 6d. for a new person */
+  if (guest) {
+    var g = [];
+    if (guest.why) g.push(el('p', {}, el('strong', {}, guest.why)));
+    if ((guest.know || []).length) g.push(el('h3', {}, T.know), list(guest.know));
+    if (guest.task) g.push(el('h3', {}, T.firstTask), el('p', {}, guest.task));
+    if ((guest.later || []).length) g.push(el('h3', {}, T.later), list(guest.later));
+    add('welcome', T.whyYou, g);
+    ['customers','strength','move','who','cover','promises','helpers','decisions','ways'].forEach(function(k){ delete parts[k]; });
+    if (!members.length) delete parts.members;
+    if (!projects.length) delete parts.ideas;
+  }
+
   /* 7. the team's own sections: text, a list or a table */
   (D.extra || []).forEach(function(x, i){
     add('extra:' + (x.id || i + 1), x.title, [x.text ? el('p', {}, x.text) : '',
@@ -364,7 +462,7 @@
 
   /* 8. the team's order. Customers can move but not be hidden. */
   var L = D.layout || {}, hide = (L.hide || []).filter(function(k){ return k !== 'customers'; });
-  var usual = ['customers','strength','move','who','ideas','thoughts','helpers','needs','studies','cover','members','promises','decisions','ways'];
+  var usual = ['welcome','customers','strength','move','built','who','combine','ideas','thoughts','helpers','needs','studies','cover','members','promises','decisions','ways'];
   var nav = app.appendChild(el('nav', {'class':'small'}));
   (L.order || []).concat(usual, Object.keys(parts)).forEach(function(k){
     if (parts[k] && hide.indexOf(k) < 0) {

@@ -45,7 +45,7 @@ Follow `references/invite.md`, also for "make our start page": an invitation the
 
 ## Connections and possible members
 
-Read `references/people.md` when a member mentions someone who could help or join, says a customer is happy (the best moment to ask for one introduction), or asks what a newcomer may see. First settle which it is: help with one thing, or a possible member. For help, note the person without a name in the project record and draft the request. For a possible member, write down the need, and give the contact the name in a message the member sends. For a newcomer, make the `for-[name].md` file for the step they are at; only the contact moves someone to the next step.
+Read `references/people.md` when a member mentions someone who could help or join, says a customer is happy (the best moment to ask for one introduction), or asks what a newcomer may see. First settle which it is: help with one thing, or a possible member. For help, note the person without a name in the project record and draft the request. For a possible member, write down the need, and give the contact the name in a message the member sends. For a newcomer, make their own page for the step they are at; only the contact moves someone to the next step.
 
 ## When a skill gets in the way
 
@@ -73,7 +73,7 @@ Ask what became of their last promise if they do not say. What they noticed ofte
 
 `references/team.md` sets the type. Whichever way a record gets there, first do two things:
 
-- **Ask what may be shared,** as the protocol says, and say who will read it: every member of the team. For a profile, show the full text and let them remove anything.
+- **Ask what may be shared,** as the protocol says, and say who will read it: every member of the team. For a profile, show the full text and let them remove anything, say that it appears in full on the team map, and ask which lines should stay off the map and what newcomers may see.
 - **Check the destination is private,** as `references/protocol.md` says, and wait for the answer before any upload steps.
 
 Then, by type:

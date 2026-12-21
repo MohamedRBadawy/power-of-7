@@ -28,7 +28,7 @@ From then on, a new member needs only two things: access, and the address. Whoev
 ## Making it your own
 
 - **How the skills work.** When one gets in the way, a member says "The skill should ..." and Claude writes a short note. Once a month the team picks one change. It goes under "How we work" in the `team.md` at the top of your shared space, and the skills follow it from then on, with nothing to reinstall. With no shared space, send members the changed `team.md` to attach.
-- **The map.** Say "Change the map": sections can be moved, hidden or added.
+- **The map.** Say "Change the map": sections can be moved, hidden or added. It has a "Try a combination" table, where you change who does what and see at once what each idea would lack and who would be over their time.
 - **For every team.** If your change would help others, Claude writes a short text with no names or ideas in it, which you can post under **Issues** at the top of the public Power of 7 page. Improvements start there.
 - **New versions.** The number in [VERSION](VERSION) is the newest. To update, start a new chat, attach your current `team.md`, and send the text from step 1 of the first page again. Your settings and changes are kept.
 
@@ -44,7 +44,7 @@ Fill in `review-guide-template.md` on your own computer. Attach it with their pr
 
 ## What is recorded
 
-The [documentation protocol](skills/power-of-7-member/references/protocol.md) says what is recorded, by whom and where. People from outside are described, not named, unless they agree. Anyone can have their profile removed at any time. On GitHub, a deleted file stays in the history; Claude explains what is left and how to clear it.
+The [documentation protocol](skills/power-of-7-member/references/protocol.md) says what is recorded, by whom and where. People from outside are described, not named, unless they agree. Members see each other's full profile as each one shared it; a new person sees only the parts a member marked as fine for newcomers. Anyone can have their profile removed at any time. On GitHub, a deleted file stays in the history; Claude explains what is left and how to clear it.
 
 ## The skills
 
@@ -52,8 +52,8 @@ The [documentation protocol](skills/power-of-7-member/references/protocol.md) sa
 |---|---|
 | `power-of-7-discovery` | The 10-minute profile, and a full 45-minute conversation for people who stay ("Start my discovery" / "ابدأ جلسة الاكتشاف") |
 | `power-of-7-member` | The way in, invitations, weekly messages, connections, profiles, time, new teams |
-| `power-of-7-project` | One idea through five stages to revenue: studies, credit for each thought, needs, roles, ownership, evidence |
+| `power-of-7-project` | One idea through five stages to revenue: studies, credit for each thought, needs, roles, ownership, evidence; matching people to several ideas |
 | `power-of-7-synthesis` | The weekly session: thoughts that need an answer, one introduction, decisions, promises |
-| `power-of-7-map` | The one shared page |
+| `power-of-7-map` | The one shared page, and a separate page for each new person |
 
 If you use Python: copy `team.md` to `team.local.md`, fill it in, and run `python package.py team.local.md`.

@@ -17,6 +17,15 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 **Problem and who has it:**
 **Riskiest assumption:**
 **Ownership agreement:** [where it is kept, "not agreed yet", or "one person"]
+**Newcomers may see:** [what everyone working on the idea agreed to show, or "nothing yet"]
+
+## Built so far
+- YYYY-MM-DD: [what exists now and can be used or shown, who made it, link if there is one]
+
+## Interest
+| Member | Wants to |
+|---|---|
+| | lead / help / advise / no |
 
 ## Roles for this stage
 | Role | Who | Proposed or agreed | Hours a week | Why |
@@ -75,6 +84,15 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 **المشكلة ومن يعانيها:**
 **الافتراض الأخطر:**
 **اتفاق الملكية:** [مكان حفظه، أو "لم يُتفق عليه بعد"، أو "شخص واحد"]
+**ما يراه الشخص الجديد:** [ما اتفق العاملون على الفكرة على عرضه، أو "لا شيء بعد"]
+
+## ما بُني حتى الآن
+- YYYY-MM-DD: [ما هو موجود الآن ويمكن استخدامه أو عرضه، ومن صنعه، ورابط إن وُجد]
+
+## الاهتمام
+| العضو | يريد |
+|---|---|
+| | قيادة / مساعدة / مشورة / لا |
 
 ## أدوار هذه المرحلة
 | الدور | من | مقترح أم موافَق عليه | ساعات أسبوعياً | السبب |

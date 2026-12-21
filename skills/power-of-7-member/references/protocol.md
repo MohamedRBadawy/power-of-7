@@ -79,8 +79,12 @@ Where a step in a skill says something different, "How we work" wins, in every s
 
 ```markdown
 **Joined:** YYYY-MM-DD · **Last updated:** YYYY-MM-DD
+**Newcomers may see:** name / what they bring / what they have built / full profile / nothing · **Not on the map:** [lines, or "nothing"]
 **تاريخ الانضمام:** YYYY-MM-DD · **آخر تحديث:** YYYY-MM-DD
+**ما يراه الشخص الجديد:** الاسم / ما يقدمه / ما بناه / الملف كاملاً / لا شيء · **لا يظهر على الخريطة:** [سطور، أو "لا شيء"]
 ```
+
+"Newcomers may see" is each member's own choice, about themselves, and can change at any time. If it is missing, show nothing about them until they are asked. "Not on the map" keeps a line of the profile off the team map, on every update.
 
 **Weekly message:**
 

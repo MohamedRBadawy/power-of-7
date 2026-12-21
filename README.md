@@ -47,17 +47,18 @@ From here you can follow Claude. Claude does not carry anything over between cha
 | In the first week with a partner | "Let's settle ownership" | It asks the questions one by one. It will not help collect money before you have agreed |
 | Every week, each member | "My week" | What you did, what you noticed, what is next. A few short replies |
 | Every week, one member | "Prepare the weekly session" | It puts everyone's thoughts side by side, with who could answer each |
-| Any time | "Show the team map" | One page with customers, ideas, people and who thought of what |
+| With more people or ideas | "Who should work on which idea?" | Two different mixes to choose from, with what each would lack |
+| Any time | "Show the team map" | One page with customers, ideas, what is built, everyone's full profile and who thought of what |
 | Day 30 | "Where are we?" | If nobody has paid or committed, change the idea, pause it or stop it |
 
-In Arabic: «ابدأ Power of 7»، «عندنا فكرة»، «ندرس الفكرة»، «مين ممكن يساعدنا»، «اعزم حد»، «نتفق على الملكية»، «أسبوعي»، «حضّر الجلسة»، «خريطة الفريق»، «المشروع وصل فين».
+In Arabic: «ابدأ Power of 7»، «عندنا فكرة»، «ندرس الفكرة»، «مين ممكن يساعدنا»، «اعزم حد»، «نتفق على الملكية»، «أسبوعي»، «حضّر الجلسة»، «خريطة الفريق»، «مين يشتغل على إيه»، «المشروع وصل فين».
 
 ## Bringing someone in
 
 Do these in order. **Do not give anyone access to your records before the last step.**
 
 1. **Invite.** Write "Invite someone". Claude gives you one message to send. The person pastes it into their own Claude, answers five questions, and gets a short profile. They install nothing, and you see it only if they send it to you.
-2. **Show a little at a time.** Write "What may a new person see?" Claude makes a file with only what fits this step. You approve every line, then send it.
+2. **Show a little at a time.** Write "What may a new person see?" Claude makes a page just for them: why you invited them, what has been built so far, and what the team and each member agreed to show. You approve every line, then send it.
 3. **Try one small task together,** for a week or two. Skip this with someone you already work with.
 4. **Welcome them as a member.** Write "Make our start page". Claude gives you a page that tells them what to install and what to say, and you send it with the five `.skill` files, by email or in a chat, like any other file.
 
