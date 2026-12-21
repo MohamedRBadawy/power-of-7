@@ -8,14 +8,18 @@ Whatever a member tells you starts as **only for them**. It becomes a team fact 
 - **Only for them** means you may use it to answer them, in their own chat. Never put it, or a hint of it, in a record, a map, a brief or a message to others, not even as a reason ("she is busy for a personal reason"). If they want it kept, give them `my-notes.md` to store on their own device, never in the shared space.
 - **No assumptions.** What you infer is a question to ask them, not a fact. If nobody confirmed it, leave it out or write that it is not known.
 - **Other people:** use what they shared in the records. If a member tells you something about someone else, do not record it; that person decides.
+- **Say when sharing would help.** If something they keep private would clearly help the team, tell them so, to them only and once: what it would change, and a wording that gives away less ("I can take less work after June"). They decide.
 - They can change their mind either way, at any time.
 
 ## What gets recorded
 
+A team needs only three: **profile, weekly message and project**. Use the others when there is a reason: a session record if you meet, a decision record for a big choice, a separate contribution for work worth keeping on its own. Folders are made when the first file goes in.
+
 | Record | Who writes it | When | Who sees it | File |
 |---|---|---|---|---|
 | Profile | The member | On joining, then every 3 months | Members | `members/firstname-lastname.md` |
-| Contribution | Whoever did the work | As it happens | Members | `contributions/YYYY-MM-DD-name-short-title.md` |
+| Weekly message | Each member | Once a week | Members | `contributions/YYYY-MM-DD-name-week.md` |
+| Contribution | Whoever did the work | For work worth its own record | Members | `contributions/YYYY-MM-DD-name-short-title.md` |
 | Session record | Whoever runs the session | After each session | Members | `sessions/YYYY-MM-DD.md` |
 | Project | Whoever updates the idea, using the project skill | When roles, tasks or stage change | Members | `projects/short-name.md` |
 | Decision | Whoever leads the decision | For decisions that are hard to undo or costly (see `decisions.md`) | Members | `decisions/YYYY-MM-DD-short-title.md` |
@@ -42,6 +46,34 @@ Whatever a member tells you starts as **only for them**. It becomes a team fact 
 **Joined:** YYYY-MM-DD · **Last updated:** YYYY-MM-DD
 **تاريخ الانضمام:** YYYY-MM-DD · **آخر تحديث:** YYYY-MM-DD
 ```
+
+**Weekly message:**
+
+```markdown
+# Week to YYYY-MM-DD: [name]
+
+- **Date:** YYYY-MM-DD
+- **By:** [name]
+- **Project:** [name, or "none"]
+- **Last promise:** yes / no / dropped / none
+- **Did:** [one or two sentences]
+- **Next:** [one result you could check, by YYYY-MM-DD, or "nothing"]
+- **Hours spent:** [number, or "not given"]
+```
+
+```markdown
+# أسبوع حتى YYYY-MM-DD: [الاسم]
+
+- **التاريخ:** YYYY-MM-DD
+- **بواسطة:** [الاسم]
+- **المشروع:** [الاسم، أو "لا يوجد"]
+- **التعهد السابق:** نعم / لا / أُلغي / لا يوجد
+- **ما أنجزته:** [جملة أو جملتان]
+- **التالي:** [نتيجة يمكن التحقق منها، قبل YYYY-MM-DD، أو "لا شيء"]
+- **الساعات الفعلية:** [رقم، أو "غير مذكور"]
+```
+
+"Next" is a promise. "Last promise" says what became of the one before; if it is `no`, repeat it in "Next" with its first due date.
 
 **Contribution** (dated the day the work was done):
 
@@ -113,6 +145,6 @@ Whatever a member tells you starts as **only for them**. It becomes a team fact 
 
 "Done?" is `yes`, `no` or `dropped` (`نعم`، `لا`، `أُلغي`). At the start of a session record, carry over every promise from the previous one that is still `no`, keeping its original date and adding "(from YYYY-MM-DD)" / "(من YYYY-MM-DD)", the session where it was first made. If its owner gives a new date, put that in "By when" and add the first one to the note: "(from YYYY-MM-DD, was due YYYY-MM-DD)" / "(من YYYY-MM-DD، وكان موعده YYYY-MM-DD)". The latest record therefore always holds every open promise.
 
-**Counting promises kept:** in the last four session records, out of the promises whose first due date has passed, those marked `yes`. A new date does not remove a late promise from the count; a dropped one is left out.
+**Counting promises kept:** in the last four weeks of messages and session records, each promise once, out of the promises whose first due date has passed, those marked `yes`. A new date does not remove a late promise from the count; a dropped one is left out.
 
 "Offered" is the hours from the profile times the weeks since the last session, or since they joined if that is later; at a first session, one week. Each person gives their own "Spent" and "Energy"; write "-" for whatever they do not want to share, "not known" if there is no profile, and never estimate it for them. A decision's "What happened" and "Lesson" may be filled in by whoever runs the review, if the people who decided agree.

@@ -10,11 +10,13 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 **Created:** YYYY-MM-DD · **Last updated:** YYYY-MM-DD by [name]
 **Status:** active / paused / stopped
 **Stage:** [1-5 and name]
+**Customer proof:** paid / committed / none yet, [what, from what kind of customer, YYYY-MM-DD]
+**30-day check:** YYYY-MM-DD
 **Checks met:** [n] of 15
 **Next step:** [one line]
 **Problem and who has it:**
 **Riskiest assumption:**
-**Ownership agreement:** [where it is kept, or "not agreed yet"]
+**Ownership agreement:** [where it is kept, "not agreed yet", or "one person"]
 
 ## Roles for this stage
 | Role | Who | Proposed or agreed | Hours a week | Why |
@@ -56,11 +58,13 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 **أُنشئ:** YYYY-MM-DD · **آخر تحديث:** YYYY-MM-DD بواسطة [الاسم]
 **الحالة:** نشط / متوقف مؤقتاً / متوقف
 **المرحلة:** [1-5 والاسم]
+**إثبات العملاء:** دفع / التزم / لا يوجد بعد، [ماذا، ومن أي نوع من العملاء، YYYY-MM-DD]
+**مراجعة الثلاثين يوماً:** YYYY-MM-DD
 **الشروط المتحققة:** [ن] من 15
 **الخطوة التالية:** [سطر واحد]
 **المشكلة ومن يعانيها:**
 **الافتراض الأخطر:**
-**اتفاق الملكية:** [مكان حفظه، أو "لم يُتفق عليه بعد"]
+**اتفاق الملكية:** [مكان حفظه، أو "لم يُتفق عليه بعد"، أو "شخص واحد"]
 
 ## أدوار هذه المرحلة
 | الدور | من | مقترح أم موافَق عليه | ساعات أسبوعياً | السبب |

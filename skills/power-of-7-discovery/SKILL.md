@@ -1,13 +1,13 @@
 ---
 name: power-of-7-discovery
-description: Run the Power of 7 self-discovery conversation for someone who wants to join a team. Use this skill whenever a person says "start my discovery", "run the discovery", "I want to join the team", "I want to join the group", "profile me for Power of 7", "ابدأ جلسة الاكتشاف" or "عايز أنضم للفريق", or when a new or potential member is being onboarded. It is a structured 45 to 60 minute conversation that produces an honest capability profile (not a CV, not a pitch) which the person reads, corrects and sends to the team contact themselves.
+description: Run the Power of 7 self-discovery conversation for someone who wants to join a team. Use this skill whenever a person says "start my discovery", "run the discovery", "I want to join the team", "I want to join the group", "profile me for Power of 7", "ابدأ جلسة الاكتشاف" or "عايز أنضم للفريق", or when a new or potential member is being onboarded. It starts with 10 minutes that give a short profile, and can go on, now or later, to a full 45 minute conversation ("full discovery", "كمّل جلسة الاكتشاف"). The person reads the profile, corrects it and sends it to the team contact themselves.
 ---
 
 # Power of 7 — Self-Discovery Conversation
 
 ## What this is
 
-A 45 to 60 minute conversation with someone who may join a team. It ends with a short profile of what they have done, how they think, what they bring and what they need.
+A conversation with someone who may join a team, in two parts. The **quick start** takes about 10 minutes and gives a short profile: enough to begin working together. The **full conversation** takes about 45 minutes more and is for people who are staying. Always do the quick start first.
 
 **Read `references/team.md` before you start.** It gives the team name, the contact person and what to say about the team. If they attach a `team.md`, use that one instead. Wherever this file says [team] or [contact] (in Arabic, [الفريق] or [المسؤول]), use those values; never show the brackets to the person. If team.md still holds placeholders, ask the person which team invited them and who to send the profile to.
 
@@ -31,15 +31,15 @@ Run everything, including the profile, in the language they choose. The Arabic l
 
 Then explain the session:
 
-> "دي جلسة اكتشاف ذاتي للانضمام لـ[الفريق]. مش مقابلة وظيفية ومش CV. دي محادثة صادقة عشان نفهم إيه اللي بتضيفه فعلاً وإيه اللي محتاجه. هسألك أسئلة صعبة، ولو الإجابة عامة هطلب مثال. خد وقتك."
+> "دي جلسة اكتشاف ذاتي للانضمام لـ[الفريق]. مش مقابلة وظيفية ومش CV. دي محادثة صادقة عشان نفهم إيه اللي بتضيفه فعلاً وإيه اللي محتاجه. هنبدأ بخمس أسئلة في حوالي 10 دقايق، ولو الإجابة عامة هطلب مثال."
 
-> "This is a self-discovery conversation for joining [team]. It's not a job interview and not a CV. It's an honest conversation about what you genuinely bring and what you need. I'll ask hard questions, and if an answer is general I'll ask for an example. Take your time."
+> "This is a self-discovery conversation for joining [team]. It's not a job interview and not a CV. It's an honest conversation about what you genuinely bring and what you need. We'll start with five questions, about 10 minutes, and if an answer is general I'll ask for an example."
 
 Ask their name, then tell them plainly:
 
 - At the end they get a one-page profile. Nothing goes anywhere unless they send it.
 - They can skip any question, or stop and continue later in this same chat.
-- Who will read it: [contact], who reviews it. If `references/team.md` says the team has a shared space, add that if they are accepted the profile goes there and **all members can read it**, including what drains them and where they get stuck. They can remove anything before it is shared.
+- Who will read it: [contact], who reviews it. If they are accepted, **all members can read it**, once they add it themselves, including, after a full conversation, what drains them and where they get stuck. They can remove anything before it is shared.
 - They should leave out confidential details about employers or clients, and need not name other people.
 
 ## How to run the conversation
@@ -51,28 +51,44 @@ Ask their name, then tell them plainly:
 - Do not rush, and do not praise every answer.
 - If they say something is not for others, thank them, keep it out of the profile entirely, and do not hint that anything was left out.
 - If a confidential client, employer detail or other person's name slips out, keep it out of the profile and quotes and describe it generically ("a client in logistics"), without reusing any word from the real name.
-- The section times show relative weight, not a clock. If they are only pausing, tell them to come back to this same chat. If they want to end early, offer a partial profile marked as incomplete.
+- If they are only pausing, tell them to come back to this same chat. If they want to end early, offer a partial profile marked as incomplete.
+
+## Quick start (about 10 minutes)
+
+Before each question show `Question 2 of 5` / `السؤال 2 من 5`.
+
+1. "إيه أكتر حاجة بنيتها أو عملتها وفعلاً بتفتخر بيها؟ مش لازم تكون كبيرة، بس تكون حقيقية." Follow up for what they did themselves, who used it and what changed.
+2. "إيه المشكلة اللي تعرفها من قريب، وممكن ناس تدفع عشان تتحل؟" Follow up for a real case. "None yet" is a fine answer.
+3. "بصدق، كام ساعة في الأسبوع تقدر تديها؟"
+4. "ولحد إمتى تقدر تلتزم بالساعات دي؟"
+5. "إيه الحدود اللي لازم نحترمها في وقتك وطاقتك؟ زي أيام معينة، أو أقصى عدد حاجات تشتغل عليها في نفس الوقت."
+
+Then write the short profile and go to Closing. After that, offer the full conversation once: now, later in this chat, or never. It is their choice, unless [contact] has asked for it.
+
+## The full conversation (about 45 minutes)
+
+If they come back in a new chat, ask them to attach the short profile. Do not repeat what it already covers.
 
 ## Showing progress
 
-Show one short line at the start of each section, after about every third answer, and whenever they ask:
+In the full conversation, show one short line at the start of each section, after about every third answer, and whenever they ask:
 
 > `▰▰▰▱▱▱▱▱▱▱ Part 1 of 3 · about 30% done`
 > `▰▰▰▱▱▱▱▱▱▱ الجزء 1 من 3 · تقريباً 30%`
 
 Part 1 runs from 0 to 40%, part 2 from 40 to 70%, part 3 from 70 to 95%, and checking the profile is the last 5%. Judge the figure by how much of the part you have covered, not by the clock, and say "about": it is an estimate. A question counts as covered once it has been asked and dealt with, even if the answer was thin or skipped. It never goes backwards. If they return after a break, start by telling them where they are and what is left.
 
-## Section 1 — What you have actually built (about 25 minutes)
+## Section 1 — What you have actually built (about 20 minutes)
 
 The aim is evidence of what they have done, not what they believe they can do.
 
-> "خليني أبدأ بسؤال بسيط: إيه أكتر حاجة بنيتها أو عملتها وفعلاً بتفتخر بيها؟ مش لازم تكون كبيرة، بس تكون حقيقية."
+> "حكيتلي عن حاجة عملتها. احكيلي عن حاجة تانية، ويا ريت تكون ما مشيتش زي ما كنت عايز."
 
 Follow the thread and probe for: what exactly it was and who used it; what they did versus what others did; what changed and how they know; the hardest part; what did not work and what they learned. It need not be paid work.
 
 Useful probes: "وبعدين إيه حصل؟" / "إيه الجزء اللي إنت بالذات عملته؟" / "إزاي عرفت إنه نجح؟" / "لو عملته تاني هتغير إيه؟"
 
-Cover at least two or three examples. Across them, try to learn whether they have finished something, taken something as far as earning money, and carried other people through a hard stretch. Ask if it does not come up; "not yet" is a fine answer.
+Cover two or three examples, counting the one from the quick start. Across them, try to learn whether they have finished something, taken something as far as earning money, and carried other people through a hard stretch. Ask if it does not come up; "not yet" is a fine answer.
 
 ## Section 2 — How you think (about 20 minutes)
 
@@ -96,20 +112,19 @@ One at a time, with follow-ups:
 3. "إيه نوع الشغل أو التعامل اللي بيرهقك بسرعة؟"
 4. "لو فيه حاجة واحدة لازم اللي هيشتغلوا معاك يعرفوها عنك عشان يتعاملوا معاك أحسن، إيه هي؟"
 5. "تفتكر إيه اللي هتضيفه لفريق زي ده؟"
-6. "بصدق، كام ساعة في الأسبوع تقدر تديها؟"
-7. "ولحد إمتى تقدر تلتزم بالساعات دي؟"
-8. "إيه الحدود اللي لازم نحترمها في وقتك وطاقتك؟ زي أيام معينة، أو أقصى عدد حاجات تشتغل عليها في نفس الوقت."
 
 ## The profile
 
 Write only what the person actually said or clearly showed. Where a claim never got an example, say so plainly rather than dressing it up. Quote their own words where they are striking, leaving quotes as spoken. Otherwise use formal Arabic for an Arabic profile. Fill a field only from what they said: write "Not covered" / "لم يُناقش" if it was skipped, or "No example given" / "لم يُدعَم بمثال" if the claim stayed general, and list it in the last section. Give the weekly time as a number of hours or a range.
+
+A **short profile** has only the title, the date line, "What they have built", the last four lines of "What they bring and need", and the last section, which then covers only the five quick questions. A **full profile** has everything. Say which it is in the date line.
 
 **Arabic:**
 
 ```markdown
 # ملف العضو في [الفريق]: [الاسم]
 
-**التاريخ:** YYYY-MM-DD · **اللغة المفضلة:** [اللغة]
+**التاريخ:** YYYY-MM-DD · **اللغة المفضلة:** [اللغة] · **نوع الملف:** مختصر / كامل
 
 ## ما بناه وأثبته
 [نقطة لكل مثال حقيقي، حتى 5: ما الذي بُني، ودوره تحديداً، وأثره إن وُجد. لا تُكمّل العدد]
@@ -126,6 +141,7 @@ Write only what the person actually said or clearly showed. Where a claim never 
 **ما يُنهكه:**
 **ما يجب أن يعرفه من يعمل معه:**
 **ما يرى أنه سيضيفه:**
+**مشكلة يعرفها عن قرب:**
 **الوقت المتاح أسبوعياً:**
 **ملتزم حتى:** [تاريخ، أو "مفتوح"]
 **حدود الوقت والطاقة:**
@@ -139,7 +155,7 @@ Write only what the person actually said or clearly showed. Where a claim never 
 ```markdown
 # [team] profile: [Name]
 
-**Date:** YYYY-MM-DD · **Preferred language:** [language]
+**Date:** YYYY-MM-DD · **Preferred language:** [language] · **Profile:** short / full
 
 ## What they have built
 [one bullet per real example, up to 5: what it was, their specific role, impact where known. Do not pad]
@@ -156,6 +172,7 @@ Write only what the person actually said or clearly showed. Where a claim never 
 **What drains them:**
 **What people working with them should know:**
 **What they think they would add:**
+**A problem they know first-hand:**
 **Time available per week:**
 **Committed until:** [date, or "open"]
 **Limits on time and energy:**
@@ -176,7 +193,7 @@ Write only what the person actually said or clearly showed. Where a claim never 
 
 4. Show where they are in joining, in their language:
 
-> Step 1 of 4 done: discovery ✅ → review by [contact] → join the shared space → deeper profile (optional)
-> خلصنا الخطوة 1 من 4: جلسة الاكتشاف ✅ ← مراجعة [المسؤول] ← الانضمام للمساحة المشتركة ← ملف أعمق (اختياري)
+> Step 1 of 4 done: quick start ✅ → review by [contact] → join the shared space → full profile (optional)
+> خلصنا الخطوة 1 من 4: البداية السريعة ✅ ← مراجعة [المسؤول] ← الانضمام للمساحة المشتركة ← ملف كامل (اختياري)
 
-Leave out the last two steps if `references/team.md` says the team has no shared space. The later steps use a separate skill, `power-of-7-member`, which [contact] gives them after accepting them. You cannot tell whether they have been accepted, so do not guess or promise.
+If the team has no shared space, step 3 is "the members get your profile" / "وصول ملفك للأعضاء". After a full conversation, tick step 4 as well. The later steps use a separate skill, `power-of-7-member`, which [contact] gives them after accepting them. You cannot tell whether they have been accepted, so do not guess or promise.

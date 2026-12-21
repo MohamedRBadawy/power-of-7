@@ -1,22 +1,24 @@
 # Map data
 
-Keep the shape of the sample in `assets/team-map.html`. Records may be in Arabic or English: match them by their labels and by people's names. If a name in a record matches no profile, or could match two, ask who it is; a member with no profile goes in with a name only.
+Keep the shape of the sample in `assets/team-map.html`. Records may be in Arabic or English: match them by their labels and by people's names. If a name in a record matches no profile, or could match two, ask who it is; a member with no profile goes in with their name and whatever a project record says about them.
 
 | Field | Take it from | Notes |
 |---|---|---|
 | `lang` | The team's working language | `en` or `ar`; `ar` turns the page right to left |
 | `team`, `updated`, `updatedBy` | `team.md`, today, the person asking | |
+| `lastRecord` | The date of the newest record you read, not today | YYYY-MM-DD |
 | `sources` | What you actually read | For example "4 profiles, 2 projects; no session records" |
 | `members[].id`, `name` | Profile | `id` is a short unique word |
 | `members[].brings`, `needs` | Profile | One short line each; empty if the profile has none |
-| `members[].hours`, `until`, `limits` | Profile: hours a week, "Committed until", "Limits" | Hours is one number: the lower end of a range, or `null` if not given. `until` is a date or empty. `limits` is one short line, without health or family reasons |
-| `members[].spent` | Latest session record, "Spent" | Hours a week, or `null` if not given |
+| `members[].hours`, `until`, `limits` | Profile: hours a week, "Committed until", "Limits"; hours may come from a project record if there is no profile | Hours is one number: the lower end of a range, or `null` if not given. `until` is a date or empty. `limits` is one short line, without health or family reasons |
+| `members[].spent` | The member's latest weekly message, or "Spent" in the latest session record | Hours a week, or `null` if not given |
 | `members[].evidence` | "What they have built", or evidence in a project record that names them | Keys `"1"` to `"5"`, the stages. Add one only for something they have done that fits that stage, in a few words. No example, no key. |
-| `projects[]` | Project records | `stage` 1 to 5, `status` `active`/`paused`/`stopped`, `checksMet` from "Checks met", `ownershipAgreed` true/false, `next` from "Next step" |
+| `projects[]` | Project records | `stage` 1 to 5, `status` `active`/`paused`/`stopped`, `checksMet` from "Checks met", `ownershipAgreed` true/false (true for a one-person idea), `next` from "Next step" |
+| `projects[].proof`, `check30` | "Customer proof", "30-day check" | `{"level": "paid"/"committed"/"none", "what": one line without the customer's name, "date": YYYY-MM-DD}`; `check30` is a date |
 | `projects[].needs[]` | "What this idea needs" | `what`; `kind` is `skill`/`experience`/`field`; `covered` is true only if the record names a member with evidence |
 | `projects[].roles[]` | Roles table | `member` is an `id`; `role` is `lead`/`helper`/`challenger`, one entry per role; if a later session record says something different, say so and offer to update the project first; `agreed` is false while proposed; `hours` a week |
-| `promises[]` | The latest session record only, since open promises are carried into it | Open ones only: `member`, `what`, `by` (YYYY-MM-DD), `done` false |
-| `kept` | The last four session records | `{"done": n, "due": n}` for the whole team, counted as `references/protocol.md` says; each promise once, by its latest state. `null` with no session records |
+| `promises[]` | The latest session record, plus each member's "Next" in a weekly message dated after it | Open ones only: `member`, `what`, `by` (YYYY-MM-DD), `done` false |
+| `kept` | The last four weeks of weekly messages and session records | `{"done": n, "due": n}` for the whole team, counted as `references/protocol.md` says; each promise once, by its latest state. `null` if nothing has come due |
 | `suggestion` | `references/decisions.md` | `move` and `why`, one line each, for the team, from shared records only |
 
 Write the text values in the map's language, and keep names as they are in the profiles.

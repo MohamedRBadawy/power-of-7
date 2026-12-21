@@ -1,25 +1,25 @@
 ---
 name: power-of-7-member
-description: For people already accepted into a Power of 7 team. Also for anyone who wants to start a new team. Use this skill whenever someone says "start a new team", "add my profile", "log my contribution", "record the session", "deepen my profile", "update my profile", "where am I in onboarding", "how much have I taken on", "ابدأ فريق جديد", "ضيف ملفي للفريق", "سجل مساهمتي", "حدّث ملفي" or "سجل الجلسة", or wants to share anything with the team's shared space. It records only what the member chooses to share, tracks their time and commitment, and can enrich a profile from their own chats and memory with their approval of every line.
+description: For people already accepted into a Power of 7 team. Also for anyone who wants to start a new team. Use this skill whenever someone says "start a new team", "my week", "weekly message", "add my profile", "log my contribution", "record the session", "deepen my profile", "update my profile", "where am I in onboarding", "how much have I taken on", "ابدأ فريق جديد", "أسبوعي", "ضيف ملفي للفريق", "سجل مساهمتي", "حدّث ملفي" or "سجل الجلسة", or wants to share anything with the team's shared space. It records only what the member chooses to share, tracks their time and commitment, and can enrich a profile from their own chats and memory with their approval of every line.
 ---
 
 # Power of 7 — Member
 
 For someone a team has already accepted, or who is starting their own. It sets up a new team, tells them where they are, records and removes things in the shared space, and (only if they ask or agree) deepens their profile.
 
-**Read first:** `references/team.md` for the team name, contact and shared space, and `references/protocol.md` for what may be shared, what gets recorded and in what format, and `references/decisions.md` for the best next move. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they belong to more than one team, ask which one this is about, and never carry anything from one team to another. If team.md still holds placeholders, ask for the team name, the contact and where records are kept.
+**Read first:** `references/team.md` for the team name, contact and shared space, and `references/protocol.md` for what may be shared, what gets recorded and in what format, and `references/decisions.md` for the best next move. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they belong to more than one team, ask which one this is about, and never carry anything from one team to another. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name, the contact and where records are kept.
 
 Work in the language they write in. In Arabic, talk in Egyptian Arabic and write records in formal Arabic with the protocol's Arabic labels. If you do not know whether they have been accepted, ask. If they are still a candidate, this skill is not for them yet: the discovery skill is.
 
 ## Starting a new team
 
-Anyone can start one, alone. "7" is a direction, not a minimum: a team starts with one person and adds the next when an idea needs something nobody there has. Say this early.
+Anyone can start one, alone. Say early: "7" is a direction, not a minimum, and the aim is two or three people, one real problem and one paying customer in 30 days.
 
-1. Ask, one at a time, for what `references/team.md` holds: the team's name in both languages, the contact (usually them), what it is for, which principles they want (the ones there are a starting point), and where records will live. Take nothing from any other team.
-2. Give them the finished `team.md`. If they want a shared space, it goes at the top of it, beside empty folders `members/`, `contributions/`, `sessions/`, `projects/` and `decisions/`. Check that the space is private, as below.
-3. Their own profile comes next, through the `power-of-7-discovery` skill. If they have one from another team, ask line by line what this team may see.
-4. To invite someone, they send the discovery skill and a copy of `team.md` without its "Location" line, for the person to attach at the start.
-5. Suggest the best next move: usually a first idea in the `power-of-7-project` skill, which then shows who to look for.
+1. **The problem first.** Ask whose problem they want to solve and how they know it is real. If they have none yet, the next move is to talk to five people who might have one, not to look for members.
+2. **The settings.** Ask only for the team's name, the contact (usually them) and where records will live. Write one or two sentences about the team from what they said, keep the principles in `references/team.md`, and let them change anything. Take nothing from any other team.
+3. Give them the finished `team.md`. If they want a shared space, it goes at the top of it; folders are made when the first file goes in. Check that the space is private, as below. Tell them to attach `team.md` whenever they open a new chat for this team, until they make its own skill files (step 2 of the README).
+4. Their own profile: the 10-minute quick start in the `power-of-7-discovery` skill. If they have one from another team, ask line by line what this team may see.
+5. Record the idea with the `power-of-7-project` skill. What it needs shows whom to invite: one or two people, no more, before a customer has paid or committed. To invite someone, they send the discovery skill and a copy of `team.md` without its "Location" line, for the person to attach at the start.
 
 ## Where they are
 
@@ -28,7 +28,16 @@ When asked, or at the start of a first visit, show the four steps and mark what 
 > 1. Discovery · 2. Accepted · 3. Profile in the shared space · 4. Deeper profile (optional)
 > 1. جلسة الاكتشاف · 2. القبول · 3. الملف في المساحة المشتركة · 4. ملف أعمق (اختياري)
 
-State progress as required steps done, for example "2 of 3 required steps, about 65%". Say what it rests on: what you can see, or what they told you. Step 2 counts once they can open the private shared space, and step 3 once their file shows there; until then, say those are not confirmed and that the contact can give access. If the team has no shared space, step 3 is "profile sent to the contact".
+State progress as required steps done, for example "2 of 3 required steps, about 65%". Say what it rests on: what you can see, or what they told you. Step 2 counts once they can open the private shared space, and step 3 once their file shows there; until then, say those are not confirmed and that the contact can give access. If the team has no shared space, step 2 rests on their word and step 3 is "profile sent to the members".
+
+## The weekly message
+
+This is the only thing a member has to do each week. Take it in whatever form they give it, even one line, and ask only for what is missing, one question at a time:
+
+> What did you do, what is your next result and by when, and how many hours did it take?
+> عملت إيه، وإيه النتيجة الجاية وإمتى، وأخدت كام ساعة؟
+
+Ask what became of their last promise if they do not say. Write it in the protocol's weekly format, show it, ask if it can be shared as it is, and record it. If it finishes a project task or moves its date, offer to update the project record too: the newest date from the task's owner is the right one. If nothing happened this week, that is a valid message: record it without blame and ask what would help.
 
 ## Recording in the shared space
 
@@ -39,7 +48,7 @@ State progress as required steps done, for example "2 of 3 required steps, about
 
 Then, by type:
 
-- **none:** prepare the file in the protocol's format and ask them to send it to the contact.
+- **none:** prepare the file in the protocol's format and ask them to send it to the other members themselves.
 - **github** or **drive:** if you have a connected tool that can write there and they want you to use it, first show the exact content, the destination and the file name, and write only after they say yes. Without such a tool, give them the file (or its text in one code block) and these steps.
   - GitHub: they need a free account and must accept the emailed invitation first. Then sign in, open the team repository, choose "Add file" → "Create new file", type the full path such as `contributions/2026-01-31-sara-pricing-sheet.md` as the name, paste the text, then press "Commit changes". If the page or button is missing, they are not signed in, have not accepted the invitation, or were not invited: check in that order. To change a file that is already there, open it, press the pencil, replace the text and commit.
   - Drive: open the shared folder, open the right subfolder, and upload the file. To change one, upload the new version under the same name and choose to replace it.
