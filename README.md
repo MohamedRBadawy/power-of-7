@@ -1,6 +1,6 @@
 # Power of 7
 
-**Two or three people, one real problem, one paying customer in 30 days.** These Claude skills keep a small team on that path, in Arabic and English, and write down only what helps it get there.
+**Two or three people, one real problem, one paying customer in 30 days.** These Claude skills help a small team think well together and stay on that path, in Arabic and English. What counts is not who works longest, but who spots the gap, finds the solution or sees a cheaper way.
 
 **How it goes:** one person sets it up (below), everyone takes 10 minutes to say what they bring, the team records one idea and talks to customers, and each member sends one short message a week. On day 30, if no customer has paid or committed, the team changes the idea, pauses it or stops it.
 
@@ -42,32 +42,24 @@ Open a new chat and write "Start my discovery". After 10 minutes Claude gives yo
 
 ### 5. Bring in one or two people
 
-Tell each person what problem you want to solve and why you thought of them. Then send `power-of-7-discovery.skill`, and nothing else yet, with this message:
-
-> Install this file in Claude (a free account works): Customize → Skills → + → Create skill → Upload a skill, or Plugins → Add → Upload plugin if that is what you see. (If you cannot upload, first turn on Settings → Capabilities → Code execution and file creation.) Then open a new chat and write "Start my discovery". It takes about 10 minutes, and you can stop and come back. You get a profile, and it goes nowhere unless you send it to me.
-
-> ثبّت هذا الملف في Claude (يكفي حساب مجاني): Customize ثم Skills ثم + ثم Create skill ثم Upload a skill، أو Plugins ثم Add ثم Upload plugin إن ظهرت لك. (إن لم تستطع الرفع، فعّل أولاً Settings ثم Capabilities ثم Code execution and file creation.) بعد ذلك افتح محادثة جديدة واكتب «ابدأ جلسة الاكتشاف». تستغرق الجلسة نحو 10 دقائق، ويمكنك التوقف والعودة لاحقاً. ستحصل على ملف تعريفي لا يُرسَل إلى أحد إلا إذا أرسلته إليّ بنفسك.
+**Invite.** In a new chat, write "Invite someone". Claude asks who, what problem you want to solve and why you thought of them, and gives you one message to send. The person pastes it into Claude, answers five questions in about 10 minutes, and gets a short profile. There is nothing to install, and you see nothing unless they send it to you.
 
 - **Someone you have already chosen** as a partner joins as soon as you have their profile.
 - **Someone you do not know well yet** is a candidate: see "Reviewing a candidate" below first.
 
-When they join, give them access to the shared space, then send the other four `.skill` files with this message:
+**Welcome.** Before the first person joins, write "Make our start page" and put that page, with your five `.skill` files, at the top of your shared space. After that, each new member needs only two things from you: access, and the address of your shared space. The page tells them how to install the skills and what to say first. With no shared space, send them the page and the files.
 
-> Welcome! Install these four files the same way as the first one. Then open a new chat, attach your profile and write "Add my profile".
-
-> أهلاً بك! ثبّت هذه الملفات الأربعة بالطريقة نفسها. بعد ذلك افتح محادثة جديدة، وأرفق ملفك التعريفي، واكتب «ضيف ملفي للفريق».
-
-With no shared space, members decide in "Add my profile" what to share, and send the result to the others themselves. Do not forward the profile someone sent you for joining.
+A skill does not remember earlier chats. When someone writes "Start Power of 7", Claude looks at what they attached and at the shared space, says who it thinks they are and which team this is, and asks if it cannot tell. If you belong to more than one team, attach that team's `team.md`.
 
 ## Your first 30 days
 
 Everything happens in a Claude chat, in each member's own account. Claude gives you each record as a file and tells you where to put it, step by step, or saves it itself if you have connected Claude to your GitHub or Drive. (A connection can reach more than this team's files, so it is optional.) With no shared space, send each file to the other members.
 
 1. **Record one idea.** Write "We have an idea". Start from a problem you know first-hand. Claude shows what the idea needs, who does what, and the best next move.
-2. **Agree how you share ownership,** in writing, in the first week. In the idea's chat, write "Let's settle ownership" and Claude lists the questions. It will not help collect money before this is done.
-3. **Talk to customers before building.**
-4. **Once a week, each member** opens a chat and writes "My week", with what they did, what is next and how many hours it took. Claude turns it into a file for `contributions/`.
-5. **When you want the whole picture,** write "Show the team map" or "Prepare the weekly session".
+2. **Agree how you share ownership,** in writing, in the first week. In the idea's chat, write "Let's settle ownership" and Claude asks the questions one by one. It will not help collect money before this is done.
+3. **Talk to customers before building,** and study the idea as you go: write "Let's study this idea". Claude takes one short page at a time (the problem, what people do today, customers, risks, solution, costs, running it), asks what you think before it says anything, then challenges it. Members share the pages between them.
+4. **Once a week, each member** opens a chat and writes "My week", with what they did, what they noticed, what is next and how many hours it took. Claude turns it into a file for `contributions/`.
+5. **Answer each other.** Write "Prepare the weekly session": Claude puts what everyone noticed side by side and suggests who could answer each point. Every thought gets an answer within two weeks, and the project record shows who brought it and what became of it. For the whole picture, write "Show the team map".
 6. **On day 30,** if no customer has paid or committed, change the idea, pause it or stop it.
 
 ## The skills
@@ -75,22 +67,23 @@ Everything happens in a Claude chat, in each member's own account. Claude gives 
 | Skill | For | What it does | Say, for example |
 |---|---|---|---|
 | `power-of-7-discovery` | Everyone, first | 10 minutes for a short profile; a full conversation later for people who stay | "Start my discovery" / "ابدأ جلسة الاكتشاف" |
-| `power-of-7-member` | Members | Takes the weekly message; keeps profiles, time and promises; starts another team | "My week" / "أسبوعي", "Add my profile" / "ضيف ملفي للفريق" |
-| `power-of-7-project` | Members | Takes an idea through five stages to revenue: what it needs, who does what, and evidence checks | "We have an idea" / "عندنا فكرة" |
-| `power-of-7-synthesis` | Members | Prepares the weekly session, then records decisions and promises | "Prepare the weekly session" / "حضّر الجلسة" |
+| `power-of-7-member` | Members | The way in: works out who you are and your next step; invites people; takes the weekly message; keeps profiles and time; starts another team | "Start Power of 7" / "ابدأ Power of 7", "My week" / "أسبوعي", "Invite someone" / "اعزم حد" |
+| `power-of-7-project` | Members | Takes an idea through five stages to revenue: studies it, credits each thought, says what it needs and who does what, and checks the evidence | "We have an idea" / "عندنا فكرة", "Let's study this idea" / "ندرس الفكرة" |
+| `power-of-7-synthesis` | Members | Connects what members noticed, prepares the weekly session, then records decisions and promises | "Prepare the weekly session" / "حضّر الجلسة" |
 | `power-of-7-map` | Members | One shared page: which customers paid, who does what, how strong the team is and what would strengthen it | "Show the team map" / "خريطة الفريق" |
 
 The discovery is a conversation, not an assessment: the candidate gets no score or verdict, and nothing is sent unless they send it.
 
-Three things hold everywhere:
+Four things hold everywhere:
 
 - **Private until shared.** What a member tells Claude is only for them until they choose to share it with the team. Claude asks, and does not guess.
 - **A best next move at every step,** with the reason, the cost and how sure it is. Big decisions are written down and reviewed later against what really happened.
+- **The right model.** Claude says when a step deserves a stronger model and when a lighter one is enough. You switch it yourself, in the menu next to the send button; nothing stops working if your plan does not have it.
 - **Any size.** A team can start with one person. 7 is a direction, not a requirement: the map shows what is missing, and so who to add next.
 
 ## Starting another team
 
-Any member can: they write "Start a new team" in Claude. Claude gives them a `team.md` for that team. They keep it at the top of the new team's private shared space, or attach it to a chat, and the same skills then work for that team. Nothing carries over from the first team unless they choose it.
+Any member can: they write "Start a new team" in Claude. Claude gives them a `team.md` for that team. They keep it at the top of the new team's private shared space, or attach it to a chat, and the same skills then work for that team. Nothing carries over from the first team unless they choose it. For the people they invite, they make that team's own skill files from this page (step 2). They should never pass on the first team's files, which hold its settings and address.
 
 ## Reviewing a candidate
 

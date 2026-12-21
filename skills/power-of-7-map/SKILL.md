@@ -17,7 +17,7 @@ The team has **one** map: `team-map.html` at the top of the shared space. Each u
 4. **Check it** before handing it over: the JSON parses, every role and promise points to a member's `id`, and every `<` inside a text value is written as `\u003c`.
 5. **Deliver it.** `references/team.md` sets the type:
    - **none:** give them the file. The contact keeps the current copy and passes it on.
-   - **github** or **drive:** confirm the destination is private (if you cannot check, have them open its address in a private browser window and wait for the answer: they should get an error or a sign-in page. If it is public or open to anyone with the link, stop and tell them to alert the contact), then replace `team-map.html` there (with a connected tool only after they say yes; otherwise give them the file, to upload under the same name in place of the old one). They open it by downloading the file and opening it in a browser. GitHub shows its code, not the page.
+   - **github** or **drive:** confirm the destination is private, as `references/protocol.md` says, then replace `team-map.html` there (with a connected tool only after they say yes; otherwise give them the file, to upload under the same name in place of the old one). They open it by downloading the file and opening it in a browser. GitHub shows its code, not the page.
 
 ## Team strength
 

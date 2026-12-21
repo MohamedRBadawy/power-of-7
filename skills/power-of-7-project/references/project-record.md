@@ -30,10 +30,15 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 |---|---|---|---|---|
 | | skill / experience / field of work | 1-5 | [name and evidence, or "nobody yet"] | |
 
+## Who thought of what
+| Date | Who | Kind | Thought | What became of it |
+|---|---|---|---|---|
+| | | gap / doubt / solution / cheaper way / test / link | | new / testing / used: ... / dropped: ... |
+
 ## Tasks
 | Task | Owner | Done when | By | Hours planned | Hours spent | Status |
 |---|---|---|---|---|---|---|
-| | | | | | | open / done |
+| | | | | | | open / done / dropped |
 
 ## Checks for this stage
 | Check | Met? | Evidence |
@@ -78,10 +83,15 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 |---|---|---|---|---|
 | | مهارة / خبرة / مجال مهني | 1-5 | [الاسم والدليل، أو "لا أحد بعد"] | |
 
+## من أضاف ماذا
+| التاريخ | من | النوع | الإضافة | ما آلت إليه |
+|---|---|---|---|---|
+| | | فجوة / شك / حل / طريقة أقل تكلفة / اختبار / ربط | | جديدة / قيد الاختبار / استُخدمت: ... / تُركت: ... |
+
 ## المهام
 | المهمة | المسؤول | تكتمل عندما | الموعد | الساعات المخططة | الساعات الفعلية | الحالة |
 |---|---|---|---|---|---|---|
-| | | | | | | مفتوحة / منجزة |
+| | | | | | | مفتوحة / منجزة / متروكة |
 
 ## شروط هذه المرحلة
 | الشرط | تحقق؟ | الدليل |

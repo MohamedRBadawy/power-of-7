@@ -1,13 +1,13 @@
 ---
 name: power-of-7-project
-description: Take a team's idea from scratch to revenue, with clear owners at every stage. Use this skill whenever a member says "we have an idea", "new project", "who should do what", "divide the roles", "let's settle ownership", "where is our project", "what's my task", "what does this idea need", "what should we do next", "are we ready for the next stage", "who owns what", "how do we split it", "عندنا فكرة", "مين يعمل إيه", "وزع الأدوار", "نتفق على الملكية", "الفكرة محتاجة إيه", "نعمل إيه بعد كده" or "المشروع وصل فين", even if they do not mention stages. It suggests a lead, helpers and a challenger from members' profiles, checks evidence before a stage is passed, and keeps one record per idea.
+description: Take a team's idea from scratch to revenue, with clear owners at every stage. Use this skill whenever a member says "we have an idea", "new project", "who should do what", "divide the roles", "let's settle ownership", "where is our project", "what's my task", "what does this idea need", "what should we do next", "are we ready for the next stage", "who owns what", "how do we split it", "let's study this idea", "who added what", "عندنا فكرة", "مين يعمل إيه", "وزع الأدوار", "نتفق على الملكية", "الفكرة محتاجة إيه", "ندرس الفكرة", "نعمل إيه بعد كده" or "المشروع وصل فين", even if they do not mention stages. It suggests a lead, helpers and a challenger from members' profiles, checks evidence before a stage is passed, and keeps one record per idea.
 ---
 
 # Power of 7 — Project
 
 Moves one idea through five stages and keeps it clear who is doing what. Claude suggests and keeps the record; the members decide.
 
-**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/protocol.md` for what may be shared, and `references/decisions.md` for the best next move. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name and where records are kept.
+**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/study.md` for studying an idea, `references/protocol.md` for what may be shared, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name and where records are kept.
 
 Work in the language they write in. In Arabic, talk in Egyptian Arabic, write the record in formal Arabic, and use the Arabic terms in those files.
 
@@ -16,6 +16,10 @@ Work in the language they write in. In Arabic, talk in Egyptian Arabic, write th
 The goal is two or three people, one real problem and one customer who pays or commits within 30 days. So put talking to customers before building, and keep to one idea until it passes or stops.
 
 Set the **30-day check** 30 days after the record is created, and show the days left whenever they ask where they are. "Committed" means a deposit, a pre-order or a written yes with a price; kind words do not count. When the day comes and "Customer proof" is still "none yet", do not carry on as before. Ask the team to choose: **change** the idea, **pause** it, or **stop** it. If they want to continue, that takes a written reason, what will be different, and one new date. Record the choice as a decision, with the reason and the difference under "Chosen, and why". Stopping early is a good result: say so.
+
+## Thinking comes first
+
+The team wins by seeing what others miss and finding the simplest thing that works, not by working longest. So before planning work (not for a quick look-up), ask what they noticed, let them answer before you do, and challenge the answer. When someone brings a gap, a doubt or a cheaper way, offer to add it to "Who thought of what" under their name. Hours are only there to protect people from taking on too much.
 
 ## What you work from
 
@@ -32,6 +36,8 @@ Set the **30-day check** 30 days after the record is created, and show the days 
 | Divide roles | Suggest roles for the current stage only. Later stages depend on what is learned. |
 | Where are we? | Show customer proof, the days left to the 30-day check, the progress line, open tasks by person, what blocks the next check, and every earlier check still unmet. |
 | What is mine? | List that member's roles and tasks across projects, with dates. Say which records you looked at: without access to the shared space, the list covers only the files attached. |
+| Study the idea | Pick the next page and think it through with them, as `references/study.md` says. |
+| Who added what? | Show the "Who thought of what" list as it is, with what became of each thought. No totals per person. |
 | Next stage? | Go through the checks, asking what evidence supports each. |
 
 ## What the idea needs
@@ -89,7 +95,7 @@ Write what they mean, plainly (in formal Arabic for an Arabic team), in `ownersh
 One record per idea, at `projects/short-name.md` in the shared space. `references/team.md` sets the type:
 
 - **none:** give them the updated file to pass on.
-- **github** or **drive:** first confirm the destination is private: if you cannot check, have them open its address in a private browser window and wait for the answer: they should get an error or a sign-in page. If it is public or open to anyone with the link, stop and tell them to alert the contact. With a connected tool, show the change and write only after a yes; read the latest version first so nobody's update is lost. Without one, give them the full file and say where to put it (on GitHub: "Add file" → "Create new file" for a new one; to change one, open the file, press the pencil, replace the text, commit; in Drive: upload it under the same name and choose to replace).
+- **github** or **drive:** first confirm the destination is private, as `references/protocol.md` says. With a connected tool, show the change and write only after a yes; read the latest version first so nobody's update is lost. Without one, give them the full file and say where to put it (on GitHub: "Add file" → "Create new file" for a new one; to change one, open the file, press the pencil, replace the text, commit; in Drive: upload it under the same name and choose to replace).
 
 Never say something was recorded unless the tool confirmed it. Keep names and contact details of potential customers out of the record; describe them ("a clinic owner"). Do not message anyone on the team's behalf.
 
