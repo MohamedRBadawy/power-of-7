@@ -14,7 +14,7 @@ You need a Claude account and about 30 minutes. You do not need to know any code
 2. Copy the web address of this page from the top of your browser.
 3. Start a new Claude chat and paste the text below. Replace `[address]`, brackets included, with the address you copied. You do not need to understand the rest; it is for Claude:
 
-> Download the files from [address]. Ask me, one question at a time, for what `team.md` needs, and save my answers as `team.local.md`. If I am not sure where records will live, choose "none". Then run `python package.py team.local.md` and give me `dist/power-of-7.zip`, `team.local.md` and `review-guide-template.md` to download.
+> Download the files from [address]. Ask me, one question at a time, for what `team.md` needs, and save my answers as `team.local.md`. If I am not sure where records will live, choose "none". Then run `python package.py team.local.md` and give me `dist/power-of-7.zip`, `team.local.md` and `review-guide-template.md` to download. Give me that zip exactly as the script made it: do not make your own, and do not put the `.skill` files in a zip. If there is no `dist/power-of-7.zip`, or `python package.py --check dist/power-of-7.zip` does not say OK, tell me instead of making another file.
 
 If Claude says it cannot open the address: on this page, press the green **Code** button, then **Download ZIP**, and attach that file to the chat.
 
@@ -27,6 +27,8 @@ Claude asks a few questions, then gives you three files. Keep them in one folder
 3. Choose the `power-of-7.zip` Claude gave you in step 1, not the ZIP from the green **Code** button, and press **Upload**. All five skills are added together.
 
 If you added Power of 7 before, remove the old version first, wherever it is: in **Plugins** and in **Skills**.
+
+If it says **"No plugin manifest was found"**, it is the wrong file: an older version, the ZIP from the **Code** button, or one put together by hand. Ask the chat from step 1 for `dist/power-of-7.zip` as the script made it.
 
 No **Upload plugin** there? See [adding the skills one by one](GUIDE.md#adding-the-skills-one-by-one).
 

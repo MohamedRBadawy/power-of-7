@@ -5,12 +5,57 @@
 
 dist/one-by-one/ has the same skills as separate files, for accounts that cannot upload a plugin,
 and for giving a candidate the discovery skill alone.
+
+    python package.py --check some.zip    says whether Claude would accept a zip as a plugin, and why not
 """
 import json
 import pathlib
 import re
 import sys
 import zipfile
+
+
+def problems(path):
+    """What Claude's "Upload plugin" would refuse in this zip. An empty list means it is fine."""
+    if not zipfile.is_zipfile(path):
+        return ["it is not a zip file"]
+    found = []
+    with zipfile.ZipFile(path) as z:
+        names = [name for name in z.namelist() if not name.endswith("/")]
+        manifests = [name for name in names if name.endswith(".claude-plugin/plugin.json")]
+        if len(manifests) != 1 or manifests[0].count("/") > 2:
+            inside = " It holds separate .skill files, which cannot be uploaded together." if any(
+                name.endswith(".skill") for name in names) else ""
+            return ["there is no .claude-plugin/plugin.json at the top, or in one top folder." + inside]
+        top = manifests[0][:-len(".claude-plugin/plugin.json")]
+        if any(not name.startswith(top) for name in names):
+            found.append("there are files beside the plugin's folder")
+        if any("\\" in name for name in names):
+            found.append("folder names use a backslash")
+        manifest = json.loads(z.read(manifests[0]))
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", manifest.get("name", "")):
+            found.append("the plugin's name must be lowercase words joined by hyphens")
+        folders = sorted({name[len(top):].split("/")[1] for name in names if name[len(top):].startswith("skills/")})
+        if not folders:
+            found.append("there are no skills in it")
+        for folder in folders:
+            skill = f"{top}skills/{folder}/SKILL.md"
+            text = z.read(skill).decode("utf-8") if skill in names else ""
+            name, description = (re.search(rf"(?m)^{field}: *(.+)$", text) for field in ("name", "description"))
+            if not text:
+                found.append(f"{folder} has no SKILL.md")
+            elif not name or name[1].strip() != folder:
+                found.append(f"{folder}: its folder and its name are different")
+            elif not description or len(description[1]) > 1024 or "<" in description[1]:
+                found.append(f"{folder}: its description is missing, too long or has a < in it")
+    return found
+
+
+if sys.argv[1:2] == ["--check"]:
+    if len(sys.argv) != 3:
+        sys.exit("Say which zip to check: python package.py --check some.zip")
+    wrong = problems(sys.argv[2])
+    sys.exit("Claude would refuse this file:\n- " + "\n- ".join(wrong) if wrong else print("OK: this can be uploaded as one plugin."))
 
 root = pathlib.Path(__file__).resolve().parent
 team = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else root / "team.md"
@@ -72,4 +117,8 @@ with zipfile.ZipFile(dist / "power-of-7.zip", "w", zipfile.ZIP_DEFLATED) as ever
                 z.writestr(f"{skill.name}/{name}", content)
                 everything.writestr(f"power-of-7/skills/{skill.name}/{name}", content)
         print("added", skill.name)
-print("Upload this one file to Claude:", (dist / "power-of-7.zip").relative_to(root))
+wrong = problems(dist / "power-of-7.zip")
+if wrong:
+    (dist / "power-of-7.zip").unlink()
+    sys.exit("Not made, because Claude would refuse it:\n- " + "\n- ".join(wrong))
+print(f"Checked. Upload this one file to Claude, as it is: {(dist / 'power-of-7.zip').relative_to(root)} (version {version})")
