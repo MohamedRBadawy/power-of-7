@@ -12,7 +12,9 @@ Keep your filled-in copy private. Do not commit it or send it to candidates.
 - **Concerns to probe before deciding:**
 - **For the in-person conversation:** what came through most strongly and what to verify
 
-The decision stays with the team. Do not give a join or reject verdict unless asked.
+The decision stays with the team. Do not give a join or reject verdict unless asked. A short profile is enough to start talking; if it leaves an important question open, ask the candidate for the full conversation.
+
+If the candidate is not accepted, or asks you to, delete their profile and this review.
 
 ## Questions to hold against the profile
 

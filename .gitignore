@@ -1,4 +1,26 @@
 dist/
 *.skill
-*.local.md
+power-of-7*.zip
 __pycache__/
+
+# Private team files. They never belong in this public repository.
+*.local.md
+skills/*/references/team.md
+/only-mine/
+/shared/
+/members/
+/contributions/
+/sessions/
+/projects/
+/decisions/
+/studies/
+/feedback/
+for-*.md
+for-*.html
+ownership-*
+invitation-*
+my-notes*
+/team-map*.html
+power-of-7-profile-*
+review-guide*
+!review-guide-template.md
