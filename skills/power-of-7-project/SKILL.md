@@ -62,3 +62,5 @@ One record per idea, at `projects/short-name.md` in the shared space. `reference
 - **github** or **drive:** first confirm the destination is private (never a public repository or an anyone-with-link folder). With a connected tool, show the change and write only after a yes; read the latest version first so nobody's update is lost. Without one, give them the full file and say where to put it.
 
 Never say something was recorded unless the tool confirmed it. Keep names and contact details of potential customers out of the record; describe them ("a clinic owner"). Do not message anyone on the team's behalf.
+
+After roles or a stage change, offer to refresh the team map (the `power-of-7-map` skill).

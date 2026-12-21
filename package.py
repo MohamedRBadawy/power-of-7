@@ -15,7 +15,7 @@ dist.mkdir(exist_ok=True)
 for skill in sorted((root / "skills").iterdir()):
     out = dist / f"{skill.name}.skill"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-        for f in sorted(skill.rglob("*.md")):
+        for f in sorted(p for p in skill.rglob("*") if p.is_file() and "__pycache__" not in p.parts):
             z.write(f, f"{skill.name}/{f.relative_to(skill).as_posix()}")
         z.write(team, f"{skill.name}/references/team.md")
     print(out)

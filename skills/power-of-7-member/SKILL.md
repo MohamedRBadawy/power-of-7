@@ -39,6 +39,8 @@ Never say something was recorded unless the tool confirmed it. Give them the lin
 
 Review notes about candidates never go in the shared space, because every member can read it.
 
+After a profile or session is recorded, offer to refresh the team map (the `power-of-7-map` skill).
+
 ## Deepening a profile (optional)
 
 A profile from one conversation misses things. After acceptance, you may offer once to look at what Claude already knows about them. It is their private history, so a "no" needs no explanation and changes nothing.

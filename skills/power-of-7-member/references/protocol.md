@@ -8,6 +8,7 @@
 | Contribution | Whoever did the work | As it happens | Members | `contributions/YYYY-MM-DD-name-short-title.md` |
 | Session record | Whoever runs the session | After each session | Members | `sessions/YYYY-MM-DD.md` |
 | Project | Whoever updates the idea, using the project skill | When roles, tasks or stage change | Members | `projects/short-name.md` |
+| Team map | Whoever refreshes it, using the map skill | After profiles, projects or promises change | Members | `team-map.html` (one file, replaced each time) |
 | Candidate review | The contact | On receiving a profile | The contact only | Outside the shared space |
 
 ## Rules

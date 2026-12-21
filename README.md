@@ -9,6 +9,7 @@ It is a conversation, not an assessment: the candidate gets no score or verdict,
 | `power-of-7-discovery` | Candidates | The conversation, with a progress line, ending in a profile |
 | `power-of-7-member` | Accepted members | Records profiles, contributions and session decisions; optionally deepens a profile from the member's own history, with approval of every line |
 | `power-of-7-project` | Accepted members | Takes an idea through five stages to revenue, with a lead, helpers and a challenger at each, and evidence checks between stages |
+| `power-of-7-map` | Accepted members | Keeps one shared page: who works on what, where each idea stands, who can lead which stage, time and promises |
 
 The [documentation protocol](skills/power-of-7-member/references/protocol.md) says what is recorded, by whom and where.
 
@@ -21,7 +22,7 @@ The [documentation protocol](skills/power-of-7-member/references/protocol.md) sa
    python package.py team.local.md
    ```
 
-3. Upload the files in `dist/` wherever you manage your skills in Claude. Give candidates `power-of-7-discovery.skill`, and give `power-of-7-member.skill` and `power-of-7-project.skill` to people you accept.
+3. Upload the files in `dist/` wherever you manage your skills in Claude. Give candidates `power-of-7-discovery.skill`, and give `power-of-7-member.skill`, `power-of-7-project.skill` and `power-of-7-map.skill` to people you accept.
 
 ## Shared space (optional)
 

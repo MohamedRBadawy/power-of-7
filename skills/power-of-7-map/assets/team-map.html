@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team map</title>
+<style>
+  :root{color-scheme:light;--page:#f6f6f4;--surface:#fff;--text:#191919;--muted:#666;--line:#e2e2de;
+    --lead:#257de0;--helper:#f47230;--challenger:#00b894;--warn:#b45309}
+  @media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#111;--surface:#191919;--text:#efefef;
+    --muted:#9c9c9c;--line:#333;--lead:#338ced;--helper:#e76624;--challenger:#00a888;--warn:#f0a44b}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--page);color:var(--text);font:15px/1.5 system-ui,"Segoe UI",Tahoma,sans-serif}
+  main{max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+  h1{margin:0;font-size:26px} h2{margin:0 0 12px;font-size:17px} h3{margin:0;font-size:15px}
+  section{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:16px}
+  .muted{color:var(--muted)} .small{font-size:13px} .warn{color:var(--warn);font-weight:600}
+  .banner{border:1px dashed var(--warn);color:var(--warn);border-radius:8px;padding:8px 12px;margin-top:12px}
+  .scroll{overflow-x:auto}
+  svg{display:block;width:100%;min-width:560px;height:auto}
+  svg text{fill:var(--text);font:13px system-ui,"Segoe UI",Tahoma,sans-serif}
+  svg text.sub{fill:var(--muted);font-size:11px}
+  .edge{fill:none;transition:opacity .15s} .node{cursor:pointer}
+  .dim{opacity:.1}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:8px}
+  .key{display:inline-block;width:26px;border-top-width:3px;border-top-style:solid;vertical-align:middle;margin-inline-end:6px}
+  .stages{display:grid;grid-template-columns:repeat(5,minmax(150px,1fr));gap:8px}
+  .col{border:1px solid var(--line);border-radius:8px;padding:8px}
+  .idea{border:1px solid var(--line);border-radius:8px;padding:8px;margin-top:8px}
+  .bar{height:6px;background:var(--line);border-radius:4px;overflow:hidden;margin:4px 0}
+  .bar i{display:block;height:100%;background:var(--lead);border-radius:4px}
+  .bar.over i{background:var(--warn)}
+  table{border-collapse:collapse;width:100%} th,td{border-bottom:1px solid var(--line);padding:8px;text-align:start;vertical-align:top}
+  td.yes{font-weight:600}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+  details summary{cursor:pointer;margin-top:8px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+
+<!-- The only part to change. Replace the JSON below; leave everything else as it is. -->
+<script type="application/json" id="data">
+{
+  "sample": true,
+  "lang": "en",
+  "team": "Sample team",
+  "updated": "2026-01-31",
+  "updatedBy": "Sara",
+  "sources": "Made-up data that shows the layout",
+  "members": [
+    {"id": "sara", "name": "Sara", "brings": "Finds the real problem behind a request", "needs": "A clear decision owner", "hours": 6,
+     "evidence": {"1": "Ran 12 interviews for a clinic booking tool", "2": "Got two clinics to pre-pay"}},
+    {"id": "omar", "name": "Omar", "brings": "Builds working prototypes quickly", "needs": "Quiet blocks of time", "hours": 8,
+     "evidence": {"3": "Shipped an inventory app used daily"}},
+    {"id": "lina", "name": "Lina", "brings": "Explains complex things simply", "needs": "Real people to talk to", "hours": 4,
+     "evidence": {"2": "Sold workshop seats to strangers"}},
+    {"id": "karim", "name": "Karim", "brings": "Turns messy data into decisions", "needs": "Access to the numbers", "hours": 5, "evidence": {}}
+  ],
+  "projects": [
+    {"name": "Clinic reminders", "stage": 3, "status": "active", "checksMet": 6, "ownershipAgreed": true, "next": "One clinic uses it for a week",
+     "roles": [{"member": "omar", "role": "lead", "agreed": true, "hours": 6}, {"member": "sara", "role": "helper", "agreed": true, "hours": 2},
+               {"member": "karim", "role": "challenger", "agreed": true, "hours": 1}]},
+    {"name": "Supplier price tracker", "stage": 2, "status": "active", "checksMet": 3, "ownershipAgreed": false, "next": "Five conversations with shop owners",
+     "roles": [{"member": "lina", "role": "lead", "agreed": true, "hours": 3}, {"member": "karim", "role": "helper", "agreed": false, "hours": 3},
+               {"member": "sara", "role": "challenger", "agreed": false, "hours": 5}]}
+  ],
+  "promises": [
+    {"member": "lina", "what": "Book three shop visits", "by": "2026-02-07", "done": false},
+    {"member": "omar", "what": "Send the first test version", "by": "2026-02-10", "done": false}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var ar = D.lang === 'ar';
+  var T = ar ? {
+    map:'خريطة الفريق', updated:'آخر تحديث', by:'بواسطة', sample:'بيانات تجريبية للعرض فقط',
+    who:'من يعمل على ماذا', lead:'قائد', helper:'مساعد', challenger:'ناقد', proposed:'مقترح (لم يوافق بعد)', table:'اعرضها كجدول',
+    stages:['الفكرة','التحقق','البناء','أول إيراد','التكرار'], ideas:'الأفكار حسب المرحلة', checks:'شرطاً تحقق من 15', noOwn:'الملكية غير متفق عليها',
+    paused:'متوقف مؤقتاً', stopped:'متوقف', next:'التالي', cover:'من يستطيع قيادة ماذا', gap:'لا أحد لديه دليل بعد', member:'العضو',
+    members:'الأعضاء', brings:'يقدم', needs:'يحتاج', hours:'ساعة أسبوعياً', over:'فوق المتاح', incl:'يشمل أدواراً مقترحة', unknown:'الساعات غير معروفة',
+    promises:'التعهدات المفتوحة', none:'لا يوجد', role:'الدور', idea:'الفكرة', due:'الموعد'
+  } : {
+    map:'Team map', updated:'Updated', by:'by', sample:'Sample data, shown only to preview the layout',
+    who:'Who is working on what', lead:'Lead', helper:'Helper', challenger:'Challenger', proposed:'Proposed (not yet agreed)', table:'Show as a table',
+    stages:['Idea','Validation','Build','First revenue','Repeat'], ideas:'Ideas by stage', checks:'of 15 checks met', noOwn:'Ownership not agreed',
+    paused:'Paused', stopped:'Stopped', next:'Next', cover:'Who can lead what', gap:'No one has evidence yet', member:'Member',
+    members:'Members', brings:'Brings', needs:'Needs', hours:'hours a week', over:'over what was offered', incl:'includes proposed roles', unknown:'Hours unknown',
+    promises:'Open promises', none:'None', role:'Role', idea:'Idea', due:'By'
+  };
+  document.documentElement.lang = ar ? 'ar' : 'en';
+  document.documentElement.dir = ar ? 'rtl' : 'ltr';
+
+  var members = D.members || [], projects = D.projects || [], promises = D.promises || [];
+  var byId = {}; members.forEach(function(m){ byId[m.id] = m; });
+  function name(id){ return byId[id] ? byId[id].name : id; }
+
+  function el(tag, attrs, kids){
+    var svg = /^(svg|g|path|circle|rect|text|title)$/.test(tag);
+    var n = svg ? document.createElementNS('http://www.w3.org/2000/svg', tag) : document.createElement(tag);
+    for (var k in (attrs || {})) n.setAttribute(k, attrs[k]);
+    [].concat(kids == null ? [] : kids).forEach(function(c){
+      n.appendChild(typeof c === 'object' ? c : document.createTextNode(String(c)));
+    });
+    return n;
+  }
+  function section(title, kids){ return el('section', {}, [el('h2', {}, title)].concat(kids)); }
+
+  var app = document.getElementById('app');
+  app.appendChild(el('h1', {}, T.map + ' · ' + D.team));
+  app.appendChild(el('div', {'class':'muted'}, T.updated + ' ' + D.updated + (D.updatedBy ? ' ' + T.by + ' ' + D.updatedBy : '')));
+  if (D.sources) app.appendChild(el('div', {'class':'muted small'}, D.sources));
+  if (D.sample) app.appendChild(el('div', {'class':'banner'}, T.sample));
+
+  /* 1. members on one side, ideas on the other, one line per role */
+  var live = projects.filter(function(p){ return p.status !== 'stopped'; });
+  var W = 720, rows = Math.max(members.length, live.length, 1), H = rows * 64 + 16;
+  var mx = ar ? W - 190 : 190, px = ar ? 210 : W - 210;
+  function y(i, count){ return (H / count) * (i + 0.5); }
+  var style = {lead:['var(--lead)', 4, ''], helper:['var(--helper)', 2, ''], challenger:['var(--challenger)', 2.5, '8 5']};
+  var svg = el('svg', {viewBox:'0 0 ' + W + ' ' + H, direction:'ltr', role:'img', 'aria-label':T.who});
+  var edges = [], nodes = {};
+  live.forEach(function(p, pi){
+    (p.roles || []).forEach(function(r){
+      var mi = members.findIndex(function(m){ return m.id === r.member; });
+      if (mi < 0 || !style[r.role]) return;
+      var y1 = y(mi, members.length), y2 = y(pi, live.length), mid = (mx + px) / 2, s = style[r.role];
+      var path = el('path', {'class':'edge', d:'M' + mx + ' ' + y1 + ' C' + mid + ' ' + y1 + ' ' + mid + ' ' + y2 + ' ' + px + ' ' + y2,
+        stroke:s[0], 'stroke-width':s[1], 'stroke-dasharray':r.agreed ? s[2] : '2 5'},
+        el('title', {}, name(r.member) + ' · ' + T[r.role] + ' · ' + p.name + (r.agreed ? '' : ' · ' + T.proposed)));
+      edges.push({path:path, m:r.member, p:'p' + pi}); svg.appendChild(path);
+    });
+  });
+  function focus(key){
+    edges.forEach(function(e){ e.path.classList.toggle('dim', key !== null && e.m !== key && e.p !== key); });
+  }
+  function node(key, x, cy, label, sub, outward){
+    var tx = x + outward * 14, anchor = outward < 0 ? 'end' : 'start';
+    var g = el('g', {'class':'node', tabindex:'0'}, [
+      el('circle', {cx:x, cy:cy, r:8, fill:'var(--text)', stroke:'var(--surface)', 'stroke-width':2}),
+      el('rect', {x:outward < 0 ? x - 190 : x - 10, y:cy - 22, width:200, height:44, fill:'transparent'}),
+      el('text', {x:tx, y:cy, 'text-anchor':anchor}, label),
+      el('text', {'class':'sub', x:tx, y:cy + 15, 'text-anchor':anchor}, sub)
+    ]);
+    g.addEventListener('mouseenter', function(){ focus(key); });
+    g.addEventListener('focus', function(){ focus(key); });
+    g.addEventListener('mouseleave', function(){ focus(null); });
+    g.addEventListener('blur', function(){ focus(null); });
+    svg.appendChild(g);
+  }
+  var side = ar ? 1 : -1;
+  function committed(id){
+    return live.filter(function(p){ return p.status === 'active'; }).reduce(function(sum, p){
+      return sum + (p.roles || []).reduce(function(s, r){ return s + (r.member === id ? (r.hours || 0) : 0); }, 0);
+    }, 0);
+  }
+  /* keep "used / offered" in that order, and Arabic lines reading right to left */
+  function frac(used, offered){ return '\u2066' + used + (offered ? ' / ' + offered : '') + '\u2069'; }
+  function line(t){ return ar ? '\u2067' + t + '\u2069' : t; }
+  function proposed(id){
+    return live.some(function(p){ return p.status === 'active' && (p.roles || []).some(function(r){ return r.member === id && !r.agreed; }); });
+  }
+  members.forEach(function(m, i){
+    node(m.id, mx, y(i, members.length), m.name, line(frac(committed(m.id), m.hours) + ' ' + T.hours), side);
+  });
+  live.forEach(function(p, i){
+    node('p' + i, px, y(i, live.length), p.name, T.stages[p.stage - 1] || '', -side);
+  });
+  var legend = el('div', {'class':'legend small'}, ['lead','helper','challenger'].map(function(k){
+    var key = el('span', {'class':'key'}); key.style.borderTopColor = style[k][0]; if (style[k][2]) key.style.borderTopStyle = 'dashed';
+    return el('span', {}, [key, T[k]]);
+  }).concat([(function(){ var key = el('span', {'class':'key'}); key.style.borderTopColor = 'var(--muted)'; key.style.borderTopStyle = 'dotted';
+    return el('span', {}, [key, T.proposed]); })()]));
+  function table(head, body){
+    return el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, head.map(function(h){ return el('th', {}, h); }))].concat(
+      body.map(function(cells){ return el('tr', {}, cells.map(function(c){ return typeof c === 'object' ? c : el('td', {}, c); })); }))));
+  }
+  var roleRows = [];
+  live.forEach(function(p){ (p.roles || []).forEach(function(r){
+    roleRows.push([p.name, name(r.member), (T[r.role] || r.role) + (r.agreed ? '' : ' · ' + T.proposed), r.hours || '']);
+  }); });
+  app.appendChild(section(T.who, [legend, el('div', {'class':'scroll'}, svg),
+    el('details', {}, [el('summary', {'class':'small muted'}, T.table), table([T.idea, T.member, T.role, T.hours], roleRows)])]));
+
+  /* 2. ideas by stage */
+  app.appendChild(section(T.ideas, el('div', {'class':'scroll'}, el('div', {'class':'stages'}, T.stages.map(function(s, i){
+    return el('div', {'class':'col'}, [el('h3', {}, (i + 1) + '. ' + s)].concat(
+      projects.filter(function(p){ return p.stage === i + 1; }).map(function(p){
+        var fill = el('i'); fill.style.width = Math.min(100, (p.checksMet || 0) / 15 * 100) + '%';
+        return el('div', {'class':'idea small'}, [
+          el('strong', {}, p.name), el('div', {'class':'bar'}, fill),
+          el('div', {'class':'muted'}, (p.checksMet || 0) + ' ' + T.checks),
+          p.status && p.status !== 'active' ? el('div', {'class':'warn'}, T[p.status] || p.status) : '',
+          p.ownershipAgreed ? '' : el('div', {'class':'warn'}, '⚠ ' + T.noOwn),
+          p.next ? el('div', {}, T.next + ': ' + p.next) : ''
+        ]);
+      })));
+  })))));
+
+  /* 3. who can lead what, only where there is evidence */
+  var coverHead = [el('th', {}, T.member)].concat(T.stages.map(function(s){ return el('th', {}, s); }));
+  var coverRows = members.map(function(m){
+    return el('tr', {}, [el('th', {}, m.name)].concat(T.stages.map(function(s, i){
+      var proof = (m.evidence || {})[String(i + 1)];
+      return el('td', {'class':proof ? 'yes small' : 'muted small'}, proof ? '✓ ' + proof : '–');
+    })));
+  });
+  var gapRow = el('tr', {}, [el('th', {}, '')].concat(T.stages.map(function(s, i){
+    var any = members.some(function(m){ return (m.evidence || {})[String(i + 1)]; });
+    return el('td', {'class':'warn small'}, any ? '' : '⚠ ' + T.gap);
+  })));
+  app.appendChild(section(T.cover, el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, coverHead)].concat(coverRows, [gapRow])))));
+
+  /* 4. members */
+  app.appendChild(section(T.members, el('div', {'class':'cards'}, members.map(function(m){
+    var used = committed(m.id), over = m.hours && used > m.hours;
+    var fill = el('i'); fill.style.width = m.hours ? Math.min(100, used / m.hours * 100) + '%' : '0';
+    return el('div', {'class':'idea small'}, [
+      el('h3', {}, m.name),
+      m.brings ? el('div', {}, T.brings + ': ' + m.brings) : '',
+      m.needs ? el('div', {}, T.needs + ': ' + m.needs) : '',
+      el('div', {'class':over ? 'bar over' : 'bar'}, fill),
+      el('div', {'class':over ? 'warn' : 'muted'}, m.hours ? (over ? '⚠ ' : '') + frac(used, m.hours) + ' ' + T.hours + (over ? ' · ' + T.over : '') + (proposed(m.id) ? ' · ' + T.incl : '') : T.unknown)
+    ]);
+  }))));
+
+  /* 5. open promises */
+  var open = promises.filter(function(p){ return !p.done; }).sort(function(a, b){ return String(a.by).localeCompare(String(b.by)); });
+  app.appendChild(section(T.promises, open.length
+    ? table([T.member, '', T.due], open.map(function(p){ return [name(p.member), p.what, p.by || '']; }))
+    : el('div', {'class':'muted'}, T.none)));
+})();
+</script>
+</body>
+</html>
