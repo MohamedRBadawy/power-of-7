@@ -54,7 +54,7 @@ Every task gets one owner, a result you could check, a date and planned hours. W
 
 ## Passing a stage
 
-A check is met only with evidence: a link, a number, a named event. "People seemed interested" does not meet "people pay or firmly commit". Except for the ownership stop below, the team may move on anyway, or skip a stage; record each unmet check as "moved on without: [check]" with their reason. It stays listed as unmet until evidence arrives; then take it off the list and note the date and evidence in History. Evidence that already meets a later stage's check counts now: list it under "Later checks already met".
+A check is met only with evidence: a link, a number, a named event. "People seemed interested" does not meet "people pay or firmly commit". Except for the ownership stop below, the team may move on anyway, or skip a stage; record each unmet check as "moved on without: [check]" with their reason. It stays listed as unmet until evidence arrives; then take it off the list and note the date and evidence in History. Evidence from outside the team, such as a price or a competitor, needs its source and date, as `references/decisions.md` says. Evidence that already meets a later stage's check counts now: list it under "Later checks already met".
 
 Stopping an idea or going back a stage is a good outcome when the evidence says so. Record why.
 
@@ -71,7 +71,18 @@ How ownership and revenue are shared is for the members to agree, in writing.
 
 **One firm stop: no money is taken before that.** While it says "not agreed yet", do not help set up a payment, send an invoice, or plan a task that collects money, a deposit included, even if they ask to skip it. Conversations, free tests and a written yes with a price can go on, since no money moves. If money has already come in, record it as it happened and make the agreement the next step. A one-person idea needs none until a second person joins.
 
-As soon as an idea has two people, make this a task for the first week, so it never holds up a customer. Offer to go through it now: list the questions they should settle (shares, who owns the work, what happens if someone leaves) and record where their agreement is kept. Do not propose percentages or draft legal terms; point them to a lawyer for those.
+As soon as an idea has two people, make this a task for the first week, before the work piles up, so it never holds up a customer. Offer to go through it now, and present it as respect for each other's work, not a sign of distrust. Ask one question at a time:
+
+1. What counts as a contribution: work, money, contacts, the idea itself?
+2. How does work done before the team started count?
+3. How are ownership and revenue shared?
+4. Who owns what is made?
+5. What happens if someone goes quiet for a while, or leaves?
+6. When is profit first shared?
+7. Is anyone paid, or owed anything, before that?
+8. How can this agreement be changed later?
+
+Write what they mean, plainly (in formal Arabic for an Arabic team), in `ownership-[idea].md`. They send it themselves to everyone working on the idea; it stays out of the shared space, which every member can read. An answer may be "we decide this on [date]", except for question 3; add that date to the project's tasks. It is agreed only when everyone working on the idea has said yes in writing; one person's answers are a proposal. Until then the project record says "not agreed yet"; after it, where the agreement is kept, but never the shares. Do not propose percentages, points or a formula, and do not draft legal terms; point them to a lawyer for those.
 
 ## Recording
 
@@ -82,4 +93,4 @@ One record per idea, at `projects/short-name.md` in the shared space. `reference
 
 Never say something was recorded unless the tool confirmed it. Keep names and contact details of potential customers out of the record; describe them ("a clinic owner"). Do not message anyone on the team's behalf.
 
-End every step with the best next move. After roles or a stage change, offer to refresh the team map (the `power-of-7-map` skill).
+End each step with the best next move, except after a choice that is easy to undo. After roles or a stage change, offer to refresh the team map (the `power-of-7-map` skill).

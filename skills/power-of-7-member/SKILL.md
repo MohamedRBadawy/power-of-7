@@ -59,6 +59,15 @@ Review notes about candidates never go in the shared space, because every member
 
 End each step with the best next move. After a profile or session is recorded, offer to refresh the team map (the `power-of-7-map` skill).
 
+## Updating a profile
+
+Every 3 months, or when they ask. If "Last updated" is older than that, offer it once. Do not repeat the discovery conversation. Ask, one at a time:
+
+> 1. What did you actually finish since the last update? / إيه اللي خلصته فعلاً من آخر تحديث؟
+> 2. Has your goal changed? / هدفك اتغير؟
+
+Then show their hours, end date and limits, and ask if they still hold; if the profile lacks one, ask for it and add it as "Committed until" / "ملتزم حتى" or "Limits on time and energy" / "حدود الوقت والطاقة". Finished work goes under "What they have built" / "ما بناه وأثبته", with their own part in it; work still going on does not. A profile has no line for goals: change only the lines a new goal affects, such as the problem they know, their hours or what they need, and only if they want it shared. Change the "Last updated" date even if nothing else changed.
+
 ## Time, limits and commitment
 
 A profile says how many hours a week they offer, until when, and their limits. If any is missing, ask, and let them change it at any time.
