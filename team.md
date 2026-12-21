@@ -27,3 +27,7 @@ Where accepted members' profiles, contributions and session records are kept. Le
 - **Location:** [private repository address, or Drive folder link]
 
 The shared space must be private. Never use a public repository (including a fork of this one) or a link that anyone can open. Give access to named people only.
+
+## How we work / كيف نعمل (optional)
+
+Changes this team has agreed to, one plain sentence each. Candidates do not see this part. Examples: "Weekly messages are due on Thursday." "Show the promises first on the map."

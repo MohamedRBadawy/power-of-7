@@ -17,11 +17,14 @@ blanks = re.findall(r"\[[^\]]+\]", (root / "team.md").read_text(encoding="utf-8"
 left = sum(blank in settings for blank in blanks)
 if left:
     print(f"Note: {left} field(s) in {team.name} are not filled in. The skills will ask for what they need.")
-# Candidates only need to know whether there is a shared space, not where it is.
+# Candidates only need to know whether there is a shared space, not where it is or how the team works.
 for_candidates = re.sub(r"(?mi)^.*\*\*Location.*\n?", "", settings)
+for_candidates = re.sub(r"(?msi)^## *(How we work|كيف نعمل).*?(?=^## |\Z)", "", for_candidates)
+version = (root / "VERSION").read_text(encoding="utf-8").strip()
+settings, for_candidates = (f"{text.rstrip()}\n\n**Skills version:** {version}\n" for text in (settings, for_candidates))
 
-# One copy of the sharing rules, record formats and decision method, used by every member skill.
-shared = [root / "skills/power-of-7-member/references" / name for name in ("protocol.md", "decisions.md")]
+# One copy of the sharing rules, record formats, decision method and advice on people, used by every member skill.
+shared = [root / "skills/power-of-7-member/references" / name for name in ("protocol.md", "decisions.md", "people.md")]
 uses_shared = {"power-of-7-project", "power-of-7-synthesis", "power-of-7-map"}
 
 dist = root / "dist"

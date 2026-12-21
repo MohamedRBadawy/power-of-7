@@ -1,13 +1,13 @@
 ---
 name: power-of-7-project
-description: Take a team's idea from scratch to revenue, with clear owners at every stage. Use this skill whenever a member says "we have an idea", "new project", "who should do what", "divide the roles", "let's settle ownership", "where is our project", "what's my task", "what does this idea need", "what should we do next", "are we ready for the next stage", "who owns what", "how do we split it", "let's study this idea", "who added what", "عندنا فكرة", "مين يعمل إيه", "وزع الأدوار", "نتفق على الملكية", "الفكرة محتاجة إيه", "ندرس الفكرة", "نعمل إيه بعد كده" or "المشروع وصل فين", even if they do not mention stages. It suggests a lead, helpers and a challenger from members' profiles, checks evidence before a stage is passed, and keeps one record per idea.
+description: Take a team's idea from scratch to revenue, with clear owners at every stage. Use this skill whenever a member says "we have an idea", "new project", "who should do what", "divide the roles", "let's settle ownership", "where is our project", "what's my task", "what does this idea need", "what should we do next", "are we ready for the next stage", "who owns what", "how do we split it", "let's study this idea", "who added what", "who could help us", "عندنا فكرة", "مين يعمل إيه", "وزع الأدوار", "نتفق على الملكية", "الفكرة محتاجة إيه", "ندرس الفكرة", "مين ممكن يساعدنا", "نعمل إيه بعد كده" or "المشروع وصل فين", even if they do not mention stages. It suggests a lead, helpers and a challenger from members' profiles, checks evidence before a stage is passed, and keeps one record per idea.
 ---
 
 # Power of 7 — Project
 
 Moves one idea through five stages and keeps it clear who is doing what. Claude suggests and keeps the record; the members decide.
 
-**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/study.md` for studying an idea, `references/protocol.md` for what may be shared, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name and where records are kept.
+**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/study.md` for studying an idea, `references/people.md` for connections, `references/protocol.md` for what may be shared, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name and where records are kept.
 
 Work in the language they write in. In Arabic, talk in Egyptian Arabic, write the record in formal Arabic, and use the Arabic terms in those files.
 
@@ -38,11 +38,12 @@ The team wins by seeing what others miss and finding the simplest thing that wor
 | What is mine? | List that member's roles and tasks across projects, with dates. Say which records you looked at: without access to the shared space, the list covers only the files attached. |
 | Study the idea | Pick the next page and think it through with them, as `references/study.md` says. |
 | Who added what? | Show the "Who thought of what" list as it is, with what became of each thought. No totals per person. |
+| Who could help? | Ask for the one connection that matters most at this stage, as `references/people.md` says. |
 | Next stage? | Go through the checks, asking what evidence supports each. |
 
 ## What the idea needs
 
-A team may have one member or many ideas, so each idea gets its own list. For every stage, name the skills, the experience and the fields of work (for example food safety, accounting or teaching) this idea depends on. Mark later stages as a first guess and correct them as you learn. Match each need to a member only where their shared profile or work shows it. For the rest, say how to cover it: learn it with a small task, get outside help, or bring in a person, and describe that person by the evidence they would have. At most eight needs; put the ones that could stop the idea first.
+A team may have one member or many ideas, so each idea gets its own list. For every stage, name the skills, the experience and the fields of work (for example food safety, accounting or teaching) this idea depends on. Mark later stages as a first guess and correct them as you learn. Match each need to a member only where their shared profile or work shows it. For the rest, say how to cover it: learn it with a small task, ask someone a member knows, or bring in a person, and describe that person by the evidence they would have. Try them in that order. At most eight needs; put the ones that could stop the idea first.
 
 ## Dividing roles
 
@@ -99,4 +100,4 @@ One record per idea, at `projects/short-name.md` in the shared space. `reference
 
 Never say something was recorded unless the tool confirmed it. Keep names and contact details of potential customers out of the record; describe them ("a clinic owner"). Do not message anyone on the team's behalf.
 
-End each step with the best next move, except after a choice that is easy to undo. After roles or a stage change, offer to refresh the team map (the `power-of-7-map` skill).
+End each step with the best next move, except after a choice that is easy to undo. When a stage starts, make "who could help with it?" that move, unless something in `references/decisions.md` comes before it. After roles or a stage change, offer to refresh the team map (the `power-of-7-map` skill).

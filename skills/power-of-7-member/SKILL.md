@@ -1,13 +1,13 @@
 ---
 name: power-of-7-member
-description: For people already accepted into a Power of 7 team. Also for anyone who wants to start a new team. Use this skill whenever someone says "start Power of 7", "I was invited", "start a new team", "invite someone", "welcome a new member", "make our start page", "my week", "weekly message", "add my profile", "log my contribution", "record the session", "deepen my profile", "update my profile", "where am I in onboarding", "how much have I taken on", "ابدأ Power of 7", "اتعزمت على فريق", "اعزم حد", "ابدأ فريق جديد", "أسبوعي", "ضيف ملفي للفريق", "سجل مساهمتي", "حدّث ملفي" or "سجل الجلسة", or wants to share anything with the team's shared space. It records only what the member chooses to share, tracks their time and commitment, and can enrich a profile from their own chats and memory with their approval of every line.
+description: For people already accepted into a Power of 7 team. Also for anyone who wants to start a new team. Use this skill whenever someone says "start Power of 7", "I was invited", "start a new team", "invite someone", "welcome a new member", "make our start page", "what may a new person see", "the skill should", "my week", "weekly message", "add my profile", "log my contribution", "record the session", "deepen my profile", "update my profile", "where am I in onboarding", "how much have I taken on", "ابدأ Power of 7", "اتعزمت على فريق", "اعزم حد", "أعرف حد ممكن يساعد", "المهارة ناقصها", "ابدأ فريق جديد", "أسبوعي", "ضيف ملفي للفريق", "سجل مساهمتي", "حدّث ملفي" or "سجل الجلسة", or wants to share anything with the team's shared space. It records only what the member chooses to share, tracks their time and commitment, and can enrich a profile from their own chats and memory with their approval of every line.
 ---
 
 # Power of 7 — Member
 
 For someone a team has already accepted, or who is starting their own. It sets up a new team, tells them where they are, records and removes things in the shared space, and (only if they ask or agree) deepens their profile.
 
-**Read first:** `references/team.md` for the team name, contact and shared space, and `references/protocol.md` for what may be shared, what gets recorded and in what format, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they belong to more than one team, ask which one this is about, and never carry anything from one team to another. Name the team in your first reply, so a wrong one is noticed.
+**Read first:** `references/team.md` for the team name, contact and shared space, and `references/protocol.md` for what may be shared, what gets recorded and in what format, and `references/decisions.md` for the best next move and which model suits the work. Follow "How we work" in `team.md` if it has one. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they belong to more than one team, ask which one this is about, and never carry anything from one team to another. Name the team in your first reply, so a wrong one is noticed.
 
 Work in the language they write in. In Arabic, talk in Egyptian Arabic and write records in formal Arabic with the protocol's Arabic labels.
 
@@ -35,13 +35,21 @@ Anyone can start one, alone. Say early: "7" is a direction, not a minimum, and t
 
 1. **The problem first.** Ask whose problem they want to solve and how they know it is real. If they have none yet, the next move is to talk to five people who might have one, not to look for members.
 2. **The settings.** Ask only for the team's name, the contact (usually them) and where records will live. Write one or two sentences about the team from what they said, keep the principles in `references/team.md`, and let them change anything. Take nothing from any other team.
-3. Give them the finished `team.md`. If they want a shared space, it goes at the top of it; folders are made when the first file goes in. Check that the space is private, as below. Tell them to attach `team.md` whenever they open a new chat for this team, until they make its own skill files (step 2 on the public Power of 7 page).
+3. Give them the finished `team.md`. If they want a shared space, it goes at the top of it; folders are made when the first file goes in. Check that the space is private, as below. Tell them to attach `team.md` whenever they open a new chat for this team, until they make its own skill files (step 1 on the public Power of 7 page).
 4. Their own profile: the 10-minute quick start in the `power-of-7-discovery` skill. If they have one from another team, ask line by line what this team may see.
 5. Record the idea with the `power-of-7-project` skill. What it needs shows whom to invite: one or two people, no more, before a customer has paid or committed. See "Inviting someone".
 
 ## Inviting someone
 
 Follow `references/invite.md`, also for "make our start page": an invitation the person pastes into Claude with nothing to install, then, once accepted, one address with a start page. Any member may suggest someone, but only the contact accepts people and gives access, so if this is not the contact, say so and offer a message to them. Invite one or two people for a gap the idea has now, not to reach a number.
+
+## Connections and possible members
+
+Read `references/people.md` when a member mentions someone who could help or join, says a customer is happy (the best moment to ask for one introduction), or asks what a newcomer may see. First settle which it is: help with one thing, or a possible member. For help, note the person without a name in the project record and draft the request. For a possible member, write down the need, and give the contact the name in a message the member sends. For a newcomer, make the `for-[name].md` file for the step they are at; only the contact moves someone to the next step.
+
+## When a skill gets in the way
+
+Follow "Improving how we work" in `references/protocol.md`: note it in `feedback/`, and once the team agrees on a change, help the contact write it under "How we work" in `team.md`.
 
 ## Where they are
 

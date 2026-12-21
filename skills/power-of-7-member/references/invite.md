@@ -24,11 +24,11 @@ It needs nothing installed: the person pastes it into Claude. Ask the member for
 >
 > Where I skipped or removed something, write "Not covered" on its line and list it under the last heading, the same way for both; if that list is empty, write "Nothing". Leave out names of clients and other people. When I approve it, give it to me as a file if you can, or as text to copy. Tell me that nothing has been sent, that I send it to [contact] myself, the way I got this invitation, and that every member can read it if I am accepted.
 
-> أهلاً [الاسم]، نعمل على هذه المشكلة: [المشكلة]. فكرت فيك لأن [السبب]. إن أثار الأمر اهتمامك، فافتح محادثة جديدة في claude.ai (يكفي حساب مجاني) والصق كل ما تحت الخط. يستغرق الأمر نحو 10 دقائق، ولن أرى شيئاً إلا إذا أرسلته إليّ بنفسك. [الداعي]
+> أهلاً [الاسم]، إحنا شغالين على المشكلة دي: [المشكلة]. فكرت فيك عشان [السبب]. لو الموضوع يهمك، افتح محادثة جديدة في claude.ai (الحساب المجاني يكفي) والصق كل اللي تحت الخط. هتاخد حوالي 10 دقايق، ومش هشوف أي حاجة إلا لو بعتهالي بنفسك. [اسم صاحب الدعوة]
 >
 > ---
 >
-> دُعيت إلى [الفريق]: [نبذة عن الفريق]. ساعدني على كتابة ملف تعريفي مختصر، وتحدث معي بالعامية المصرية، وخاطبني بصيغة المذكر أو المؤنث كما تناسبني. اسألني عن اسمي أولاً، ثم هذه الأسئلة واحداً واحداً، مع إظهار «السؤال 2 من 5»، واطلب مثالاً إن كانت إجابتي عامة. يمكنني تخطي أي سؤال. لا تقيّمني ولا تقل إن كنت مناسباً، ولا تستخدم ملفاتي أو محادثاتي السابقة.
+> دُعيت إلى [الفريق]: [نبذة عن الفريق]. ساعدني على كتابة ملف تعريفي مختصر، وتحدث معي بالعامية المصرية، وخاطبني بصيغة المذكر أو المؤنث بحسب اسمي، واسألني إن لم يكن ذلك واضحاً. اسألني عن اسمي أولاً، ثم هذه الأسئلة واحداً واحداً، مع إظهار «السؤال 2 من 5»، واطلب مثالاً إن كانت إجابتي عامة. يمكنني تخطي أي سؤال. لا تقيّمني ولا تقل إن كنت مناسباً، ولا تستخدم ملفاتي أو محادثاتي السابقة.
 >
 > 1. إيه أكتر حاجة بنيتها أو عملتها وبتفتخر بيها؟ إيه دورك فيها، ومين استخدمها، وإيه اللي اتغير؟
 > 2. إيه المشكلة اللي تعرفها من قريب، وممكن ناس تدفع عشان تتحل؟ «لسه مفيش» إجابة كويسة.
@@ -57,7 +57,7 @@ This page is only for members. Do not pass on its address.
 2. **Say hello.** In a new chat, attach your profile and write "Start Power of 7". Claude shows you the next step.
 3. **Once a week,** write "My week".
 
-Got a question? Ask [contact]. Everything recorded here can be read by every member, and you can remove what is yours at any time.
+Skills version: [version]. Got a question? Ask [contact]. Everything recorded here can be read by every member, and you can remove what is yours at any time.
 ```
 
 ```markdown
@@ -69,7 +69,7 @@ Got a question? Ask [contact]. Everything recorded here can be read by every mem
 2. **ابدأ.** في محادثة جديدة، أرفق ملفك التعريفي واكتب «ابدأ Power of 7»، وسيعرض لك Claude الخطوة التالية.
 3. **مرة كل أسبوع،** اكتب «أسبوعي».
 
-لديك سؤال؟ اسأل [المسؤول]. كل ما يُسجَّل هنا يمكن لكل الأعضاء قراءته، ويمكنك حذف ما يخصك في أي وقت.
+إصدار المهارات: [الإصدار]. لديك سؤال؟ اسأل [المسؤول]. كل ما يُسجَّل هنا يمكن لكل الأعضاء قراءته، ويمكنك حذف ما يخصك في أي وقت.
 ```
 
-**Another team:** never pass on this team's skill files. They hold this team's settings and the address of its space. The new team makes its own: open the public Power of 7 page (their first contact has its address), and follow step 2 there with the new team's `team.md`. Until then, the people in the new team can attach that `team.md` to a chat.
+**Another team:** never pass on this team's skill files. They hold this team's settings and the address of its space. The new team makes its own: open the public Power of 7 page (their first contact has its address), and follow step 1 there with the new team's `team.md`. Until then, the people in the new team can attach that `team.md` to a chat.

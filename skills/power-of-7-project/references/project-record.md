@@ -35,6 +35,11 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 |---|---|---|---|---|
 | | | gap / doubt / solution / cheaper way / test / link | | new / testing / used: ... / dropped: ... |
 
+## People who can help
+| Who (no name) | Through | Can help with | Stage | State | Next step |
+|---|---|---|---|---|---|
+| | [member] | | 1-5 | idea / asked YYYY-MM-DD / helped / not now | [what, by YYYY-MM-DD] |
+
 ## Tasks
 | Task | Owner | Done when | By | Hours planned | Hours spent | Status |
 |---|---|---|---|---|---|---|
@@ -87,6 +92,11 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 | التاريخ | من | النوع | الإضافة | ما آلت إليه |
 |---|---|---|---|---|
 | | | فجوة / شك / حل / طريقة أقل تكلفة / اختبار / ربط | | جديدة / قيد الاختبار / استُخدمت: ... / تُركت: ... |
+
+## من يمكنهم المساعدة
+| من (دون اسم) | عن طريق | يساعد في | المرحلة | الحالة | الخطوة التالية |
+|---|---|---|---|---|---|
+| | [العضو] | | 1-5 | مقترح / طُلب منه YYYY-MM-DD / ساعد / ليس الآن | [ماذا، قبل YYYY-MM-DD] |
 
 ## المهام
 | المهمة | المسؤول | تكتمل عندما | الموعد | الساعات المخططة | الساعات الفعلية | الحالة |

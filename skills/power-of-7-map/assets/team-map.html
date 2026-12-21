@@ -35,6 +35,7 @@
   .total{font-size:28px}
   .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
   details summary{cursor:pointer;margin-top:8px}
+  nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px} nav a{color:var(--lead)} section{scroll-margin-top:8px}
 </style>
 </head>
 <body>
@@ -62,6 +63,7 @@
   "projects": [
     {"name": "Clinic reminders", "stage": 3, "status": "active", "checksMet": 6, "ownershipAgreed": true, "next": "One clinic uses it for a week",
      "proof": {"level": "paid", "what": "Two clinics paid for a one-month trial", "date": "2026-01-22"}, "check30": "2026-02-01",
+     "pages": {"1": {"sure": "high", "by": "sara", "answer": "Clinics lose about 5 visits a week to no-shows"}, "3": {"sure": "medium", "by": "lina", "answer": "Small clinics pay for a trial"}, "6": {"sure": "low", "by": "karim", "answer": "About 2 hours of support per clinic"}},
      "needs": [{"what": "Building web tools", "kind": "skill", "covered": true}, {"what": "Clinic front-desk work", "kind": "experience", "covered": false}],
      "roles": [{"member": "omar", "role": "lead", "agreed": true, "hours": 6}, {"member": "sara", "role": "helper", "agreed": true, "hours": 2},
                {"member": "karim", "role": "challenger", "agreed": true, "hours": 1}]},
@@ -76,6 +78,20 @@
     {"member": "omar", "what": "Send the first test version", "by": "2026-02-10", "done": false}
   ],
   "kept": {"done": 5, "due": 7},
+  "thoughts": [
+    {"idea": "Clinic reminders", "date": "2026-01-24", "by": ["karim"], "kind": "cheaper", "what": "Send reminders by hand for the first clinic", "state": "used", "result": "saved two weeks of building"},
+    {"idea": "Clinic reminders", "date": "2026-01-28", "by": ["lina"], "kind": "doubt", "what": "Do patients read these messages?", "state": "testing", "result": ""},
+    {"idea": "Supplier price tracker", "date": "2026-01-29", "by": ["sara"], "withClaude": true, "kind": "gap", "what": "Nobody has asked who sets the prices", "state": "new", "result": ""}
+  ],
+  "helpers": [
+    {"idea": "Supplier price tracker", "who": "A wholesale buyer", "through": "omar", "helps": "How prices are set", "state": "asked", "next": "Call by 2026-02-05"}
+  ],
+  "decisions": [
+    {"what": "Start with small clinics only", "date": "2026-01-12", "review": "2026-02-12", "result": ""}
+  ],
+  "ways": ["Weekly messages are due on Thursday"],
+  "extra": [],
+  "layout": {"order": [], "hide": []},
   "suggestion": {"move": "Agree ownership of the supplier price tracker before the first sale", "why": "The project record says it is not agreed, and stage 2 needs it"}
 }
 </script>
@@ -89,11 +105,15 @@
     who:'من يعمل على ماذا', lead:'قائد', helper:'مساعد', challenger:'ناقد', proposed:'مقترح (لم يوافق بعد)', table:'اعرضها كجدول',
     stages:['الفكرة','التحقق','البناء','أول إيراد','التكرار'], ideas:'الأفكار حسب المرحلة', checks:function(n){ return 'تحقق ' + n + ' من 15 شرطاً'; }, noOwn:'الملكية غير متفق عليها',
     paused:'متوقف مؤقتاً', stopped:'متوقف', next:'التالي', cover:'من يستطيع قيادة ماذا', gap:'لا أحد لديه دليل بعد', member:'العضو',
-    members:'الأعضاء', brings:'يقدم', needs:'يحتاج', hours:'ساعة أسبوعياً', over:'فوق المتاح', incl:'يشمل أدواراً مقترحة', unknown:'الساعات غير معروفة',
+    members:'الأعضاء', brings:'يقدم', needs:'يحتاج', hours:'ساعات أسبوعياً', over:'فوق المتاح', incl:'يشمل أدواراً مقترحة', unknown:'الساعات غير معروفة',
     promises:'التعهدات المفتوحة', strength:'قوة الفريق', customers:'العملاء', level:{paid:'دفع', committed:'التزم', none:'لم يدفع أو يلتزم أحد بعد'}, ago:function(n){ return n === 0 ? 'اليوم' : 'عدد الأيام منذ ذلك: ' + n; }, check:'مراجعة الثلاثين يوماً', left:function(n){ return n < 0 ? 'حان موعدها: تغيير الفكرة أو إيقافها مؤقتاً أو إنهاؤها' : 'الأيام المتبقية: ' + n; },
-    stale:function(n){ return 'الخريطة قديمة: أحدث سجل عمره بالأيام ' + n + '. أرسلوا رسائل هذا الأسبوع ثم حدّثوها.'; }, hidden:'لا تُعرض النسبة لأن السجلات قديمة.', people:function(n){ return 'عدد الأعضاء: ' + n + '. يبدأ الفريق بشخص واحد ويكبر عند الحاجة، و7 اتجاه وليس شرطاً.'; },
-    means:'تقيس ما هو مسجّل اليوم مما يحتاجه الفريق، لا الموهبة ولا احتمال النجاح، ولا تُحسب لشخص بعينه.', basis:function(n){ return 'متوسط ' + n + ' من 7 مقاييس'; }, nodata:'لا بيانات بعد', weakest:'الأولى بالتقوية', move:'أفضل خطوة تالية (اقتراح)',
-    m:['أفكار دفع لها عميل أو التزم','مراحل يغطيها دليل','مراحل يغطيها شخصان','أعضاء ضمن وقتهم','تعهدات أُنجزت','احتياجات الأفكار المغطاة','أفكار لها اتفاق ملكية'], needs2:'ما تحتاجه الأفكار', kind:{skill:'مهارة', experience:'خبرة', field:'مجال مهني'}, covered:'مغطى', open:'لا أحد بعد', until:'ملتزم حتى', limits:'الحدود', spent:'الساعات الفعلية آخر أسبوع', need:'الاحتياج', type:'النوع', none:'لا يوجد', role:'الدور', idea:'الفكرة', due:'الموعد'
+    stale:function(n){ return 'الخريطة قديمة: أحدث سجل عمره بالأيام ' + n + '. أرسلوا رسائل هذا الأسبوع ثم حدّثوها.'; }, hidden:'لا تُعرض النسبة لأن السجلات قديمة.', people:function(n){ return 'عدد الأعضاء: ' + n + '. يبدأ الفريق بشخص واحد ويكبر عند الحاجة، والرقم 7 اتجاه وليس شرطاً.'; },
+    means:'تقيس ما هو مسجّل اليوم مما يحتاجه الفريق، لا الموهبة ولا احتمال النجاح، ولا تُحسب لشخص بعينه.', basis:function(n){ return 'متوسط المقاييس المتاحة: ' + n + ' من أصل 7'; }, nodata:'لا بيانات بعد', weakest:'الأولى بالتقوية', move:'أفضل خطوة تالية (اقتراح)',
+    m:['أفكار دفع لها عميل أو التزم','مراحل يغطيها دليل','مراحل يغطيها شخصان','أعضاء ضمن وقتهم','تعهدات أُنجزت','احتياجات الأفكار المغطاة','أفكار لها اتفاق ملكية'], needs2:'ما تحتاجه الأفكار', kind:{skill:'مهارة', experience:'خبرة', field:'مجال مهني'}, covered:'مغطى', open:'لا أحد بعد', until:'ملتزم حتى', limits:'الحدود', spent:'الساعات الفعلية آخر أسبوع', need:'الاحتياج', type:'النوع', none:'لا يوجد', role:'الدور', idea:'الفكرة', due:'الموعد',
+    more:function(n){ return 'عرض الباقي: ' + n; }, thoughts:'من أضاف ماذا', thoughtCol:'الإضافة', became:'ما آلت إليه', withClaude:'(مع Claude)', thought:{gap:'فجوة', doubt:'شك', solution:'حل', cheaper:'طريقة أقل تكلفة', test:'اختبار', link:'ربط'}, state:{'new':'جديدة', testing:'قيد الاختبار', used:'استُخدمت', dropped:'تُركت'},
+    studies:'دراسة الأفكار', pages:['المشكلة','الوضع الحالي','العملاء','المخاطر','الحل','التكاليف','التشغيل'], sure:{high:'ثقة عالية', medium:'ثقة متوسطة', low:'ثقة منخفضة'},
+    helpers:'من يمكنهم المساعدة', who2:'من', through:'عن طريق', helps:'يساعد في', stateCol:'الحالة', hstate:{idea:'مقترح', asked:'طُلب منه', helped:'ساعد', later:'ليس الآن'},
+    decisions:'القرارات', decision:'القرار', decided:'التاريخ', review:'موعد المراجعة', happened:'ما حدث', ways:'كيف نعمل'
   } : {
     map:'Team map', updated:'Updated', by:'by', sample:'Sample data, shown only to preview the layout',
     who:'Who is working on what', lead:'Lead', helper:'Helper', challenger:'Challenger', proposed:'Proposed (not yet agreed)', table:'Show as a table',
@@ -103,7 +123,11 @@
     promises:'Open promises', strength:'Team strength', customers:'Customers', level:{paid:'Paid', committed:'Committed', none:'No one has paid or committed yet'}, ago:function(n){ return n === 0 ? 'today' : n + (n === 1 ? ' day ago' : ' days ago'); }, check:'30-day check', left:function(n){ return n < 0 ? 'due: change the idea, pause it or stop it' : n + (n === 1 ? ' day left' : ' days left'); },
     stale:function(n){ return 'Out of date: the newest record is ' + n + ' days old. Send this week\'s messages, then refresh.'; }, hidden:'The percentage is hidden because the records are old.', people:function(n){ return 'Members: ' + n + '. A team can start with one person and grow when it needs to; 7 is a direction, not a requirement.'; },
     means:'Measures how much of what a team needs is on record today. It does not measure talent or the chance of success, and is never worked out for one person.', basis:function(n){ return 'average of ' + n + ' of 7 measures'; }, nodata:'No data yet', weakest:'Strengthen first', move:'Best next move (suggestion)',
-    m:['Ideas with a customer who paid or committed','Stages covered by evidence','Stages covered by two people','Members within their time','Promises kept','Needs of the ideas covered','Ideas with an ownership agreement'], needs2:'What the ideas need', kind:{skill:'Skill', experience:'Experience', field:'Field of work'}, covered:'Covered', open:'Nobody yet', until:'Committed until', limits:'Limits', spent:'Hours spent last week', need:'Need', type:'Kind', none:'None', role:'Role', idea:'Idea', due:'By'
+    m:['Ideas with a customer who paid or committed','Stages covered by evidence','Stages covered by two people','Members within their time','Promises kept','Needs of the ideas covered','Ideas with an ownership agreement'], needs2:'What the ideas need', kind:{skill:'Skill', experience:'Experience', field:'Field of work'}, covered:'Covered', open:'Nobody yet', until:'Committed until', limits:'Limits', spent:'Hours spent last week', need:'Need', type:'Kind', none:'None', role:'Role', idea:'Idea', due:'By',
+    more:function(n){ return 'Show ' + n + ' more'; }, thoughts:'Who thought of what', thoughtCol:'Thought', became:'What became of it', withClaude:'(with Claude)', thought:{gap:'Gap', doubt:'Doubt', solution:'Solution', cheaper:'Cheaper way', test:'Test', link:'Link'}, state:{'new':'New', testing:'Testing', used:'Used', dropped:'Dropped'},
+    studies:'What has been studied', pages:['Problem','Today','Customers','Risks','Solution','Costs','Running'], sure:{high:'Sure', medium:'Fairly sure', low:'Not sure'},
+    helpers:'People who can help', who2:'Who', through:'Through', helps:'Can help with', stateCol:'State', hstate:{idea:'Idea', asked:'Asked', helped:'Helped', later:'Not now'},
+    decisions:'Decisions', decision:'Decision', decided:'Date', review:'Review on', happened:'What happened', ways:'How we work'
   };
   document.documentElement.lang = ar ? 'ar' : 'en';
   document.documentElement.dir = ar ? 'rtl' : 'ltr';
@@ -125,6 +149,8 @@
     return n;
   }
   function section(title, kids){ return el('section', {}, [el('h2', {}, title)].concat(kids)); }
+  var parts = {};
+  function add(id, title, kids){ parts[id] = section(title, kids); }
 
   var app = document.getElementById('app');
   app.appendChild(el('h1', {}, T.map + ' · ' + D.team));
@@ -137,13 +163,13 @@
   var old = age(D.lastRecord || D.updated), stale = !D.sample && old !== null && old > 14;
   if (stale) app.appendChild(el('div', {'class':'banner'}, '⚠ ' + T.stale(old)));
   function hasProof(p){ return p.proof && (p.proof.level === 'paid' || p.proof.level === 'committed'); }
-  app.appendChild(section(T.customers, projects.filter(function(p){ return p.status === 'active'; }).map(function(p){
+  add('customers', T.customers, projects.filter(function(p){ return p.status === 'active'; }).map(function(p){
     var ok = hasProof(p), days = ok ? age(p.proof.date) : null, left = p.check30 && !ok ? age(p.check30) : null;
     return el('div', {'class':'idea'}, [el('strong', {}, p.name),
       el('div', {'class':ok ? '' : 'warn'}, (ok ? '✓ ' : '⚠ ') + T.level[ok ? p.proof.level : 'none'] + (ok && p.proof.what ? ': ' + p.proof.what : '')),
       days !== null && days >= 0 ? el('div', {'class':'muted small'}, T.ago(days)) : '',
       left !== null ? el('div', {'class':left >= 0 ? 'warn small' : 'muted small'}, T.check + ': ' + T.left(-left - (left >= 0 ? 1 : 0))) : '']);
-  }).concat(projects.some(function(p){ return p.status === 'active'; }) ? [] : [el('div', {'class':'muted'}, T.none)])));
+  }).concat(projects.some(function(p){ return p.status === 'active'; }) ? [] : [el('div', {'class':'muted'}, T.none)]));
 
   /* 0. team strength: counts from the records, never per person */
   var act = projects.filter(function(p){ return p.status === 'active'; });
@@ -161,7 +187,7 @@
   function pct(x){ return Math.round(x[0] / x[1] * 100); }
   var total = known.length ? Math.round(known.reduce(function(s, x){ return s + x[0] / x[1] * 100; }, 0) / known.length) : 0;
   var low = known.length ? Math.min.apply(null, known.map(pct)) : 100;
-  app.appendChild(section(T.strength, [
+  add('strength', T.strength, [
     stale ? el('div', {'class':'warn'}, T.hidden) : el('div', {}, [el('strong', {'class':'total'}, '\u2066' + total + '%\u2069'), el('span', {'class':'muted small'}, ' ' + T.basis(known.length))]),
     el('div', {'class':'small'}, T.people(members.length)),
     el('div', {'class':'cards'}, measures.map(function(x, i){
@@ -169,8 +195,8 @@
       return el('div', {'class':'idea small'}, [el('div', {}, T.m[i]), el('div', {'class':weak ? 'bar over' : 'bar'}, fill),
         el('div', {'class':weak ? 'warn' : 'muted'}, has ? '\u2066' + x[0] + ' / ' + x[1] + '\u2069' + (weak ? ' · ' + T.weakest : '') : T.nodata)]);
     })),
-    el('p', {'class':'muted small'}, T.means)]));
-  if (!stale && D.suggestion && D.suggestion.move) app.appendChild(section(T.move, [el('strong', {}, D.suggestion.move), el('div', {'class':'muted small'}, D.suggestion.why || '')]));
+    el('p', {'class':'muted small'}, T.means)]);
+  if (!stale && D.suggestion && D.suggestion.move) add('move', T.move, [el('strong', {}, D.suggestion.move), el('div', {'class':'muted small'}, D.suggestion.why || '')]);
 
   /* 1. members on one side, ideas on the other, one line per role */
   var live = projects.filter(function(p){ return p.status !== 'stopped'; });
@@ -239,11 +265,11 @@
   live.forEach(function(p){ (p.roles || []).forEach(function(r){
     roleRows.push([p.name, name(r.member), (T[r.role] || r.role) + (r.agreed ? '' : ' · ' + T.proposed), r.hours || '']);
   }); });
-  app.appendChild(section(T.who, [legend, el('div', {'class':'scroll'}, svg),
-    el('details', {}, [el('summary', {'class':'small muted'}, T.table), table([T.idea, T.member, T.role, T.hours], roleRows)])]));
+  add('who', T.who, [legend, el('div', {'class':'scroll'}, svg),
+    el('details', {}, [el('summary', {'class':'small muted'}, T.table), table([T.idea, T.member, T.role, T.hours], roleRows)])]);
 
   /* 2. ideas by stage */
-  app.appendChild(section(T.ideas, el('div', {'class':'scroll'}, el('div', {'class':'stages'}, T.stages.map(function(s, i){
+  add('ideas', T.ideas, el('div', {'class':'scroll'}, el('div', {'class':'stages'}, T.stages.map(function(s, i){
     return el('div', {'class':'col'}, [el('h3', {}, (i + 1) + '. ' + s)].concat(
       projects.filter(function(p){ return p.stage === i + 1; }).map(function(p){
         var fill = el('i'); fill.style.width = Math.min(100, (p.checksMet || 0) / 15 * 100) + '%';
@@ -255,12 +281,12 @@
           p.next ? el('div', {}, T.next + ': ' + p.next) : ''
         ]);
       })));
-  })))));
+  }))));
 
   /* 2b. what the ideas need */
-  if (needs.length) app.appendChild(section(T.needs2, table([T.idea, T.need, T.type, ''], needs.map(function(x){
+  if (needs.length) add('needs', T.needs2, table([T.idea, T.need, T.type, ''], needs.map(function(x){
     return [x.p, x.n.what, T.kind[x.n.kind] || x.n.kind || '', el('td', {'class':x.n.covered ? '' : 'warn'}, x.n.covered ? '✓ ' + T.covered : '⚠ ' + T.open)];
-  }))));
+  })));
 
   /* 3. who can lead what, only where there is evidence */
   var coverHead = [el('th', {}, T.member)].concat(T.stages.map(function(s){ return el('th', {}, s); }));
@@ -274,10 +300,10 @@
     var any = members.some(function(m){ return (m.evidence || {})[String(i + 1)]; });
     return el('td', {'class':'warn small'}, any ? '' : '⚠ ' + T.gap);
   })));
-  app.appendChild(section(T.cover, el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, coverHead)].concat(coverRows, [gapRow])))));
+  add('cover', T.cover, el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, coverHead)].concat(coverRows, [gapRow]))));
 
   /* 4. members */
-  app.appendChild(section(T.members, el('div', {'class':'cards'}, members.map(function(m){
+  add('members', T.members, el('div', {'class':'cards'}, members.map(function(m){
     var used = committed(m.id), over = m.hours && Math.max(used, m.spent || 0) > m.hours;
     var fill = el('i'); fill.style.width = m.hours ? Math.min(100, used / m.hours * 100) + '%' : '0';
     return el('div', {'class':'idea small'}, [
@@ -290,13 +316,63 @@
       el('div', {'class':over ? 'bar over' : 'bar'}, fill),
       el('div', {'class':over ? 'warn' : 'muted'}, m.hours ? (over ? '⚠ ' : '') + frac(used, m.hours) + ' ' + T.hours + (over ? ' · ' + T.over : '') + (proposed(m.id) ? ' · ' + T.incl : '') : T.unknown)
     ]);
-  }))));
+  })));
 
   /* 5. open promises */
   var open = promises.filter(function(p){ return !p.done; }).sort(function(a, b){ return String(a.by).localeCompare(String(b.by)); });
-  app.appendChild(section(T.promises, open.length
+  add('promises', T.promises, open.length
     ? table([T.member, '', T.due], open.map(function(p){ return [name(p.member), p.what, p.by || '']; }))
-    : el('div', {'class':'muted'}, T.none)));
+    : el('div', {'class':'muted'}, T.none));
+
+  /* 6. thinking: who thought of what, what has been studied, who could help, what was decided */
+  function newest(list){ return (list || []).slice().sort(function(a, b){ return String(b.date || '').localeCompare(String(a.date || '')); }); }
+  function word(set, k){ return set[k] || k || ''; }
+  function folded(head, body, n){
+    return body.length <= n ? table(head, body) : el('div', {}, [table(head, body.slice(0, n)),
+      el('details', {}, [el('summary', {'class':'small muted'}, T.more(body.length - n)), table(head, body.slice(n))])]);
+  }
+  var thoughts = newest(D.thoughts).map(function(t){
+    return [t.idea || '', t.what, (t.by || []).map(name).join(ar ? '، ' : ', ') + (t.withClaude ? ' ' + T.withClaude : ''), word(T.thought, t.kind),
+      el('td', {'class':t.state === 'new' ? 'warn' : t.state === 'dropped' ? 'muted' : ''}, word(T.state, t.state) + (t.result ? ': ' + t.result : ''))];
+  });
+  if (thoughts.length) add('thoughts', T.thoughts, folded([T.idea, T.thoughtCol, T.member, T.type, T.became], thoughts, 8));
+
+  var studied = projects.filter(function(p){ return p.status === 'active' && p.pages; });
+  if (studied.length) add('studies', T.studies, el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, [el('th', {}, T.idea)].concat(T.pages.map(function(x){ return el('th', {}, x); })))].concat(
+    studied.map(function(p){ return el('tr', {}, [el('th', {}, p.name)].concat(T.pages.map(function(x, i){
+      var g = p.pages[String(i + 1)];
+      return el('td', {'class':g ? 'small' : 'muted small'}, g ? [el('strong', {}, '✓ ' + T.sure[g.sure]), g.answer ? el('div', {}, g.answer) : '', el('div', {'class':'muted'}, name(g.by))] : '–');
+    }))); })))));
+
+  if ((D.helpers || []).length) add('helpers', T.helpers, table([T.idea, T.who2, T.through, T.helps, T.stateCol], D.helpers.map(function(h){
+    return [h.idea || '', h.who, name(h.through), h.helps || '', el('td', {'class':h.state === 'helped' ? 'yes' : ''}, word(T.hstate, h.state) + (h.next ? ': ' + h.next : ''))];
+  })));
+
+  if ((D.decisions || []).length) add('decisions', T.decisions, table([T.decision, T.decided, T.review, T.happened], newest(D.decisions).map(function(d){
+    var late = !d.result && d.review && age(d.review) >= 0;
+    return [d.what, d.date || '', el('td', {'class':late ? 'warn' : ''}, (late ? '⚠ ' : '') + (d.review || '')), d.result || ''];
+  })));
+
+  if ((D.ways || []).length) add('ways', T.ways, el('ul', {}, D.ways.map(function(w){ return el('li', {}, w); })));
+
+  /* 7. the team's own sections: text, a list or a table */
+  (D.extra || []).forEach(function(x, i){
+    add('extra:' + (x.id || i + 1), x.title, [x.text ? el('p', {}, x.text) : '',
+      x.list ? el('ul', {}, x.list.map(function(t){ return el('li', {}, t); })) : '',
+      x.rows ? table(x.head || [], x.rows) : '']);
+  });
+
+  /* 8. the team's order. Customers can move but not be hidden. */
+  var L = D.layout || {}, hide = (L.hide || []).filter(function(k){ return k !== 'customers'; });
+  var usual = ['customers','strength','move','who','ideas','thoughts','helpers','needs','studies','cover','members','promises','decisions','ways'];
+  var nav = app.appendChild(el('nav', {'class':'small'}));
+  (L.order || []).concat(usual, Object.keys(parts)).forEach(function(k){
+    if (parts[k] && hide.indexOf(k) < 0) {
+      parts[k].id = k; app.appendChild(parts[k]);
+      nav.appendChild(el('a', {href:'#' + k}, parts[k].firstChild.textContent));
+    }
+    delete parts[k];
+  });
 })();
 </script>
 </body>

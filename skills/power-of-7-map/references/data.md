@@ -19,8 +19,23 @@ Keep the shape of the sample in `assets/team-map.html`. Records may be in Arabic
 | `projects[].roles[]` | Roles table | `member` is an `id`; `role` is `lead`/`helper`/`challenger`, one entry per role; if a later session record says something different, say so and offer to update the project first; `agreed` is false while proposed; `hours` a week |
 | `promises[]` | The latest session record, plus each member's "Next" in a weekly message dated after it | Open ones only: `member`, `what`, `by` (YYYY-MM-DD), `done` false |
 | `kept` | The last four weeks of weekly messages and session records | `{"done": n, "due": n}` for the whole team, counted as `references/protocol.md` says; each promise once, by its latest state. `null` if nothing has come due |
+| `projects[].pages` | `studies/idea-name/` | Keys `"1"` to `"7"`, the page numbers: `{"sure": "high"/"medium"/"low", "by": id, "answer": one short line}`. No page, no key |
+| `thoughts[]` | "Who thought of what" in the project records | `idea`, `date`, `by` (list of ids), `withClaude` true if the record says so, `kind` `gap`/`doubt`/`solution`/`cheaper`/`test`/`link`, `what`, `state` `new`/`testing`/`used`/`dropped`, `result` |
+| `helpers[]` | "People who can help" in the project records | `idea`, `who` (a description, never a name unless the record says that person agreed), `through` id, `helps`, `state` `idea`/`asked`/`helped`/`later` (without the date), `next`. Leave out anyone described as a possible member |
+| `decisions[]` | `decisions/` and changes to how the team works, for the last 3 months | `what`, `date`, `review`, `result` from "What happened" |
+| `ways[]` | "How we work" in `team.md` | One line each |
+| `extra[]`, `layout` | "How we work" in `team.md`, where it speaks about the map | See below |
 | `suggestion` | `references/decisions.md` | `move` and `why`, one line each, for the team, from shared records only |
 
 Write the text values in the map's language, and keep names as they are in the profiles.
 
 Stages for `evidence`: 1 understanding a problem, 2 getting people to pay or commit, 3 building or delivering, 4 selling and collecting payment, 5 running something repeatedly.
+
+## Changing the map for a team
+
+A team can shape the page without touching its code. Write what they agreed under "How we work" in `team.md`, in plain words, so that every later update keeps it, and put it in the data:
+
+- **Order and hiding:** `"layout": {"order": ["promises", "thoughts"], "hide": ["cover"]}`. Whatever is in `order` comes first, the rest follows as usual. The names: `customers`, `strength`, `move` (best next move), `who` (who is working on what), `ideas` (by stage), `thoughts` (who thought of what), `helpers` (people who can help), `needs` (what the ideas need), `studies`, `cover` (who can lead what), `members`, `promises`, `decisions`, `ways` (how we work), and `extra:id` for the team's own. Customers can be moved but not hidden.
+- **A new section:** add to `extra` an `id` in Latin letters, a `title` and any of `text`, `list` (lines) or `head` and `rows` (a table), for example `{"id": "budget", "title": "Budget", "head": ["What", "Cost"], "rows": [["Printing", "40"]]}`. Fill it from records, like everything else, and say in `team.md` which record it comes from.
+
+If they want something this cannot do, note it in `feedback/`.
