@@ -22,3 +22,7 @@ Fill in a private copy of `review-guide-template.md` with your members and open 
 ## What candidates can see
 
 Everything inside the `.skill` file, including your team settings. Keep member details and selection criteria in your private review guide.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
