@@ -1,11 +1,12 @@
 # Team settings
 
-Fill this in before you share the skill. Candidates can read everything here except the shared space address, which is left out of their skill, so keep member names, open roles and private criteria out.
+Fill this in before you share the skill. Everything here is public on your join page, except the shared space address and "How we work", which are left out of it. So keep the idea, member names, open roles and private criteria out.
 
 - **Team name (English):** [your team name]
 - **Team name (Arabic):** [اسم الفريق]
 - **Contact person (receives profiles):** [name]
 - **Contact person (Arabic):** [الاسم]
+- **Join page:** [public address for people you invite, when you have one]
 
 ## About the team
 

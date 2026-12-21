@@ -14,11 +14,11 @@ You need a Claude account and about 30 minutes. You do not need to know any code
 2. Copy the web address of this page from the top of your browser.
 3. Start a new Claude chat and paste the text below. Replace `[address]`, brackets included, with the address you copied. You do not need to understand the rest; it is for Claude:
 
-> Download the files from [address]. Ask me, one question at a time, for what `team.md` needs, and save my answers as `team.local.md`. If I am not sure where records will live, choose "none". Then run `python package.py team.local.md` and give me `dist/power-of-7.zip`, `team.local.md` and `review-guide-template.md` to download. Give me that zip exactly as the script made it: do not make your own, and do not put the `.skill` files in a zip. If there is no `dist/power-of-7.zip`, or `python package.py --check dist/power-of-7.zip` does not say OK, tell me instead of making another file.
+> Download the files from [address]. Ask me, one question at a time, for what `team.md` needs, and save my answers as `team.local.md`. If I am not sure where records will live, choose "none". Then run `python package.py team.local.md` and give me one file to download: `dist/power-of-7.zip`. Give it to me exactly as the script made it: do not make your own, and do not put the `.skill` files in a zip. If there is no `dist/power-of-7.zip`, or `python package.py --check dist/power-of-7.zip` does not say OK, tell me instead of making another file.
 
 If Claude says it cannot open the address: on this page, press the green **Code** button, then **Download ZIP**, and attach that file to the chat.
 
-Claude asks a few questions, then gives you three files. Keep them in one folder on your computer. **`power-of-7.zip` holds all the skills. Do not open or unzip it.** Leave members' names and private matters out of your answers, because people you invite can read some of them.
+Claude asks a few questions, then gives you **one file, `power-of-7.zip`**. It holds all the skills and your team's settings. Keep it, and do not open or unzip it. Leave your idea, members' names and private matters out of your answers: your name, the team's name and its description will be public once you invite someone.
 
 ### 2. Add it to Claude, in one upload
 
@@ -48,7 +48,7 @@ From here you can follow Claude. Claude does not carry anything over between cha
 | Before building anything | Talk to five people who have the problem | For example, ask three shop owners how they handle it today and what it costs them |
 | At any stage | "What do we still have to write or discuss?" | The checks, documents and open questions of the stage you are in, and which to take first |
 | When you need a hand | "Who could help us?" | It finds the one introduction that matters now. That person need not join |
-| When you need a partner | "Invite someone" | See below |
+| When you need a partner | "Invite someone" | A short message with your reason for choosing that person, and a link to your join page. See below |
 | In the first week with a partner | "Let's settle ownership" | It asks the questions one by one. It will not help collect money before you have agreed |
 | Every week, each member | "My week" | What you did, what you noticed, what is next. A few short replies |
 | Every week, one member | "Prepare the weekly session" | It puts everyone's thoughts side by side, with who could answer each |
@@ -69,7 +69,7 @@ In Arabic: «ابدأ Power of 7»، «عندنا فكرة»، «ندرس الف
 
 The chats themselves stay in your own Claude account.
 
-When there are two of you, neither can see what the other found. A **private GitHub repository**, an online folder only invited people can open, is the layer in the middle: one place for ideas, promises and decisions, who added what, and the same page for everyone. It costs a free account and about 10 minutes. Claude explains this after your profile, and helps you make it now or later. It is always a new, private one, never this public page.
+When there are two of you, neither can see what the other found. A **private GitHub repository**, an online folder only invited people can open, is the layer in the middle: one place for ideas, promises and decisions, who added what, and the same page for everyone. It costs a free account and about 10 minutes. Claude explains this right after your profile or your first idea, and again before you invite someone, and helps you make it. It is always a new, private one, never this public page.
 
 Before anything goes there, Claude shows you the exact text and waits for your yes. A yes covers that text only. GitHub keeps old versions, so members can still open something you delete later.
 
@@ -77,12 +77,12 @@ Before anything goes there, Claude shows you the exact text and waits for your y
 
 Do these in order. **Do not give anyone access to your records before the last step.**
 
-1. **Invite.** Write "Invite someone". Claude gives you one message to send. The person pastes it into their own Claude, answers five questions, and gets a short profile. They install nothing, and you see it only if they send it to you.
+1. **Invite.** Write "Invite someone". Claude asks why this person, then writes a short message in their language, ending with a link to your **join page**. There they add one small skill, answer five questions in about 10 minutes, and get a short profile. You see it only if they send it to you. The first time, Claude helps you make that page: it is public, it holds your name and the team's description, and never your idea.
 2. **Show a little at a time.** Write "What may a new person see?" Claude makes a page just for them: why you invited them, what has been built so far, and what the team and each member agreed to show. You approve every line, then send it.
 3. **Try one small task together,** for a week or two. Skip this with someone you already work with.
 4. **Welcome them as a member.** Write "Make our start page". Claude gives you a page that tells them what to install and what to say, and you send it with `power-of-7.zip`, by email or in a chat, like any other file. They upload that one file, once.
 
-Make the [team repository](GUIDE.md#the-team-repository) before this step. Until you have one, you can send each other files.
+Make the [team repository](GUIDE.md#the-team-repository) before you invite anyone. **Never send `power-of-7.zip` to someone you have not accepted:** it can hold the address of your team repository.
 
 ## What you can count on
 

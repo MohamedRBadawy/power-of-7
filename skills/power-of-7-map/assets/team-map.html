@@ -167,7 +167,7 @@
   var low = known.length ? Math.min.apply(null, known.map(pct)) : 100;
   /* what is in place, in one line, until everything is */
   if (!guest) (function(){
-    var done = [!!D.team, members.some(function(m){ return (m.built || []).length || (m.profile || []).length || m.hours; }), projects.length > 0,
+    var done = [!!D.team, members.some(function(m){ return (m.built || []).length || (m.profile || []).length || m.hours; }), projects.some(function(p){ return !p.draft; }),
       D.place === 'team', members.length > 1, act.some(team2) && act.filter(team2).every(function(p){ return p.ownershipAgreed; }), projects.some(hasProof)];
     var n = count(done, function(x){ return x; });
     if (n && n < done.length) app.appendChild(el('div', {'class':'path small'}, [el('strong', {}, T.pathOf(n, done.length))].concat(done.map(function(ok, i){
@@ -276,7 +276,7 @@
   })); }
   function open_(label, url){ return /^https:\/\//.test(url || '') ? el('a', {href:url, rel:'noopener', target:'_blank'}, label) : label; }
   function docs(p){
-    var due = [1, 1, 2, 2, 3, 3, 5], list = [[T.record, 1, true, '', p.link]];
+    var due = [1, 1, 2, 2, 3, 3, 5], list = [[T.record, 1, !p.draft, '', p.link]];
     T.pages.forEach(function(x, i){ var g = (p.pages || {})[String(i + 1)]; list.push([x, due[i], !!g, g ? [T.sure[g.sure], g.answer, g.by ? name(g.by) : ''].filter(Boolean).join(' · ') : '', g && g.link]); });
     if (team2(p)) list.push([T.own, 2, !!p.ownershipAgreed, '', '']);
     list.sort(function(x, y){ return x[1] - y[1]; });

@@ -34,7 +34,7 @@ Power of 7 - [team name in Latin letters]/
 The answer is "no" until they say yes. Do this for every record, and again when it changes:
 
 1. **Save it on their computer first.** Nothing is written directly in the repository.
-2. **Offer once, when it is ready:** "Share this with the team, or keep it only on your computer?" / "نشاركها مع الفريق، ولا تفضل على جهازك إنت بس؟" If it stays, go on without asking why.
+2. **Offer once, when it is ready** and there is someone to share it with: "Share this with the team, or keep it only on your computer?" / "نشاركها مع الفريق، ولا تفضل على جهازك إنت بس؟" If it stays, go on without asking why.
 3. **Show exactly what would go:** the full text, the file's name, and who can read it. They can take lines out; the full version stays in `only-mine/`, and in the shared copy of a profile an emptied field says "Not covered" / "لم يُناقش", so nobody can tell that something was removed. The first time, put everything they need to know in this one message: who can read it, that GitHub keeps old versions, so members can still open something deleted later, and, for a profile, that newcomers will see nothing of it and every line will be on the team page, unless they choose otherwise. Then one yes covers it all.
 4. **Wait for a clear yes to that text.** Silence, "ok, go on", a yes to something else, a yes from last week or a yes from another member does not count, and neither does the contact's. "Share everything" gets a list of the files and what is in each, and one yes to that list. If they change the text, ask again.
 5. **Check the repository is private,** as `protocol.md` says.
@@ -51,7 +51,7 @@ End a long conversation with one line: what was shared, and what is only on thei
 
 ## Why the team needs a repository
 
-Raise this yourself with the first member, after the profile and the first page, and again when a second person is about to join. Explain before you offer:
+Raise this yourself with the first member, right after the first thing you record with them, their profile or their idea, and again before anyone is invited. They should never have to ask whether it exists: if they do, say plainly that it does not exist yet, and offer it. Explain before you offer:
 
 > **Everything we wrote is only on your computer.** That is right for what is private. But once there are two of you, neither can see what the other found, and each Claude knows half the story.
 >
@@ -73,7 +73,7 @@ Raise this yourself with the first member, after the profile and the first page,
 >
 > **اقتراحي:** قبل ما الشخص التاني ينضم. نعمله دلوقتي ولا بعدين؟
 
-If someone is joining soon, suggest "now" instead. "Later" is a fine answer: put it in the page's next steps, and do not ask again until someone is about to join. If the answer is unclear ("ok, go on"), ask which of the two they mean.
+If someone is joining soon, suggest "now" instead. "Later" is a fine answer: put it in the page's next steps, and do not ask again until they want to invite someone. If the answer is unclear ("ok, go on"), ask once which of the two they mean; if it is still unclear, take it as "later".
 
 ## Making it
 

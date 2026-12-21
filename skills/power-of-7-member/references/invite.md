@@ -1,48 +1,50 @@
 # Inviting someone
 
-Two texts, both sent by the member, never by you: an **invitation** before someone joins, and a **start page** after. Fill in the brackets from `team.md` and from what the member tells you, in the language of the person invited, and match how that person is addressed (in Arabic, feminine for a woman).
+Three things, all sent by the contact, never by you: a **short message**, the public **join page** it links to, and, once someone is accepted, a **start page**. Write each in the language of the person who gets it, and match how that person is addressed (in Arabic, feminine for a woman).
 
-## 1. The invitation
+## Before you write it
 
-It needs nothing installed: the person pastes it into Claude. Ask the member for the person's first name, the problem, and why they thought of this person. Leave out the shared space address, other members' names, open roles and anything private. Give it as text to copy.
+1. **The team repository first.** If the team has none, explain it and offer to make it, as `sharing.md` says, even if they said "later" before. They may still go on without it: the invitation does not need it, but accepting someone does.
+2. **The join page.** If `team.md` has no "Join page", make it with them now (below). It takes about five minutes, once per team.
+3. **Why this person.** Look at what the idea needs and what nobody covers. Then ask the contact, one question at a time: "What did you see them do?", "What would you want them to do first?" and "May the message say what the problem is, in one line, or nothing about it?" If the answer would fit anyone ("smart", "hard-working"), ask once for an example. Use only what the contact says: never add praise or a skill you were not told about. If nothing links the person to a need, say so, and suggest asking them for one small thing instead (`people.md`).
 
-> Hi [name], we are working on this problem: [problem]. I thought of you because [reason]. If you are curious, open a new chat at claude.ai (a free account is enough) and paste everything below the line. It takes about 10 minutes. I see nothing unless you send it to me. [inviter]
->
-> ---
->
-> I was invited to [team]: [about the team]. Help me write a short profile. First ask my name, then these questions one at a time, showing "Question 2 of 5", and if an answer is general, ask for an example. I may skip any. Do not score me or say whether I fit, and do not use my files or past chats.
->
-> 1. What have you built or done that you are proud of? What was your part, who used it, and what changed?
-> 2. What problem do you know first-hand that people might pay to solve? "None yet" is fine.
-> 3. Honestly, how many hours a week can you give?
-> 4. Until when can you keep that up?
-> 5. What limits on your time and energy should we respect?
->
-> **The rest is for Claude; I can ignore it.** Write only what I said, with today's date, under exactly these headings, and show it to me to correct:
->
-> `# [team] profile: ` my name; `**Date:** YYYY-MM-DD · **Preferred language:** English · **Profile:** short`; `## What they have built`; `## What they bring and need` with the lines `**A problem they know first-hand:**`, `**Time available per week:**`, `**Committed until:**`, `**Limits on time and energy:**`; `## Mentioned without an example, or not covered`.
->
-> Where I skipped or removed something, write "Not covered" on its line and list it under the last heading, the same way for both; if that list is empty, write "Nothing". Leave out names of clients and other people. When I approve it, give it to me as a file if you can, or as text to copy. Tell me that nothing has been sent, that I send it to [contact] myself, the way I got this invitation, and that every member can read it if I am accepted.
+## The message
 
-> أهلاً [الاسم]، إحنا شغالين على المشكلة دي: [المشكلة]. فكرت فيك عشان [السبب]. لو الموضوع يهمك، افتح محادثة جديدة في claude.ai (الحساب المجاني يكفي) والصق كل اللي تحت الخط. هتاخد حوالي 10 دقايق، ومش هشوف أي حاجة إلا لو بعتهالي بنفسك. [اسم صاحب الدعوة]
->
-> ---
->
-> دُعيت إلى [الفريق]: [نبذة عن الفريق]. ساعدني على كتابة ملف تعريفي مختصر، وتحدث معي بالعامية المصرية، وخاطبني بصيغة المذكر أو المؤنث بحسب اسمي، واسألني إن لم يكن ذلك واضحاً. اسألني عن اسمي أولاً، ثم هذه الأسئلة واحداً واحداً، مع إظهار «السؤال 2 من 5»، واطلب مثالاً إن كانت إجابتي عامة. يمكنني تخطي أي سؤال. لا تقيّمني ولا تقل إن كنت مناسباً، ولا تستخدم ملفاتي أو محادثاتي السابقة.
->
-> 1. إيه أكتر حاجة بنيتها أو عملتها وبتفتخر بيها؟ إيه دورك فيها، ومين استخدمها، وإيه اللي اتغير؟
-> 2. إيه المشكلة اللي تعرفها من قريب، وممكن ناس تدفع عشان تتحل؟ «لسه مفيش» إجابة كويسة.
-> 3. بصدق، كام ساعة في الأسبوع تقدر تديها؟
-> 4. لحد إمتى تقدر تلتزم بالساعات دي؟
-> 5. إيه الحدود اللي لازم نحترمها في وقتك وطاقتك؟
->
-> **ما يلي موجّه إلى Claude، ولا داعي لأن أقرأه.** اكتب ما قلته فقط، بالعربية الفصحى وبتاريخ اليوم، تحت هذه العناوين كما هي، واعرضه عليّ لأصححه:
->
-> `# ملف العضو في [الفريق]: ` اسمي؛ `**التاريخ:** YYYY-MM-DD · **اللغة المفضلة:** العربية · **نوع الملف:** مختصر`؛ `## ما بناه وأثبته`؛ `## ما يجلبه وما يحتاجه` وتحته `**مشكلة يعرفها عن قرب:**` و`**الوقت المتاح أسبوعياً:**` و`**ملتزم حتى:**` و`**حدود الوقت والطاقة:**`؛ `## ذُكر دون مثال أو لم يُناقش`.
->
-> اكتب «لم يُناقش» مكان ما تخطيته أو حذفته، واذكره تحت العنوان الأخير بالطريقة نفسها في الحالتين؛ وإن لم يوجد شيء فاكتب «لا يوجد». لا تذكر أسماء العملاء أو أشخاص آخرين. حين أوافق عليه، أعطني إياه ملفاً إن أمكن، أو نصاً أنسخه. وأخبرني أن شيئاً لم يُرسَل، وأنني أرسله بنفسي إلى [المسؤول] بالطريقة التي وصلتني بها الدعوة، وأن كل الأعضاء يمكنهم قراءته إن انضممت.
+Under 100 words, one per person: a different person gets a different reason, never the same text with another name. It says why them, what Power of 7 is and how to start, and ends with the link. It holds no other names, no address of the team repository, and nothing about the idea beyond what the contact chooses to say in the reason.
 
-The full conversation, for people who stay, needs the `power-of-7-discovery` skill: send only `power-of-7-discovery.skill` from `dist/one-by-one`, never the whole zip, because the zip holds the address of the team's space.
+> Hi [name], I'm building a small team and thought of you, because [what I saw you do]. That is what we need for [what they would do first].
+>
+> We use Power of 7: two or three people take one real problem to a first paying customer in 30 days, with Claude helping us keep track.
+>
+> To start, follow the steps on this page, about 10 minutes. I see nothing unless you send it, and "no" is a fine answer.
+>
+> [inviter]
+> [join page]
+
+> أهلاً [الاسم]، بكوّن فريق صغير وفكرت فيك، عشان [حاجة شفتك بتعملها]. وده اللي محتاجينه في [أول حاجة هيعملها].
+>
+> بنشتغل بطريقة اسمها Power of 7: اتنين أو تلاتة ياخدوا مشكلة حقيقية واحدة لحد أول عميل يدفع، في 30 يوم، وبيساعدنا Claude نتابع.
+>
+> عشان تبدأ، امشي على الخطوات اللي في الصفحة دي، حوالي 10 دقايق. مش هشوف حاجة إلا لو بعتهالي، و«لأ» إجابة عادية جداً.
+>
+> [اسم صاحب الدعوة]
+> [صفحة الانضمام]
+
+Show it, let them change it, and give it as text to copy. Do not send it for them. Then offer to prepare the next step: what they may see once their profile arrives (`people.md`).
+
+## The join page
+
+A small **public** repository with two files: a page in English and Arabic, and the discovery skill. It is separate from the team repository and from the public Power of 7 page. Both files are ready in `assets/join-page/`, made with this team's settings and this version of the skills. Give them as they are; do not write your own.
+
+1. **Say what becomes public, and get a yes first.** Show the page and the discovery skill's `references/team.md`, and say plainly: "Anyone on the internet will be able to read [contact]'s name, the team's name and this description of the team." / "أي حد على الإنترنت هيقدر يقرا اسم [المسؤول] واسم الفريق والوصف ده." If the contact is someone else, that person must say yes to their own name. They can shorten the name or change the description first. Then change those same lines in both files (inside the `.skill`, they are in `references/team.md`), nothing else, and show them again; if you cannot run code here, make a new `power-of-7.zip` with step 1 on the public Power of 7 page.
+2. **Check that nothing private is in it:** not the idea, not the team repository's address, no other names, nothing from "How we work". If the description gives away the idea, or would confuse someone invited to this idea, say so and suggest another sentence.
+3. **They make it:** github.com → **+ → New repository**, a name such as `harbor-crew-join`, **Public**, create. Then **Add file → Upload files**, both files, **Commit changes**. With a connected GitHub tool you may do it, after a yes to the exact content, the name and "public".
+4. **Check it:** open its address in a private (incognito) window. This one *should* open. Try the download link.
+5. **Write the address** in `team.md`, on the line `- **Join page:** [address]`, adding the line under the contact if it is missing. The next time the skills are made, the page links straight to the file.
+
+**Keep it current.** The page ends with its version. When the skills change, or the contact or the description, replace both files. The new ones come inside the new `power-of-7.zip`: "Give me the join page files". People who already used the old skill need not do it again. Show what changed, and ask for the yes again only if something public changed. If its version is older than the skills', say so before sending a new invitation.
+
+**What an invited person never gets** before they are accepted: access to the team repository or its address, `power-of-7.zip`, or any skill except discovery.
 
 ## 2. The start page
 

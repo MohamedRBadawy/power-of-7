@@ -39,19 +39,19 @@ Before inviting, check three things: the idea needs this now, nobody in the team
 
 | Step | They get | They do not get yet |
 |---|---|---|
-| 1. Invited | The problem, and why you thought of them | The solution, figures, members' names, the shared space |
-| 2. Getting to know each other, after their profile | **Their own page:** why they were invited, the idea in one paragraph, what has been built so far, whether anyone has paid yet, who they would work with, what help is needed and the hours expected. Only what the team and each member agreed to show | Who the customers are, costs, and whatever nobody agreed to show |
-| 3. Trying out: one small task, one or two weeks | The task, the result expected, its date, and the lines of the records it cannot be done without | Everything else |
-| 4. Member | The whole shared space, including its history | Candidate reviews and members' private notes, ever |
+| Invited | The short message and the public join page: what Power of 7 is, and why you thought of them | The idea (beyond what the contact put in the reason), figures, members' names, the shared space |
+| Getting to know each other, after their short profile | **Their own page:** why they were invited, the idea in one paragraph, what has been built so far, whether anyone has paid yet, who they would work with, what help is needed and the hours expected. Only what the team and each member agreed to show | Who the customers are, costs, and whatever nobody agreed to show |
+| Trying out: one small task, one or two weeks | The task, the result expected, its date, and the lines of the records it cannot be done without | Everything else |
+| Accepted: a member | The whole shared space, including its history | Candidate reviews and members' private notes, ever |
 
-The contact decides each step, after asking the team before step 4. A team can change these steps under "How we work" in `team.md`.
+The contact decides each step, after asking the team, if there is one, before accepting anyone. "Accepted" is step 2 of the five joining steps in the member skill, and access comes only after it. A team can change these steps under "How we work" in `team.md`.
 
-- **The shared space has no half-open door.** Whoever has access can read everything in it, old versions included, and what someone has read cannot be taken back. So until step 4, give no access: make their own page instead. Show the contact every line before they send it, and make a new page, approved the same way, when the step changes; the old one is deleted. For step 4, record the team's yes as a decision. The contact keeps that file on their own device, never in the shared space. If they still want to give access now, that is step 4: they ask the team first, and the person joins as a member.
+- **The shared space has no half-open door.** Whoever has access can read everything in it, old versions included, and what someone has read cannot be taken back. So until they are accepted, give no access: make their own page instead. Show the contact every line before they send it, and make a new page, approved the same way, when the step changes; the old one is deleted. When someone is accepted, record the team's yes as a decision (a contact alone writes their own). The contact keeps that file on their own device, never in the shared space. If they still want to give access now, that means accepting them: they ask the team first, and the person joins as a member.
 - **Their own page** is one file, `for-[name].html`, in the look of the team map, made with the `power-of-7-map` skill ("make a page for a new person"). It is built from nothing, adding only approved lines; it is never the team's map with parts hidden, because hidden parts can still be read in the file. What may go in:
   - always, as a plain yes, no or number, without details: the hours expected, whether anyone is paid, whether ownership is agreed, and whether a customer has paid. If the team does not want to say these, the page waits;
   - about the idea: what "Newcomers may see" says in the project record, agreed by everyone with an agreed role in it (note who passed on someone else's yes);
   - about a member: what "Newcomers may see" says in that member's own profile. If it is missing, ask that member; until they answer, leave them out. If a member's line gives away something the idea's own agreement holds back, leave that line out;
   - never customers' names, figures nobody approved, helpers, candidates, ownership shares or what a member keeps private.
 - **Never pretend that is everything.** Say openly that some things come later: "I will show you the figures if we go on after the first task." Before they give real time, tell them whatever could change their mind: the hours expected (from the project's roles, or ask the contact; do not guess), whether anyone is paid, and that ownership is not agreed yet, if so.
-- If the idea could be copied from what step 2 or 3 shows, suggest a confidentiality agreement and a lawyer for it.
+- If the idea could be copied from what they are shown before that, suggest a confidentiality agreement and a lawyer for it.
 - If it stops, thank them, credit any thought they gave, and delete their file and profile.

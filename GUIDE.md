@@ -17,27 +17,46 @@ A private online folder that holds what members agreed to share, so nobody has t
 
 **Is it private?** Open its address in a private (incognito) browser window. You should get an error or a sign-in page, not your files. Check again whenever you change who has access.
 
-**Move in.** Start a new chat, attach your `team.local.md`, and send the text from step 1 of the first page again. When Claude asks where records live, give it the address of your shared space; your other answers are kept. You get a new `power-of-7.zip`. Remove the old version from Claude, add the new one, then upload to the shared space:
+**Move in.** Start a new chat, attach your `power-of-7.zip`, and send the text from step 1 of the first page again, adding: "Keep the settings in the attached file, and add this team repository: [its address]". You get a new `power-of-7.zip`. Remove the old version from Claude, add the new one, then upload to the shared space:
 
 - the new `power-of-7.zip`,
 - your start page,
-- a copy of the new `team.local.md`, renamed `team.md`,
+- your `team.md`, which Claude gives you when you ask for it,
 - your profile, your idea and the team page, each one after Claude shows you the exact text and you say yes.
 
 From then on, a new member needs only two things: access, and the address. Whoever has access can read everything there, old versions included, so give it only to members, and never put a review of a person there.
+
+## The join page
+
+People you invite need a page they can open, but not your team repository. So a team has two repositories:
+
+| | Join page | Team repository |
+|---|---|---|
+| Who can open it | Anyone. It is **public** | Only members. It is **private** |
+| What is in it | How to start, and the discovery skill | What members agreed to share |
+| Never in it | The idea, the private address, how you work, other names | Reviews of people |
+
+Say "Make our join page". Claude shows you both files first, because **your name, the team's name and its description become public**, and waits for your yes. Then:
+
+1. On github.com press **+ → New repository**, name it for example `harbor-crew-join`, choose **Public**, and create it.
+2. Press **Add file → Upload files**, choose the two files Claude gave you, and press **Commit changes**.
+3. Open its address in a private (incognito) window. This one should open. Try the download link.
+4. Tell Claude the address. It goes into your settings, and every invitation ends with it.
+
+When you update the skills, replace both files. The page ends with its version, so you can see whether it is current.
 
 ## Making it your own
 
 - **How the skills work.** When one gets in the way, a member says "The skill should ..." and Claude writes a short note. Once a month the team picks one change. It goes under "How we work" in the `team.md` at the top of your shared space, and the skills follow it from then on, with nothing to reinstall. With no shared space, send members the changed `team.md` to attach.
 - **The page.** Say "Change the map": sections can be moved, hidden or added. It has a "Try a combination" table, where you change who does what and see at once what each idea would lack and who would be over their time.
 - **For every team.** If your change would help others, Claude writes a short text with no names or ideas in it, which you can post under **Issues** at the top of the public Power of 7 page. Improvements start there.
-- **New versions.** The number in [VERSION](VERSION) is the newest. To update, start a new chat, attach your current `team.md`, and send the text from step 1 of the first page again. Your settings and changes are kept. Remove the old version from Claude before you upload the new one, then send members the new file.
+- **New versions.** The number in [VERSION](VERSION) is the newest. To update, start a new chat, attach your current `power-of-7.zip`, and send the text from step 1 of the first page again, adding: "Keep the settings in the attached file". If the `team.md` in your team repository is newer, attach that instead. Remove the old version from Claude before you upload the new one, then send members the new file and replace the two files on your join page. If a version says "changed", someone altered the skills after that version was made.
 
 ## How someone joins
 
 | Step | What happens |
 |---|---|
-| 1. Short profile | Five questions, about 10 minutes, with nothing installed |
+| 1. Short profile | They get a short message with a link to your join page, add one small skill, and answer five questions in about 10 minutes |
 | 2. Accepted | They see their own page, often try one small task, and the team says yes |
 | 3. Access and skills | They get into the team repository and upload one file, `power-of-7.zip` |
 | 4. Profile shared | They choose which lines the team may read |
@@ -63,7 +82,7 @@ Before inviting people, make that team's own `power-of-7.zip` with step 1 of the
 
 ## Reviewing someone you do not know
 
-Fill in `review-guide-template.md` on your own computer. Attach it with their profile in a new chat, and say "review this candidate". The guide and the review are for you alone. They get no score or verdict. If they do not join, delete both, and their profile.
+Download [`review-guide-template.md`](review-guide-template.md) and fill it in on your own computer. Attach it with their profile in a new chat, and say "review this candidate". The guide and the review are for you alone. They get no score or verdict. If they do not join, delete both, and their profile.
 
 ## What is recorded, and where
 
@@ -91,6 +110,10 @@ The [documentation protocol](skills/power-of-7-member/references/protocol.md) sa
 
 ## Adding the skills one by one
 
-Only if your Claude has no **Upload plugin**. On a company account, first ask whoever manages it whether members may add plugins. Otherwise, ask the chat that made your files for the five files in `dist/one-by-one`. Then open **Customize → Skills → + → Create skill → Upload a skill**, and add them one after another.
+Only if your Claude has no **Upload plugin**. On a company account, first ask whoever manages it whether members may add plugins. Otherwise, attach your `power-of-7.zip` to a new chat and ask for the five skills in it as separate `.skill` files (the build also makes them, in `dist/one-by-one`). Then open **Customize → Skills → + → Create skill → Upload a skill**, and add them one after another.
 
-If you use Python: copy `team.md` to `team.local.md`, fill it in, and run `python package.py team.local.md`.
+## For people who use Python
+
+- Build: copy `team.md` to `team.local.md`, fill it in, and run `python package.py team.local.md`. It also accepts an older `power-of-7.zip`, and keeps its settings.
+- Check any zip: `python package.py --check some.zip`.
+- After changing any skill or the join page: `python package.py --new-version 1.5`. Until you do, everything you build is labelled "changed", so an altered copy never looks like a proper version.

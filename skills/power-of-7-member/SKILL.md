@@ -1,6 +1,6 @@
 ---
 name: power-of-7-member
-description: For people already accepted into a Power of 7 team. Also for anyone who wants to start a new team. Use this skill whenever someone says "start Power of 7", "what is Power of 7", "I was invited", "start a new team", "invite someone", "welcome a new member", "make our start page", "what may a new person see", "the skill should", "my week", "what have I shared", "share this with the team", "team repository", "add my profile", "log my contribution", "record the session", "update my profile", "where am I in onboarding", "how much have I taken on", "ابدأ Power of 7", "إيه هو Power of 7", "شارك مع الفريق", "اتعزمت على فريق", "اعزم حد", "أعرف حد ممكن يساعد", "المهارة ناقصها", "ابدأ فريق جديد", "أسبوعي", "ضيف ملفي للفريق", "سجل مساهمتي", "حدّث ملفي" or "سجل الجلسة", or wants to share anything with the team's shared space. It explains Power of 7 on the first run, keeps records on the member's computer, shares only what they approve, and can enrich a profile from their own chats with their approval.
+description: For people already accepted into a Power of 7 team. Also for anyone who wants to start a new team. Use this skill whenever someone says "start Power of 7", "what is Power of 7", "I was invited", "start a new team", "invite someone", "welcome a new member", "make our start page", "make our join page", "what may a new person see", "the skill should", "my week", "what have I shared", "share this with the team", "team repository", "add my profile", "log my contribution", "record the session", "update my profile", "how much have I taken on", "ابدأ Power of 7", "إيه هو Power of 7", "شارك مع الفريق", "اتعزمت على فريق", "اعزم حد", "أعرف حد ممكن يساعد", "المهارة ناقصها", "ابدأ فريق جديد", "أسبوعي", "ضيف ملفي للفريق", "سجل مساهمتي", "حدّث ملفي" or "سجل الجلسة", or wants to share anything with the team's shared space. It explains Power of 7 on the first run, keeps records on the member's computer, shares only what they approve, and can enrich a profile from their own chats with their approval.
 ---
 
 # Power of 7 — Member
@@ -27,7 +27,7 @@ Say what you think in one line, with their name if you have it, and let them cor
 > Which fits you: 1. I was invited · 2. I am already a member · 3. I want to start my own team
 > إنت أنهي واحد فيهم؟ 1. اتعزمت · 2. أنا عضو بالفعل · 3. عايز أبدأ فريق بتاعي
 
-Someone invited but not accepted yet needs only the invitation (`references/invite.md`) or the `power-of-7-discovery` skill. **The first time, explain before you ask:** your first reply holds the explanation in `references/start.md`, the team page, and only then the question above, if you still need it. Someone who has just installed this may know nothing about it. Do not list everything the skills can do.
+Someone invited but not accepted yet needs only the join page (`references/invite.md`) and the `power-of-7-discovery` skill it holds. **The first time, explain before you ask:** your first reply holds the explanation in `references/start.md`, the team page, and only then the question above, if you still need it. Someone who has just installed this may know nothing about it. Do not list everything the skills can do.
 
 ## Starting a new team
 
@@ -37,12 +37,12 @@ Anyone can start one, alone. Begin with the explanation and the page in `referen
 2. **The settings.** Ask only for the team's name, the contact (usually them) and where records will live. Write one or two sentences about the team from what they said, keep the principles in `references/team.md`, and let them change anything. Take nothing from any other team.
 3. Give them the finished `team.md`. If there is a team repository, it goes at the top of it. Tell them to attach `team.md` whenever they open a new chat for this team, until they make its own `power-of-7.zip` (step 1 on the public Power of 7 page).
 4. Their own profile: the 10-minute quick start in the `power-of-7-discovery` skill. If they have one from another team, ask line by line what this team may see.
-5. **The team repository.** Explain why the team needs one and offer to make it, as `references/sharing.md` says. They can say later.
+5. **The team repository.** Explain why the team needs one and offer to make it, as `references/sharing.md` says. They can say later. If they skip the profile and start with the idea, do this right after the idea is recorded.
 6. Record the idea with the `power-of-7-project` skill. What it needs shows whom to invite: one or two people, no more, before a customer has paid or committed. See "Inviting someone".
 
 ## Inviting someone
 
-Follow `references/invite.md`, also for "make our start page": an invitation the person pastes into Claude with nothing to install, then, once accepted, one address with a start page. Any member may suggest someone, but only the contact accepts people and gives access, so if this is not the contact, say so and offer a message to them. Invite one or two people for a gap the idea has now, not to reach a number.
+Follow `references/invite.md`, also for "make our join page" and "make our start page". It begins with the team repository, then a short message with a specific reason for that person, ending with the link to the team's public join page. Once accepted, they get one address with a start page. Any member may suggest someone, but only the contact accepts people and gives access, so if this is not the contact, say so and offer a message to them. Invite one or two people for a gap the idea has now, not to reach a number.
 
 ## Connections and possible members
 
@@ -78,7 +78,7 @@ For a profile, let them remove any line, say that what they share appears in ful
 
 When they ask what they have shared, look in `shared/` or the repository, and list what is there and what is only on their computer. If you can see neither, say so and tell them where to look.
 
-Never say something was recorded unless the tool confirmed it, or they tell you they can see it there. For a session record, get the previous one first, to carry over open promises. If they have no profile, do not make one up: run the 10-minute quick start of the `power-of-7-discovery` skill here, in the same chat, if it is installed. If it is not, ask its five questions from the invitation in `references/invite.md`. For an update to a profile, start from the version that is there, change only what they ask, and show the result. Never edit or delete another member's records, apart from adding a line under "Added by others" in a study page; if one looks wrong, tell them who wrote it.
+Never say something was recorded unless the tool confirmed it, or they tell you they can see it there. For a session record, get the previous one first, to carry over open promises. If they have no profile, do not make one up: run the 10-minute quick start of the `power-of-7-discovery` skill here, in the same chat, if it is installed. If it is not, ask five things, one at a time: something they built and their part in it, a problem they know first-hand, hours a week, until when, and their limits. For an update to a profile, start from the version that is there, change only what they ask, and show the result. Never edit or delete another member's records, apart from adding a line under "Added by others" in a study page; if one looks wrong, tell them who wrote it.
 
 Review notes about candidates never go in the shared space, because every member can read it.
 

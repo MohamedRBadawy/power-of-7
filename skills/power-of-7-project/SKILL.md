@@ -7,7 +7,7 @@ description: Take a team's idea from scratch to revenue, with clear owners at ev
 
 Moves one idea through five stages and keeps it clear who is doing what. Claude suggests and keeps the record; the members decide.
 
-**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/study.md` for studying an idea, `references/combine.md` for matching members to several ideas, `references/people.md` for connections, `references/start.md` for the first run and the team page, `references/sharing.md` for what stays on their computer and what goes to the team, `references/protocol.md` for the records, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name. If this person seems never to have used it, explain it first, as `references/start.md` says.
+**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/study.md` for studying an idea, `references/combine.md` for matching members to several ideas, `references/people.md` for connections, `references/start.md` for the first run and the team page, `references/sharing.md` for what stays on their computer and what goes to the team, `references/protocol.md` for the records, and `references/decisions.md` for the best next move and which model suits the work. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. Name the team in your first reply, so a wrong one is noticed. If team.md still holds placeholders, ask for the team name. If this person seems never to have used it, your first reply holds the explanation **and the team page**, as `references/start.md` says, then your first question about the idea.
 
 Work in the language they write in. In Arabic, talk in Egyptian Arabic, write the record in formal Arabic, and use the Arabic terms in those files.
 
@@ -30,7 +30,7 @@ The team wins by seeing what others miss and finding the simplest thing that wor
 
 | Request | Do this |
 |---|---|
-| A new idea | Ask for the idea in their words, then one question at a time until you can fill Stage 1. List what the idea needs. Create the record. Then show its path: the stage it is in, what to discuss, and the documents needed now (`references/stages.md`). |
+| A new idea | Ask for the idea in their words, then one question at a time until you can fill Stage 1. List what the idea needs. Create the record. In the same message: the refreshed team page, and its path, meaning the stage it is in, what to discuss, and the documents needed now (`references/stages.md`). If there is no team repository and nobody has explained it yet, that is the next thing you raise (`references/sharing.md`). |
 | What does it need? | See "What the idea needs". |
 | What next? | Suggest the best next move, as `references/decisions.md` says. |
 | Divide roles | Suggest roles for the current stage only. Later stages depend on what is learned. |
@@ -95,8 +95,8 @@ Write what they mean, plainly (in formal Arabic for an Arabic team), in `ownersh
 
 ## Recording
 
-One record per idea, at `projects/short-name.md`. Save it on the member's computer first, then offer to share it, both as `references/sharing.md` says: nothing goes to the team without a yes to that exact text. If the record is already shared, read the latest version first so nobody's update is lost, and show what changes.
+One record per idea, at `projects/short-name.md`. Save it on the member's computer first, then, if the team has anyone to share it with, offer that, both as `references/sharing.md` says: nothing goes to the team without a yes to that exact text. If the record is already shared, read the latest version first so nobody's update is lost, and show what changes.
 
 Never say something was recorded unless the tool confirmed it. Keep names and contact details of potential customers out of the record; describe them ("a clinic owner"). Do not message anyone on the team's behalf.
 
-End each step with the best next move, except after a choice that is easy to undo. When a stage starts, make "who could help with it?" that move, unless something in `references/decisions.md` comes before it. After any change to the record, refresh the team page, as `references/start.md` says.
+End each step with the best next move, except after a choice that is easy to undo. When the team repository is due to be explained, end on that question instead. When a stage starts, make "who could help with it?" that move, unless something in `references/decisions.md` comes before it. After any change to the record, refresh the team page, as `references/start.md` says.

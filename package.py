@@ -1,18 +1,33 @@
 """Build dist/power-of-7.zip: one file with all the skills, uploaded to Claude once.
 
-    python package.py                     uses the template team.md
-    python package.py path/to/team.md     uses your team's settings
+    python package.py                       uses the template team.md
+    python package.py path/to/team.md       uses your team's settings
+    python package.py old/power-of-7.zip    keeps the settings of a file you already have
 
-dist/one-by-one/ has the same skills as separate files, for accounts that cannot upload a plugin,
-and for giving a candidate the discovery skill alone.
+    python package.py --check some.zip      says whether Claude would accept a zip as a plugin, and why not
+    python package.py --new-version 1.5     after changing the skills: records the new version
 
-    python package.py --check some.zip    says whether Claude would accept a zip as a plugin, and why not
+Also made, for the contact:
+    dist/join-page/     the two files of the public page behind an invitation (nothing private in them)
+    dist/one-by-one/    the same skills as separate files, for accounts that cannot upload a plugin
 """
+import hashlib
+import io
 import json
 import pathlib
 import re
 import sys
 import zipfile
+
+ROOT = pathlib.Path(__file__).resolve().parent
+MEMBER = ROOT / "skills/power-of-7-member"
+DISCOVERY = "power-of-7-discovery"
+
+# One copy of the first-run explanation, the sharing rules, the record formats, the decision method, the advice on
+# people and the team page. Every member skill gets all of them, so any of them can start a team and refresh the page.
+SHARED = {f"references/{name}": MEMBER / "references" / name
+          for name in ("start.md", "sharing.md", "protocol.md", "decisions.md", "people.md")}
+SHARED.update({name: ROOT / "skills/power-of-7-map" / name for name in ("references/data.md", "assets/team-map.html")})
 
 
 def problems(path):
@@ -51,74 +66,153 @@ def problems(path):
     return found
 
 
-if sys.argv[1:2] == ["--check"]:
-    if len(sys.argv) != 3:
-        sys.exit("Say which zip to check: python package.py --check some.zip")
-    wrong = problems(sys.argv[2])
-    sys.exit("Claude would refuse this file:\n- " + "\n- ".join(wrong) if wrong else print("OK: this can be uploaded as one plugin."))
+def source_files(folder):
+    for f in sorted(folder.rglob("*")):
+        name = f.relative_to(folder)
+        if f.is_file() and not any(part.startswith((".", "__")) for part in name.parts):
+            if not name.as_posix().endswith("references/team.md"):
+                yield name.as_posix(), f.read_bytes()
 
-root = pathlib.Path(__file__).resolve().parent
-team = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else root / "team.md"
+
+def fingerprint():
+    """Six characters that change whenever any skill or the join page changes."""
+    total = hashlib.sha256()
+    for folder in ("skills", "join-page"):
+        for name, content in source_files(ROOT / folder):
+            total.update(f"{folder}/{name}".encode() + content.replace(b"\r\n", b"\n"))
+    return total.hexdigest()[:6]
+
+
+def field(text, label):
+    """A filled-in line of team.md, or nothing if it is missing or still a [placeholder]."""
+    found = re.search(rf"(?mi)^- \*\*{re.escape(label)}:\*\* *(.+)$", text)
+    value = found[1].strip() if found else ""
+    return "" if value.startswith("[") else value
+
+
+def read_settings(path):
+    if not zipfile.is_zipfile(path):
+        return path.read_text(encoding="utf-8-sig")
+    with zipfile.ZipFile(path) as z:
+        inside = [name for name in z.namelist() if name.endswith("power-of-7-member/references/team.md")]
+        if not inside:
+            sys.exit(f"{path.name} has no team settings in it.")
+        return re.sub(r"(?m)^\*\*Skills version:\*\*.*\n?", "", z.read(inside[0]).decode("utf-8")).rstrip() + "\n"
+
+
+def for_candidates(settings):
+    """What someone outside the team may read: no address, nothing about how the team works."""
+    text = re.sub(r"(?msi)^## *(How we work|كيف نعمل).*?(?=^## |\Z)", "", settings)
+    kind = (field(text, "Type").split() or ["none"])[0].strip("`,")
+    text = re.sub(r"(?ms)^## Shared space.*?(?=^## |\Z)", f"## Shared space\n\n- **Type:** {kind}\n\n", text)
+    text = re.sub(r"(?mi)^.*\*\*Location.*\n?", "", text)
+    return re.sub(r"(?m)^Fill this in before.*\n\n?", "", text)
+
+
+args = sys.argv[1:]
+if args[:1] == ["--check"]:
+    if len(args) != 2:
+        sys.exit("Say which zip to check: python package.py --check some.zip")
+    wrong = problems(args[1])
+    if wrong:
+        sys.exit("Claude would refuse this file:\n- " + "\n- ".join(wrong))
+    sys.exit(print("OK: this can be uploaded as one plugin."))
+if args[:1] == ["--new-version"]:
+    if len(args) != 2 or not re.fullmatch(r"\d+\.\d+", args[1]):
+        sys.exit("Say the new number: python package.py --new-version 1.5")
+    (ROOT / "VERSION").write_text(f"{args[1]}\n{fingerprint()}\n", encoding="utf-8", newline="\n")
+    sys.exit(print(f"Version {args[1]} recorded."))
+
+team = pathlib.Path(args[0]) if args else ROOT / "team.md"
 if not team.is_file():
     sys.exit(f"Team settings not found: {team}")
-settings = team.read_text(encoding="utf-8-sig")
-blanks = re.findall(r"\[[^\]]+\]", (root / "team.md").read_text(encoding="utf-8"))
+settings = read_settings(team)
+blanks = re.findall(r"\[[^\]]+\]", (ROOT / "team.md").read_text(encoding="utf-8"))
 left = sum(blank in settings for blank in blanks)
 if left:
-    print(f"Note: {left} field(s) in {team.name} are not filled in. The skills will ask for what they need.")
-# Candidates only need to know whether there is a shared space, not where it is or how the team works.
-for_candidates = re.sub(r"(?mi)^.*\*\*Location.*\n?", "", settings)
-for_candidates = re.sub(r"(?msi)^## *(How we work|كيف نعمل).*?(?=^## |\Z)", "", for_candidates)
-version = (root / "VERSION").read_text(encoding="utf-8").strip()
-settings, for_candidates = (f"{text.rstrip()}\n\n**Skills version:** {version}\n" for text in (settings, for_candidates))
+    print(f"Note: {left} field(s) in the team settings are not filled in. The skills will ask for what they need.")
 
-# One copy of the first-run explanation, the sharing rules, the record formats, the decision method, the advice on
-# people and the team page. Every member skill gets all of them, so any of them can start a team and refresh the page.
-shared = {f"references/{name}": root / "skills/power-of-7-member/references" / name
-          for name in ("start.md", "sharing.md", "protocol.md", "decisions.md", "people.md")}
-shared.update({name: root / "skills/power-of-7-map" / name for name in ("references/data.md", "assets/team-map.html")})
+recorded = (ROOT / "VERSION").read_text(encoding="utf-8").split()
+version = recorded[0]
+if recorded[1:] != [fingerprint()]:
+    # Two different sets of skills must never carry the same number.
+    version += f" (changed: {fingerprint()})"
+    print(f"Note: the skills are not the ones recorded as {recorded[0]}, so they are labelled {version}.")
+    print("      After changing them on purpose, run: python package.py --new-version <number>")
+label = f"\n\n**Skills version:** {version}\n"
+candidate_settings = for_candidates(settings).rstrip() + label
+settings = settings.rstrip() + label
 
-dist = root / "dist"
-single = dist / "one-by-one"
-single.mkdir(parents=True, exist_ok=True)
-for old in [*dist.glob("*.skill"), *single.glob("*.skill")]:
-    old.unlink()
 
-plugin = {
-    "name": "power-of-7",  # Claude's permanent name for it: a new version must keep it
-    "version": f"{version}.0",
-    "description": "Helps a small team take one real problem to one paying customer in 30 days, in Arabic and English.",
-    "author": {"name": "Power of 7"},
-    "license": "MIT",
-}
+def zipped(files):
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+        for name, content in files:
+            z.writestr(name, content)
+    return out.getvalue()
 
 
 def files_of(skill):
     """Every file of one skill, as (path inside the skill, content)."""
-    for f in sorted(skill.rglob("*")):
-        name = f.relative_to(skill)
-        hidden = any(part.startswith((".", "__")) for part in name.parts)
-        if f.is_file() and not hidden and name.as_posix() != "references/team.md":
-            yield name.as_posix(), f.read_bytes()
-    discovery = skill.name == "power-of-7-discovery"
-    yield "references/team.md", (for_candidates if discovery else settings).encode("utf-8")
-    if not discovery:
-        for name, f in shared.items():
-            if not (skill / name).is_file():
-                yield name, f.read_bytes()
+    yield from source_files(skill)
+    if skill.name == DISCOVERY:
+        yield "references/team.md", candidate_settings.encode("utf-8")
+        return
+    yield "references/team.md", settings.encode("utf-8")
+    for name, f in SHARED.items():
+        if not (skill / name).is_file():
+            yield name, f.read_bytes()
+    if skill == MEMBER:
+        for name, content in join_page.items():
+            yield f"assets/join-page/{name}", content
 
 
-with zipfile.ZipFile(dist / "power-of-7.zip", "w", zipfile.ZIP_DEFLATED) as everything:
-    everything.writestr("power-of-7/.claude-plugin/plugin.json", json.dumps(plugin, indent=2))
-    everything.write(root / "LICENSE", "power-of-7/LICENSE")
-    for skill in sorted(p.parent for p in (root / "skills").glob("*/SKILL.md")):
-        with zipfile.ZipFile(single / f"{skill.name}.skill", "w", zipfile.ZIP_DEFLATED) as z:
-            for name, content in files_of(skill):
-                z.writestr(f"{skill.name}/{name}", content)
-                everything.writestr(f"power-of-7/skills/{skill.name}/{name}", content)
-        print("added", skill.name)
-wrong = problems(dist / "power-of-7.zip")
+discovery_files = [(f"{DISCOVERY}/{name}", content) for name, content in files_of(ROOT / "skills" / DISCOVERY)]
+address = field(settings, "Join page").rstrip("/")
+page = (ROOT / "join-page/README.md").read_text(encoding="utf-8").format(
+    team=field(settings, "Team name (English)") or "our team",
+    team_ar=field(settings, "Team name (Arabic)") or field(settings, "Team name (English)") or "فريقنا",
+    contact=field(settings, "Contact person (receives profiles)") or "the person who invited you",
+    contact_ar=field(settings, "Contact person (Arabic)") or "اللي عزمك",
+    link=f"{address}/raw/main/{DISCOVERY}.skill" if address.startswith("https://github.com/") else f"../../raw/main/{DISCOVERY}.skill",
+    version=version)
+join_page = {"README.md": page.encode("utf-8"), f"{DISCOVERY}.skill": zipped(discovery_files)}
+
+# The join page is public. Stop if anything private reached it, whatever the reason.
+how = re.search(r"(?msi)^## *(?:How we work|كيف نعمل)[^\n]*\n(.*?)(?=^## |^\*\*Skills version|\Z)", settings)
+private = [line.strip(" -") for line in (how[1].splitlines() if how else [])]
+private += re.findall(r"https?://[^\s)]+", field(settings, "Location")) or [field(settings, "Location")]
+public = page + "\n".join(content.decode("utf-8") for _, content in discovery_files)
+leaked = [text for text in private if len(text) > 8 and text in public]
+if leaked:
+    sys.exit("Not made: this private text would become public on the join page:\n- " + "\n- ".join(leaked))
+
+plugin = {
+    "name": "power-of-7",  # Claude's permanent name for it: a new version must keep it
+    "version": f"{recorded[0]}.0",
+    "description": "For members of a Power of 7 team: takes one real problem to one paying customer in 30 days, in Arabic and English.",
+    "author": {"name": "Power of 7"},
+    "license": "MIT",
+}
+dist = ROOT / "dist"
+for folder in (dist / "one-by-one", dist / "join-page"):
+    folder.mkdir(parents=True, exist_ok=True)
+for old in [*dist.glob("*.skill"), *dist.glob("one-by-one/*.skill")]:
+    old.unlink()
+for name, content in join_page.items():
+    (dist / "join-page" / name).write_bytes(content)
+
+everything = [("power-of-7/.claude-plugin/plugin.json", json.dumps(plugin, indent=2)),
+              ("power-of-7/LICENSE", (ROOT / "LICENSE").read_bytes())]
+for skill in sorted(p.parent for p in (ROOT / "skills").glob("*/SKILL.md")):
+    files = [(f"{skill.name}/{name}", content) for name, content in files_of(skill)]
+    (dist / "one-by-one" / f"{skill.name}.skill").write_bytes(zipped(files))
+    everything += [(f"power-of-7/skills/{name}", content) for name, content in files]
+target = dist / "power-of-7.zip"
+target.write_bytes(zipped(everything))
+wrong = problems(target)
 if wrong:
-    (dist / "power-of-7.zip").unlink()
+    target.unlink()
     sys.exit("Not made, because Claude would refuse it:\n- " + "\n- ".join(wrong))
-print(f"Checked. Upload this one file to Claude, as it is: {(dist / 'power-of-7.zip').relative_to(root)} (version {version})")
+print(f"Checked. Upload this one file to Claude, as it is: dist/power-of-7.zip (version {version})")
+print("Members only: never send it to someone who has not been accepted. For them: dist/join-page")

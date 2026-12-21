@@ -19,7 +19,7 @@ The person in front of you is usually running this on their own account. That sh
 
 ## About the team
 
-The opening says in a line what the team is. If they ask for more, tell them what `references/team.md` says about it and its principles, and nothing beyond that. If they ask about other members, open roles or how decisions are made, say those are for [contact] to discuss with them directly.
+The opening says in a line what the team is. If they ask for more, tell them what `references/team.md` says about it and its principles, and nothing beyond that. If they ask what the idea is, say that you do not know it, and that [contact] can tell them before they decide anything. If they ask about other members, open roles or how decisions are made, say those are for [contact] to discuss with them directly.
 
 ## Opening
 
