@@ -20,8 +20,9 @@ if left:
 # Candidates only need to know whether there is a shared space, not where it is.
 for_candidates = re.sub(r"(?mi)^.*\*\*Location.*\n?", "", settings)
 
-# One copy of the record formats, used by both skills that write session records.
-shared = {"power-of-7-synthesis": root / "skills/power-of-7-member/references/protocol.md"}
+# One copy of the sharing rules, record formats and decision method, used by every member skill.
+shared = [root / "skills/power-of-7-member/references" / name for name in ("protocol.md", "decisions.md")]
+uses_shared = {"power-of-7-project", "power-of-7-synthesis", "power-of-7-map"}
 
 dist = root / "dist"
 dist.mkdir(exist_ok=True)
@@ -35,6 +36,7 @@ for skill in sorted(p.parent for p in (root / "skills").glob("*/SKILL.md")):
             if f.is_file() and not hidden and name.as_posix() != "references/team.md":
                 z.write(f, f"{skill.name}/{name.as_posix()}")
         z.writestr(f"{skill.name}/references/team.md", for_candidates if skill.name == "power-of-7-discovery" else settings)
-        if skill.name in shared:
-            z.write(shared[skill.name], f"{skill.name}/references/{shared[skill.name].name}")
+        if skill.name in uses_shared:
+            for f in shared:
+                z.write(f, f"{skill.name}/references/{f.name}")
     print(out.relative_to(root))

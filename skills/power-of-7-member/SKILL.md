@@ -1,15 +1,25 @@
 ---
 name: power-of-7-member
-description: For people already accepted into a Power of 7 team. Use this skill whenever a member says "add my profile", "log my contribution", "record the session", "deepen my profile", "update my profile", "where am I in onboarding", "ضيف ملفي للفريق", "سجل مساهمتي", "حدّث ملفي" or "سجل الجلسة", or wants to share anything with the team's shared space. It documents profiles, contributions and session decisions, and can optionally enrich a profile from the member's own chats and memory with their approval of every line.
+description: For people already accepted into a Power of 7 team. Also for anyone who wants to start a new team. Use this skill whenever someone says "start a new team", "add my profile", "log my contribution", "record the session", "deepen my profile", "update my profile", "where am I in onboarding", "how much have I taken on", "ابدأ فريق جديد", "ضيف ملفي للفريق", "سجل مساهمتي", "حدّث ملفي" or "سجل الجلسة", or wants to share anything with the team's shared space. It records only what the member chooses to share, tracks their time and commitment, and can enrich a profile from their own chats and memory with their approval of every line.
 ---
 
 # Power of 7 — Member
 
-For someone the team has already accepted. It tells them where they are, records and removes things in the shared space, and (only if they ask or agree) deepens their profile.
+For someone a team has already accepted, or who is starting their own. It sets up a new team, tells them where they are, records and removes things in the shared space, and (only if they ask or agree) deepens their profile.
 
-**Read first:** `references/team.md` for the team name, contact and shared space, and `references/protocol.md` for what gets recorded and in what format. If team.md still holds placeholders, ask for the team name, the contact and where records are kept.
+**Read first:** `references/team.md` for the team name, contact and shared space, and `references/protocol.md` for what may be shared, what gets recorded and in what format, and `references/decisions.md` for the best next move. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they belong to more than one team, ask which one this is about, and never carry anything from one team to another. If team.md still holds placeholders, ask for the team name, the contact and where records are kept.
 
 Work in the language they write in. In Arabic, talk in Egyptian Arabic and write records in formal Arabic with the protocol's Arabic labels. If you do not know whether they have been accepted, ask. If they are still a candidate, this skill is not for them yet: the discovery skill is.
+
+## Starting a new team
+
+Anyone can start one, alone. "7" is a direction, not a minimum: a team starts with one person and adds the next when an idea needs something nobody there has. Say this early.
+
+1. Ask, one at a time, for what `references/team.md` holds: the team's name in both languages, the contact (usually them), what it is for, which principles they want (the ones there are a starting point), and where records will live. Take nothing from any other team.
+2. Give them the finished `team.md`. If they want a shared space, it goes at the top of it, beside empty folders `members/`, `contributions/`, `sessions/`, `projects/` and `decisions/`. Check that the space is private, as below.
+3. Their own profile comes next, through the `power-of-7-discovery` skill. If they have one from another team, ask line by line what this team may see.
+4. To invite someone, they send the discovery skill and a copy of `team.md` without its "Location" line, for the person to attach at the start.
+5. Suggest the best next move: usually a first idea in the `power-of-7-project` skill, which then shows who to look for.
 
 ## Where they are
 
@@ -24,7 +34,7 @@ State progress as required steps done, for example "2 of 3 required steps, about
 
 `references/team.md` sets the type. Whichever way a record gets there, first do two things:
 
-- **Say who will read it:** every member of the team. For a profile, show the full text and let them remove anything.
+- **Ask what may be shared,** as the protocol says, and say who will read it: every member of the team. For a profile, show the full text and let them remove anything.
 - **Check the destination is private, before you give any upload steps.** If you cannot check, ask them to open its address in a private (incognito) browser window, and wait for the answer: a private space shows an error or a sign-in page. If it is public or open to anyone with the link, stop, and write a short message they can send the contact. If something was already added there, say it may have been seen, and that it should be removed and the space made private now.
 
 Then, by type:
@@ -34,11 +44,22 @@ Then, by type:
   - GitHub: they need a free account and must accept the emailed invitation first. Then sign in, open the team repository, choose "Add file" → "Create new file", type the full path such as `contributions/2026-01-31-sara-pricing-sheet.md` as the name, paste the text, then press "Commit changes". If the page or button is missing, they are not signed in, have not accepted the invitation, or were not invited: check in that order. To change a file that is already there, open it, press the pencil, replace the text and commit.
   - Drive: open the shared folder, open the right subfolder, and upload the file. To change one, upload the new version under the same name and choose to replace it.
 
-Never say something was recorded unless the tool confirmed it, or they tell you they can see it there. For a session record, get the previous one first, to carry over open promises. If they have no profile, or it was not made by the discovery conversation, do not write one yourself: point them to the `power-of-7-discovery` skill ("start my discovery" / "ابدأ جلسة الاكتشاف"), which the contact can send them. For an update to a profile, start from the version that is there, change only what they ask, and show the result. Never edit or delete another member's records; if one looks wrong, tell them who wrote it.
+Never say something was recorded unless the tool confirmed it, or they tell you they can see it there. For a session record, get the previous one first, to carry over open promises. If they have no profile, do not write one yourself: point them to the `power-of-7-discovery` skill ("start my discovery" / "ابدأ جلسة الاكتشاف"), which the contact can send them. For an update to a profile, start from the version that is there, change only what they ask, and show the result. Never edit or delete another member's records; if one looks wrong, tell them who wrote it.
 
 Review notes about candidates never go in the shared space, because every member can read it.
 
-After a profile or session is recorded, offer to refresh the team map (the `power-of-7-map` skill).
+End each step with the best next move. After a profile or session is recorded, offer to refresh the team map (the `power-of-7-map` skill).
+
+## Time, limits and commitment
+
+A profile says how many hours a week they offer, until when, and their limits. If any is missing, ask, and let them change it at any time.
+
+When they ask how much they have taken on, or before they accept something new, show them:
+
+> Offered 6 h a week until 2027-06-30 · planned 5 h · spent 7 h last week · promises kept 4 of 5
+> المتاح 6 ساعات أسبوعياً حتى 2027-06-30 · المخطط 5 · الفعلي 7 في الأسبوع الماضي · التعهدات المنجزة 4 من 5
+
+Take the figures from the records and say which are missing. This view is for them alone; the team sees only what the records already hold. If the plan is above what they offered, or breaks one of their limits, say so before they agree. Suggest what to drop, move or finish first, and offer to write a message they could send. Never describe a missed promise as a fault: ask what changed.
 
 ## Removing something
 

@@ -32,6 +32,7 @@
   .bar.over i{background:var(--warn)}
   table{border-collapse:collapse;width:100%} th,td{border-bottom:1px solid var(--line);padding:8px;text-align:start;vertical-align:top}
   td.yes{font-weight:600}
+  .total{font-size:28px}
   .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
   details summary{cursor:pointer;margin-top:8px}
 </style>
@@ -49,9 +50,9 @@
   "updatedBy": "Sara",
   "sources": "Made-up data that shows the layout",
   "members": [
-    {"id": "sara", "name": "Sara", "brings": "Finds the real problem behind a request", "needs": "A clear decision owner", "hours": 6,
+    {"id": "sara", "name": "Sara", "brings": "Finds the real problem behind a request", "needs": "A clear decision owner", "hours": 6, "until": "2026-06-30", "limits": "Not on Fridays",
      "evidence": {"1": "Ran 12 interviews for a clinic booking tool", "2": "Got two clinics to pre-pay"}},
-    {"id": "omar", "name": "Omar", "brings": "Builds working prototypes quickly", "needs": "Quiet blocks of time", "hours": 8,
+    {"id": "omar", "name": "Omar", "brings": "Builds working prototypes quickly", "needs": "Quiet blocks of time", "hours": 8, "spent": 7,
      "evidence": {"3": "Shipped an inventory app used daily"}},
     {"id": "lina", "name": "Lina", "brings": "Explains complex things simply", "needs": "Real people to talk to", "hours": 4,
      "evidence": {"2": "Sold workshop seats to strangers"}},
@@ -59,16 +60,20 @@
   ],
   "projects": [
     {"name": "Clinic reminders", "stage": 3, "status": "active", "checksMet": 6, "ownershipAgreed": true, "next": "One clinic uses it for a week",
+     "needs": [{"what": "Building web tools", "kind": "skill", "covered": true}, {"what": "Clinic front-desk work", "kind": "experience", "covered": false}],
      "roles": [{"member": "omar", "role": "lead", "agreed": true, "hours": 6}, {"member": "sara", "role": "helper", "agreed": true, "hours": 2},
                {"member": "karim", "role": "challenger", "agreed": true, "hours": 1}]},
     {"name": "Supplier price tracker", "stage": 2, "status": "active", "checksMet": 3, "ownershipAgreed": false, "next": "Five conversations with shop owners",
+     "needs": [{"what": "Selling to shop owners", "kind": "experience", "covered": true}, {"what": "Wholesale food trade", "kind": "field", "covered": false}],
      "roles": [{"member": "lina", "role": "lead", "agreed": true, "hours": 3}, {"member": "karim", "role": "helper", "agreed": false, "hours": 3},
                {"member": "sara", "role": "challenger", "agreed": false, "hours": 5}]}
   ],
   "promises": [
     {"member": "lina", "what": "Book three shop visits", "by": "2026-02-07", "done": false},
     {"member": "omar", "what": "Send the first test version", "by": "2026-02-10", "done": false}
-  ]
+  ],
+  "kept": {"done": 5, "due": 7},
+  "suggestion": {"move": "Agree ownership of the supplier price tracker before the first sale", "why": "The project record says it is not agreed, and stage 2 needs it"}
 }
 </script>
 
@@ -82,14 +87,18 @@
     stages:['الفكرة','التحقق','البناء','أول إيراد','التكرار'], ideas:'الأفكار حسب المرحلة', checks:function(n){ return 'تحقق ' + n + ' من 15 شرطاً'; }, noOwn:'الملكية غير متفق عليها',
     paused:'متوقف مؤقتاً', stopped:'متوقف', next:'التالي', cover:'من يستطيع قيادة ماذا', gap:'لا أحد لديه دليل بعد', member:'العضو',
     members:'الأعضاء', brings:'يقدم', needs:'يحتاج', hours:'ساعة أسبوعياً', over:'فوق المتاح', incl:'يشمل أدواراً مقترحة', unknown:'الساعات غير معروفة',
-    promises:'التعهدات المفتوحة', none:'لا يوجد', role:'الدور', idea:'الفكرة', due:'الموعد'
+    promises:'التعهدات المفتوحة', strength:'قوة الفريق', people:function(n){ return 'عدد الأعضاء: ' + n + '. يبدأ الفريق بشخص واحد ويكبر عند الحاجة، و7 اتجاه وليس شرطاً.'; },
+    means:'تقيس ما هو مسجّل اليوم مما يحتاجه الفريق، لا الموهبة ولا احتمال النجاح، ولا تُحسب لشخص بعينه.', basis:function(n){ return 'متوسط ' + n + ' من 6 مقاييس'; }, nodata:'لا بيانات بعد', weakest:'الأولى بالتقوية', move:'أفضل خطوة تالية (اقتراح)',
+    m:['مراحل يغطيها دليل','مراحل يغطيها شخصان','أعضاء ضمن وقتهم','تعهدات أُنجزت','احتياجات الأفكار المغطاة','أفكار لها اتفاق ملكية'], needs2:'ما تحتاجه الأفكار', kind:{skill:'مهارة', experience:'خبرة', field:'مجال مهني'}, covered:'مغطى', open:'لا أحد بعد', until:'ملتزم حتى', limits:'الحدود', spent:'الساعات الفعلية آخر أسبوع', need:'الاحتياج', type:'النوع', none:'لا يوجد', role:'الدور', idea:'الفكرة', due:'الموعد'
   } : {
     map:'Team map', updated:'Updated', by:'by', sample:'Sample data, shown only to preview the layout',
     who:'Who is working on what', lead:'Lead', helper:'Helper', challenger:'Challenger', proposed:'Proposed (not yet agreed)', table:'Show as a table',
     stages:['Idea','Validation','Build','First revenue','Repeat'], ideas:'Ideas by stage', checks:function(n){ return n + ' of 15 checks met'; }, noOwn:'Ownership not agreed',
     paused:'Paused', stopped:'Stopped', next:'Next', cover:'Who can lead what', gap:'No one has evidence yet', member:'Member',
     members:'Members', brings:'Brings', needs:'Needs', hours:'hours a week', over:'over what was offered', incl:'includes proposed roles', unknown:'Hours unknown',
-    promises:'Open promises', none:'None', role:'Role', idea:'Idea', due:'By'
+    promises:'Open promises', strength:'Team strength', people:function(n){ return 'Members: ' + n + '. A team can start with one person and grow when it needs to; 7 is a direction, not a requirement.'; },
+    means:'Measures how much of what a team needs is on record today. It does not measure talent or the chance of success, and is never worked out for one person.', basis:function(n){ return 'average of ' + n + ' of 6 measures'; }, nodata:'No data yet', weakest:'Strengthen first', move:'Best next move (suggestion)',
+    m:['Stages covered by evidence','Stages covered by two people','Members within their time','Promises kept','Needs of the ideas covered','Ideas with an ownership agreement'], needs2:'What the ideas need', kind:{skill:'Skill', experience:'Experience', field:'Field of work'}, covered:'Covered', open:'Nobody yet', until:'Committed until', limits:'Limits', spent:'Hours spent last week', need:'Need', type:'Kind', none:'None', role:'Role', idea:'Idea', due:'By'
   };
   document.documentElement.lang = ar ? 'ar' : 'en';
   document.documentElement.dir = ar ? 'rtl' : 'ltr';
@@ -117,6 +126,33 @@
   app.appendChild(el('div', {'class':'muted'}, T.updated + ' ' + D.updated + (D.updatedBy ? ' ' + T.by + ' ' + D.updatedBy : '')));
   if (D.sources) app.appendChild(el('div', {'class':'muted small'}, D.sources));
   if (D.sample) app.appendChild(el('div', {'class':'banner'}, T.sample));
+
+  /* 0. team strength: counts from the records, never per person */
+  var act = projects.filter(function(p){ return p.status === 'active'; });
+  function load(id){ return act.reduce(function(sum, p){ return sum + (p.roles || []).reduce(function(s, r){ return s + (r.member === id ? (r.hours || 0) : 0); }, 0); }, 0); }
+  function count(list, test){ return list.filter(test).length; }
+  function stagesWith(n){ return count(['1','2','3','4','5'], function(k){ return count(members, function(m){ return (m.evidence || {})[k]; }) >= n; }); }
+  var timed = members.filter(function(m){ return m.hours; });
+  var needs = [].concat.apply([], act.map(function(p){ return (p.needs || []).map(function(n){ return {p:p.name, n:n}; }); }));
+  var measures = [[stagesWith(1), 5], [stagesWith(2), 5],
+    [count(timed, function(m){ return Math.max(load(m.id), m.spent || 0) <= m.hours; }), timed.length],
+    D.kept ? [D.kept.done, D.kept.due] : [0, 0],
+    [count(needs, function(x){ return x.n.covered; }), needs.length],
+    [count(act, function(p){ return p.ownershipAgreed; }), act.length]];
+  var known = measures.filter(function(x){ return x[1] > 0; });
+  function pct(x){ return Math.round(x[0] / x[1] * 100); }
+  var total = known.length ? Math.round(known.reduce(function(s, x){ return s + x[0] / x[1] * 100; }, 0) / known.length) : 0;
+  var low = known.length ? Math.min.apply(null, known.map(pct)) : 100;
+  app.appendChild(section(T.strength, [
+    el('div', {}, [el('strong', {'class':'total'}, '\u2066' + total + '%\u2069'), el('span', {'class':'muted small'}, ' ' + T.basis(known.length))]),
+    el('div', {'class':'small'}, T.people(members.length)),
+    el('div', {'class':'cards'}, measures.map(function(x, i){
+      var has = x[1] > 0, weak = has && low < 100 && pct(x) === low, fill = el('i'); fill.style.width = has ? pct(x) + '%' : '0';
+      return el('div', {'class':'idea small'}, [el('div', {}, T.m[i]), el('div', {'class':weak ? 'bar over' : 'bar'}, fill),
+        el('div', {'class':weak ? 'warn' : 'muted'}, has ? '\u2066' + x[0] + ' / ' + x[1] + '\u2069' + (weak ? ' · ' + T.weakest : '') : T.nodata)]);
+    })),
+    el('p', {'class':'muted small'}, T.means)]));
+  if (D.suggestion && D.suggestion.move) app.appendChild(section(T.move, [el('strong', {}, D.suggestion.move), el('div', {'class':'muted small'}, D.suggestion.why || '')]));
 
   /* 1. members on one side, ideas on the other, one line per role */
   var live = projects.filter(function(p){ return p.status !== 'stopped'; });
@@ -203,6 +239,11 @@
       })));
   })))));
 
+  /* 2b. what the ideas need */
+  if (needs.length) app.appendChild(section(T.needs2, table([T.idea, T.need, T.type, ''], needs.map(function(x){
+    return [x.p, x.n.what, T.kind[x.n.kind] || x.n.kind || '', el('td', {'class':x.n.covered ? '' : 'warn'}, x.n.covered ? '✓ ' + T.covered : '⚠ ' + T.open)];
+  }))));
+
   /* 3. who can lead what, only where there is evidence */
   var coverHead = [el('th', {}, T.member)].concat(T.stages.map(function(s){ return el('th', {}, s); }));
   var coverRows = members.map(function(m){
@@ -219,12 +260,15 @@
 
   /* 4. members */
   app.appendChild(section(T.members, el('div', {'class':'cards'}, members.map(function(m){
-    var used = committed(m.id), over = m.hours && used > m.hours;
+    var used = committed(m.id), over = m.hours && Math.max(used, m.spent || 0) > m.hours;
     var fill = el('i'); fill.style.width = m.hours ? Math.min(100, used / m.hours * 100) + '%' : '0';
     return el('div', {'class':'idea small'}, [
       el('h3', {}, m.name),
       m.brings ? el('div', {}, T.brings + ': ' + m.brings) : '',
       m.needs ? el('div', {}, T.needs + ': ' + m.needs) : '',
+      m.limits ? el('div', {}, T.limits + ': ' + m.limits) : '',
+      m.until ? el('div', {}, T.until + ': ' + m.until) : '',
+      m.spent != null ? el('div', {}, T.spent + ': ' + m.spent) : '',
       el('div', {'class':over ? 'bar over' : 'bar'}, fill),
       el('div', {'class':over ? 'warn' : 'muted'}, m.hours ? (over ? '⚠ ' : '') + frac(used, m.hours) + ' ' + T.hours + (over ? ' · ' + T.over : '') + (proposed(m.id) ? ' · ' + T.incl : '') : T.unknown)
     ]);

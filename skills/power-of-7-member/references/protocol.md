@@ -1,5 +1,15 @@
 # Documentation protocol
 
+## Private until shared
+
+Whatever a member tells you starts as **only for them**. It becomes a team fact only when they choose to share it.
+
+- **Ask before anything goes into a record:** "Share with the team, or only for you?" / "نشاركها مع الفريق ولا ليك إنت بس؟" For a profile, ask line by line where they hesitate; for a contribution or task, once for the whole text.
+- **Only for them** means you may use it to answer them, in their own chat. Never put it, or a hint of it, in a record, a map, a brief or a message to others, not even as a reason ("she is busy for a personal reason"). If they want it kept, give them `my-notes.md` to store on their own device, never in the shared space.
+- **No assumptions.** What you infer is a question to ask them, not a fact. If nobody confirmed it, leave it out or write that it is not known.
+- **Other people:** use what they shared in the records. If a member tells you something about someone else, do not record it; that person decides.
+- They can change their mind either way, at any time.
+
 ## What gets recorded
 
 | Record | Who writes it | When | Who sees it | File |
@@ -8,6 +18,9 @@
 | Contribution | Whoever did the work | As it happens | Members | `contributions/YYYY-MM-DD-name-short-title.md` |
 | Session record | Whoever runs the session | After each session | Members | `sessions/YYYY-MM-DD.md` |
 | Project | Whoever updates the idea, using the project skill | When roles, tasks or stage change | Members | `projects/short-name.md` |
+| Decision | Whoever leads the decision | For decisions that are hard to undo or costly (see `decisions.md`) | Members | `decisions/YYYY-MM-DD-short-title.md` |
+| Team settings | The contact | When the team starts or changes | Members | `team.md` |
+| Private notes | The member | If they want them | Only that member | `my-notes.md`, never in the shared space |
 | Team map | Whoever refreshes it, using the map skill | After profiles, projects or promises change | Members | `team-map.html` (one file, replaced each time) |
 | Candidate review | The contact | On receiving a profile | The contact only | Outside the shared space |
 
@@ -18,11 +31,12 @@
 3. People correct their own records. A correction adds an "Updated: date" line.
 4. Record what happened, not what is hoped for. A promise is a promise until someone does it.
 5. No passwords, client secrets or other people's private details.
-6. Other skills read these records. Keep the labels and their order as below, in Arabic or English, and do not mix the two in one file. Write each person's name exactly as in their profile's title. File names use Latin letters, digits and hyphens only.
+6. Other skills read these records. Keep the labels and their order as below, in Arabic or English, and do not mix the two in one file. Write each person's name exactly as in their profile's title. Arabic labels may take a feminine ending. File names use Latin letters, digits and hyphens only.
+7. A record written before a label existed gets that label when it is next updated, with "not known" / "غير معروف" until someone says.
 
 ## Formats
 
-**Profile:** the file the discovery conversation produced, with this line added under its date ("Joined" is the day they were accepted):
+**Profile:** the file the discovery conversation produced, with this line added under its date ("Joined" is the day they were accepted, or the day the team started for its founder):
 
 ```markdown
 **Joined:** YYYY-MM-DD · **Last updated:** YYYY-MM-DD
@@ -38,6 +52,7 @@
 - **By:** [name]
 - **Type:** work / idea / connection / decision / money or tools
 - **Project:** [name, or "none"]
+- **Hours spent:** [number, or "not given"]
 
 [Two or three sentences: what was done, and a link if there is one.]
 ```
@@ -49,6 +64,7 @@
 - **بواسطة:** [الاسم]
 - **النوع:** عمل / فكرة / تواصل / قرار / مال أو أدوات
 - **المشروع:** [الاسم، أو "لا يوجد"]
+- **الساعات الفعلية:** [رقم، أو "غير مذكور"]
 
 [جملتان أو ثلاث: ما الذي أُنجز، ورابط إن وُجد.]
 ```
@@ -68,6 +84,11 @@
 | Who | What | By when | Done? |
 |---|---|---|---|
 | | | | no |
+
+## Time since the last session
+| Who | Offered | Spent | Energy |
+|---|---|---|---|
+| | | | high / ok / low |
 ```
 
 ```markdown
@@ -83,6 +104,15 @@
 | من | ماذا | الموعد | تم؟ |
 |---|---|---|---|
 | | | | لا |
+
+## الوقت منذ الجلسة السابقة
+| من | المتاح | الفعلي | الطاقة |
+|---|---|---|---|
+| | | | عالية / متوسطة / منخفضة |
 ```
 
 "Done?" is `yes`, `no` or `dropped` (`نعم`، `لا`، `أُلغي`). At the start of a session record, carry over every promise from the previous one that is still `no`, keeping its original date and adding "(from YYYY-MM-DD)" / "(من YYYY-MM-DD)", the session where it was first made. If its owner gives a new date, put that in "By when" and add the first one to the note: "(from YYYY-MM-DD, was due YYYY-MM-DD)" / "(من YYYY-MM-DD، وكان موعده YYYY-MM-DD)". The latest record therefore always holds every open promise.
+
+**Counting promises kept:** in the last four session records, out of the promises whose first due date has passed, those marked `yes`. A new date does not remove a late promise from the count; a dropped one is left out.
+
+"Offered" is the hours from the profile times the weeks since the last session, or since they joined if that is later; at a first session, one week. Each person gives their own "Spent" and "Energy"; write "-" for whatever they do not want to share, "not known" if there is no profile, and never estimate it for them. A decision's "What happened" and "Lesson" may be filled in by whoever runs the review, if the people who decided agree.

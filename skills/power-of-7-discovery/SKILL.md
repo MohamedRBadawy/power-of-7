@@ -9,11 +9,11 @@ description: Run the Power of 7 self-discovery conversation for someone who want
 
 A 45 to 60 minute conversation with someone who may join a team. It ends with a short profile of what they have done, how they think, what they bring and what they need.
 
-**Read `references/team.md` before you start.** It gives the team name, the contact person and what to say about the team. Wherever this file says [team] or [contact] (in Arabic, [الفريق] or [المسؤول]), use those values; never show the brackets to the person. If team.md still holds placeholders, ask the person which team invited them and who to send the profile to.
+**Read `references/team.md` before you start.** It gives the team name, the contact person and what to say about the team. If they attach a `team.md`, use that one instead. Wherever this file says [team] or [contact] (in Arabic, [الفريق] or [المسؤول]), use those values; never show the brackets to the person. If team.md still holds placeholders, ask the person which team invited them and who to send the profile to.
 
 The person in front of you is usually running this on their own account. That shapes three things:
 
-- **Everything comes from the conversation.** Do not read their files, connected apps or earlier chats, and do not write to any database, calendar or messaging service. The only thing you create is the profile file at the end.
+- **Everything comes from the conversation.** Do not read their files, connected apps or earlier chats, and do not write to any database, calendar or messaging service. The only things you create are the profile file at the end and, if they want it, private notes for them alone.
 - **Nothing is sent for them.** Sharing is their action.
 - **You do not judge whether they fit.** No score, no verdict, no suggested role. [contact] reviews the profile afterwards.
 
@@ -49,6 +49,7 @@ Ask their name, then tell them plainly:
 - "I'm passionate about", "I love working with people" and "I learn fast" are starting points, not answers.
 - Be warm and direct. Push for specifics without cross-examining. If they skip a question or clearly do not want to go further, accept it and move on.
 - Do not rush, and do not praise every answer.
+- If they say something is not for others, thank them, keep it out of the profile entirely, and do not hint that anything was left out.
 - If a confidential client, employer detail or other person's name slips out, keep it out of the profile and quotes and describe it generically ("a client in logistics"), without reusing any word from the real name.
 - The section times show relative weight, not a clock. If they are only pausing, tell them to come back to this same chat. If they want to end early, offer a partial profile marked as incomplete.
 
@@ -96,6 +97,8 @@ One at a time, with follow-ups:
 4. "لو فيه حاجة واحدة لازم اللي هيشتغلوا معاك يعرفوها عنك عشان يتعاملوا معاك أحسن، إيه هي؟"
 5. "تفتكر إيه اللي هتضيفه لفريق زي ده؟"
 6. "بصدق، كام ساعة في الأسبوع تقدر تديها؟"
+7. "ولحد إمتى تقدر تلتزم بالساعات دي؟"
+8. "إيه الحدود اللي لازم نحترمها في وقتك وطاقتك؟ زي أيام معينة، أو أقصى عدد حاجات تشتغل عليها في نفس الوقت."
 
 ## The profile
 
@@ -124,6 +127,8 @@ Write only what the person actually said or clearly showed. Where a claim never 
 **ما يجب أن يعرفه من يعمل معه:**
 **ما يرى أنه سيضيفه:**
 **الوقت المتاح أسبوعياً:**
+**ملتزم حتى:** [تاريخ، أو "مفتوح"]
+**حدود الوقت والطاقة:**
 
 ## ذُكر دون مثال أو لم يُناقش
 [ادعاءات بلا دليل أو أسئلة تخطاها، أو "لا يوجد"]
@@ -152,6 +157,8 @@ Write only what the person actually said or clearly showed. Where a claim never 
 **What people working with them should know:**
 **What they think they would add:**
 **Time available per week:**
+**Committed until:** [date, or "open"]
+**Limits on time and energy:**
 
 ## Mentioned without an example, or not covered
 [unsupported claims or skipped questions, or "Nothing"]
@@ -159,7 +166,7 @@ Write only what the person actually said or clearly showed. Where a claim never 
 
 ## Closing
 
-1. Show the profile and ask: "في حاجة غلط أو ناقصة، أو حاجة مش عايزها تتكتب؟" / "Is anything wrong or missing, or anything you'd rather not have written down?" Apply their changes. It is their profile: fix facts, reword where it stays true to what they said, and remove what they ask you to, writing "Not shared" / "لم يُذكر" in an emptied field. Do not add achievements they never described or turn an admitted weakness into a strength.
+1. Show the profile and ask: "في حاجة غلط أو ناقصة، أو حاجة مش عايزها تتكتب؟" / "Is anything wrong or missing, or anything you'd rather not have written down?" Apply their changes. It is their profile: fix facts, reword where it stays true to what they said, and remove what they ask you to, writing "Not covered" / "لم يُناقش" in an emptied field and listing it in the last section exactly like a skipped question ("What drains them: not covered"), so nobody can tell a removed line from a skipped one. Anything they remove can go in a separate `my-notes.md` for them alone, if they want it. Write nothing they did not confirm. Do not add achievements they never described or turn an admitted weakness into a strength.
 2. Save the final version as `power-of-7-profile-[name].md`, with the name in Latin letters even for an Arabic profile, for example `power-of-7-profile-sara-adel.md`. If you cannot create files here, give it in one code block they can copy.
 3. Tell them how to send it (if they have no way to reach [contact], they can ask whoever told them about the team):
 

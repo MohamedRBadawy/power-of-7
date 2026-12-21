@@ -23,12 +23,15 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 | Helper | | | | |
 | Challenger | | | | |
 
-**Missing on the team:**
+## What this idea needs
+| Need | Kind | Stage | Covered by | How to cover it |
+|---|---|---|---|---|
+| | skill / experience / field of work | 1-5 | [name and evidence, or "nobody yet"] | |
 
 ## Tasks
-| Task | Owner | Done when | By | Status |
-|---|---|---|---|---|
-| | | | | open / done |
+| Task | Owner | Done when | By | Hours planned | Hours spent | Status |
+|---|---|---|---|---|---|---|
+| | | | | | | open / done |
 
 ## Checks for this stage
 | Check | Met? | Evidence |
@@ -66,12 +69,15 @@ One file per idea: `projects/short-name.md`, named in Latin letters. Other skill
 | مساعد | | | | |
 | ناقد | | | | |
 
-**ما ينقص الفريق:**
+## ما تحتاجه هذه الفكرة
+| الاحتياج | النوع | المرحلة | من يغطيه | كيف نغطيه |
+|---|---|---|---|---|
+| | مهارة / خبرة / مجال مهني | 1-5 | [الاسم والدليل، أو "لا أحد بعد"] | |
 
 ## المهام
-| المهمة | المسؤول | تكتمل عندما | الموعد | الحالة |
-|---|---|---|---|---|
-| | | | | مفتوحة / منجزة |
+| المهمة | المسؤول | تكتمل عندما | الموعد | الساعات المخططة | الساعات الفعلية | الحالة |
+|---|---|---|---|---|---|---|
+| | | | | | | مفتوحة / منجزة |
 
 ## شروط هذه المرحلة
 | الشرط | تحقق؟ | الدليل |

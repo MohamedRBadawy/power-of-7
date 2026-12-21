@@ -1,13 +1,13 @@
 ---
 name: power-of-7-project
-description: Take a team's idea from scratch to revenue, with clear owners at every stage. Use this skill whenever a member says "we have an idea", "new project", "who should do what", "divide the roles", "where is our project", "what's my task", "are we ready for the next stage", "who owns what", "how do we split it", "عندنا فكرة", "مين يعمل إيه", "وزع الأدوار" or "المشروع وصل فين", even if they do not mention stages. It suggests a lead, helpers and a challenger from members' profiles, checks evidence before a stage is passed, and keeps one record per idea.
+description: Take a team's idea from scratch to revenue, with clear owners at every stage. Use this skill whenever a member says "we have an idea", "new project", "who should do what", "divide the roles", "where is our project", "what's my task", "what does this idea need", "what should we do next", "are we ready for the next stage", "who owns what", "how do we split it", "عندنا فكرة", "مين يعمل إيه", "وزع الأدوار", "الفكرة محتاجة إيه", "نعمل إيه بعد كده" or "المشروع وصل فين", even if they do not mention stages. It suggests a lead, helpers and a challenger from members' profiles, checks evidence before a stage is passed, and keeps one record per idea.
 ---
 
 # Power of 7 — Project
 
 Moves one idea through five stages and keeps it clear who is doing what. Claude suggests and keeps the record; the members decide.
 
-**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, and `references/project-record.md` for the record format. If team.md still holds placeholders, ask for the team name and where records are kept.
+**Read first:** `references/team.md` for the team and its shared space, `references/stages.md` for the stages and their checks, `references/project-record.md` for the record format, `references/protocol.md` for what may be shared, and `references/decisions.md` for the best next move. A `team.md` they attach, or one at the top of their shared space, replaces the packaged one. If they may belong to more than one team, ask which one this is for, and never carry anything between teams. If team.md still holds placeholders, ask for the team name and where records are kept.
 
 Work in the language they write in. In Arabic, talk in Egyptian Arabic, write the record in formal Arabic, and use the Arabic terms in those files.
 
@@ -20,23 +20,31 @@ Work in the language they write in. In Arabic, talk in Egyptian Arabic, write th
 
 | Request | Do this |
 |---|---|
-| A new idea | Ask for the idea in their words, then one question at a time until you can fill Stage 1. Create the record. |
+| A new idea | Ask for the idea in their words, then one question at a time until you can fill Stage 1. List what the idea needs. Create the record. |
+| What does it need? | See "What the idea needs". |
+| What next? | Suggest the best next move, as `references/decisions.md` says. |
 | Divide roles | Suggest roles for the current stage only. Later stages depend on what is learned. |
 | Where are we? | Show the progress line, open tasks by person, what blocks the next check, and every earlier check still unmet. |
 | What is mine? | List that member's roles and tasks across projects, with dates. Say which records you looked at: without access to the shared space, the list covers only the files attached. |
 | Next stage? | Go through the checks, asking what evidence supports each. |
 
+## What the idea needs
+
+A team may have one member or many ideas, so each idea gets its own list. For every stage, name the skills, the experience and the fields of work (for example food safety, accounting or teaching) this idea depends on. Mark later stages as a first guess and correct them as you learn. Match each need to a member only where their shared profile or work shows it. For the rest, say how to cover it: learn it with a small task, get outside help, or bring in a person, and describe that person by the evidence they would have. At most eight needs; put the ones that could stop the idea first.
+
 ## Dividing roles
 
 Each stage has one **lead** (answers for the stage), any **helpers**, and one **challenger** (argues why this may not work). The lead is never their own challenger. In a small team a helper may also challenge; if nobody is left, say the challenger is missing.
 
-For each suggestion show the reason: what they have done (from their profile or their answer) and the time they have. Estimate the hours a week each role needs, and let them correct it. Then:
+For each suggestion show the reason: what they have done (from their profile or their answer) and the time they have. Estimate the hours a week each role needs, counting its tasks and any delivery to customers, and let them correct it. Then:
 
-- Say plainly where no one has evidence for something the stage needs ("nobody here has sold anything yet"), and suggest how to cover it: someone learns it with a small first task, outside help, or recruiting.
+- Say plainly where no one has evidence for something the stage needs ("nobody here has sold anything yet").
 - Warn when the estimated hours for one person's roles add up to more than they offered.
 - Mark each role **proposed** until that person has agreed. If someone passes on an absent member's yes, mark it agreed and note who said so.
 
-Every task gets one owner, a result you could check, and a date.
+Respect the limits in their profile (days, number of ideas at once, commitment end date) as well as the hours.
+
+Every task gets one owner, a result you could check, a date and planned hours. When it is done, ask its owner for the hours it really took. If tasks keep taking longer than planned, say so and plan the next ones from the real figures.
 
 ## Passing a stage
 
@@ -60,8 +68,8 @@ How ownership and revenue are shared is for the members to agree, in writing, be
 One record per idea, at `projects/short-name.md` in the shared space. `references/team.md` sets the type:
 
 - **none:** give them the updated file to pass on.
-- **github** or **drive:** first confirm the destination is private: if you cannot check, have them open its address in a private browser window and wait for the answer: they should get an error or a sign-in page. If it is public or open to anyone with the link, stop and tell them to alert the contact. With a connected tool, show the change and write only after a yes; read the latest version first so nobody's update is lost. Without one, give them the full file and say where to put it (on GitHub: open the file, press the pencil, replace the text, commit; in Drive: upload it under the same name and choose to replace).
+- **github** or **drive:** first confirm the destination is private: if you cannot check, have them open its address in a private browser window and wait for the answer: they should get an error or a sign-in page. If it is public or open to anyone with the link, stop and tell them to alert the contact. With a connected tool, show the change and write only after a yes; read the latest version first so nobody's update is lost. Without one, give them the full file and say where to put it (on GitHub: "Add file" → "Create new file" for a new one; to change one, open the file, press the pencil, replace the text, commit; in Drive: upload it under the same name and choose to replace).
 
 Never say something was recorded unless the tool confirmed it. Keep names and contact details of potential customers out of the record; describe them ("a clinic owner"). Do not message anyone on the team's behalf.
 
-After roles or a stage change, offer to refresh the team map (the `power-of-7-map` skill).
+End every step with the best next move. After roles or a stage change, offer to refresh the team map (the `power-of-7-map` skill).
