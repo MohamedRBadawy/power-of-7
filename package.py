@@ -23,9 +23,11 @@ for_candidates = re.sub(r"(?msi)^## *(How we work|كيف نعمل).*?(?=^## |\Z)
 version = (root / "VERSION").read_text(encoding="utf-8").strip()
 settings, for_candidates = (f"{text.rstrip()}\n\n**Skills version:** {version}\n" for text in (settings, for_candidates))
 
-# One copy of the sharing rules, record formats, decision method and advice on people, used by every member skill.
-shared = [root / "skills/power-of-7-member/references" / name for name in ("protocol.md", "decisions.md", "people.md")]
-uses_shared = {"power-of-7-project", "power-of-7-synthesis", "power-of-7-map"}
+# One copy of the first-run explanation, the sharing rules, the record formats, the decision method, the advice on
+# people and the team page. Every member skill gets all of them, so any of them can start a team and refresh the page.
+shared = {f"references/{name}": root / "skills/power-of-7-member/references" / name
+          for name in ("start.md", "sharing.md", "protocol.md", "decisions.md", "people.md")}
+shared.update({name: root / "skills/power-of-7-map" / name for name in ("references/data.md", "assets/team-map.html")})
 
 dist = root / "dist"
 dist.mkdir(exist_ok=True)
@@ -39,7 +41,8 @@ for skill in sorted(p.parent for p in (root / "skills").glob("*/SKILL.md")):
             if f.is_file() and not hidden and name.as_posix() != "references/team.md":
                 z.write(f, f"{skill.name}/{name.as_posix()}")
         z.writestr(f"{skill.name}/references/team.md", for_candidates if skill.name == "power-of-7-discovery" else settings)
-        if skill.name in uses_shared:
-            for f in shared:
-                z.write(f, f"{skill.name}/references/{f.name}")
+        if skill.name != "power-of-7-discovery":
+            for name, f in shared.items():
+                if not (skill / name).is_file():
+                    z.write(f, f"{skill.name}/{name}")
     print(out.relative_to(root))

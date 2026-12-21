@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Team map</title>
+<title>Team page</title>
 <style>
   :root{color-scheme:light;--page:#f6f6f4;--surface:#fff;--text:#191919;--muted:#666;--line:#e2e2de;
     --lead:#257de0;--helper:#f47230;--challenger:#00b894;--warn:#b45309}
@@ -37,66 +37,22 @@
   details summary{cursor:pointer;margin-top:8px}
   .cards{align-items:start} .cards>.idea:has(details[open]){grid-column:1/-1} ul{margin:4px 0;padding-inline-start:20px} dl{margin:8px 0;display:grid;grid-template-columns:minmax(110px,200px) 1fr;gap:4px 12px} dt{color:var(--muted)} dd{margin:0} @media (max-width:600px){dl{grid-template-columns:1fr} dd{margin-bottom:6px}}
   select,button,textarea{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:4px 6px} textarea{width:100%;min-height:90px}
-  nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px} nav a{color:var(--lead)} section{scroll-margin-top:8px}
+  .path{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:12px} .path .yes{font-weight:600} ol{margin:4px 0;padding-inline-start:22px} li+li{margin-top:4px}
+  .path .here{font-weight:700;color:var(--lead)} h4{margin:8px 0 2px;font-size:13px} ul.plain{list-style:none;padding:0} .idea>.cards{margin-top:4px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 20px}
+  nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px} a{color:var(--lead)} section{scroll-margin-top:8px}
 </style>
 </head>
 <body>
 <main id="app"></main>
 
-<!-- The only part to change. Replace the JSON below; leave everything else as it is. -->
+<!-- The only part to change. Replace the JSON below; leave everything else as it is. Never put sample data here: what is not known stays empty. -->
 <script type="application/json" id="data">
 {
-  "sample": true,
-  "lang": "en",
-  "team": "Sample team",
-  "updated": "2026-01-31",
-  "lastRecord": "2026-01-30",
-  "updatedBy": "Sara",
-  "sources": "Made-up data that shows the layout",
-  "members": [
-    {"id": "sara", "name": "Sara", "brings": "Finds the real problem behind a request", "needs": "A clear decision owner", "built": ["Ran 12 interviews for a clinic booking tool", "Got two clinics to pre-pay"], "profile": [["Decisions", "Asks the people involved first"], ["What drains them", "Long group chats"], ["What people working with them should know", "Call rather than write"]], "maxIdeas": 2, "hours": 6, "until": "2026-06-30", "limits": "Not on Fridays",
-     "evidence": {"1": "Ran 12 interviews for a clinic booking tool", "2": "Got two clinics to pre-pay"}},
-    {"id": "omar", "name": "Omar", "brings": "Builds working prototypes quickly", "needs": "Quiet blocks of time", "hours": 8, "spent": 7,
-     "evidence": {"3": "Shipped an inventory app used daily"}},
-    {"id": "lina", "name": "Lina", "brings": "Explains complex things simply", "needs": "Real people to talk to", "hours": 4,
-     "evidence": {"2": "Sold workshop seats to strangers"}},
-    {"id": "karim", "name": "Karim", "brings": "Turns messy data into decisions", "needs": "Access to the numbers", "hours": 5, "evidence": {}}
-  ],
-  "projects": [
-    {"name": "Clinic reminders", "stage": 3, "status": "active", "checksMet": 6, "ownershipAgreed": true, "next": "One clinic uses it for a week",
-     "proof": {"level": "paid", "what": "Two clinics paid for a one-month trial", "date": "2026-01-22"}, "check30": "2026-02-01",
-     "built": [{"date": "2026-01-20", "what": "A test version one clinic can open", "by": ["omar"], "link": ""}],
-     "interest": {"omar": "lead", "sara": "help", "lina": "no"},
-     "pages": {"1": {"sure": "high", "by": "sara", "answer": "Clinics lose about 5 visits a week to no-shows"}, "3": {"sure": "medium", "by": "lina", "answer": "Small clinics pay for a trial"}, "6": {"sure": "low", "by": "karim", "answer": "About 2 hours of support per clinic"}},
-     "needs": [{"what": "Building web tools", "kind": "skill", "covered": true, "by": ["omar"]}, {"what": "Clinic front-desk work", "kind": "experience", "covered": false}],
-     "roles": [{"member": "omar", "role": "lead", "agreed": true, "hours": 6}, {"member": "sara", "role": "helper", "agreed": true, "hours": 2},
-               {"member": "karim", "role": "challenger", "agreed": true, "hours": 1}]},
-    {"name": "Supplier price tracker", "stage": 2, "status": "active", "checksMet": 3, "ownershipAgreed": false, "next": "Five conversations with shop owners",
-     "proof": {"level": "none", "what": "", "date": ""}, "check30": "2026-02-20",
-     "needs": [{"what": "Selling to shop owners", "kind": "experience", "covered": true, "by": ["lina"]}, {"what": "Wholesale food trade", "kind": "field", "covered": false}],
-     "roles": [{"member": "lina", "role": "lead", "agreed": true, "hours": 3}, {"member": "karim", "role": "helper", "agreed": false, "hours": 3},
-               {"member": "sara", "role": "challenger", "agreed": false, "hours": 5}]}
-  ],
-  "promises": [
-    {"member": "lina", "what": "Book three shop visits", "by": "2026-02-07", "done": false},
-    {"member": "omar", "what": "Send the first test version", "by": "2026-02-10", "done": false}
-  ],
-  "kept": {"done": 5, "due": 7},
-  "thoughts": [
-    {"idea": "Clinic reminders", "date": "2026-01-24", "by": ["karim"], "kind": "cheaper", "what": "Send reminders by hand for the first clinic", "state": "used", "result": "saved two weeks of building"},
-    {"idea": "Clinic reminders", "date": "2026-01-28", "by": ["lina"], "kind": "doubt", "what": "Do patients read these messages?", "state": "testing", "result": ""},
-    {"idea": "Supplier price tracker", "date": "2026-01-29", "by": ["sara"], "withClaude": true, "kind": "gap", "what": "Nobody has asked who sets the prices", "state": "new", "result": ""}
-  ],
-  "helpers": [
-    {"idea": "Supplier price tracker", "who": "A wholesale buyer", "through": "omar", "helps": "How prices are set", "state": "asked", "next": "Call by 2026-02-05"}
-  ],
-  "decisions": [
-    {"what": "Start with small clinics only", "date": "2026-01-12", "review": "2026-02-12", "result": ""}
-  ],
-  "ways": ["Weekly messages are due on Thursday"],
-  "extra": [],
-  "layout": {"order": [], "hide": []},
-  "suggestion": {"move": "Agree ownership of the supplier price tracker before the first sale", "why": "The project record says it is not agreed, and stage 2 needs it"}
+  "lang": "en", "team": "", "updated": "", "updatedBy": "", "lastRecord": "", "sources": "", "place": "computer",
+  "steps": [], "questions": [],
+  "members": [], "projects": [], "promises": [], "kept": null,
+  "thoughts": [], "helpers": [], "decisions": [], "ways": [], "extra": [],
+  "layout": {"order": [], "hide": []}, "suggestion": null
 }
 </script>
 
@@ -105,34 +61,42 @@
   var D = JSON.parse(document.getElementById('data').textContent);
   var ar = D.lang === 'ar';
   var T = ar ? {
-    map:'خريطة الفريق', updated:'آخر تحديث', by:'بواسطة', sample:'بيانات تجريبية للعرض فقط',
+    map:'صفحة الفريق', updated:'آخر تحديث', by:'بواسطة', empty:'لا توجد معلومات بعد. افتح محادثة في Claude واكتب: ابدأ Power of 7', placeAt:{computer:'هذه الصفحة على جهازك فقط، ولا يراها أحد غيرك إلا إذا شاركتها.', team:'صفحة الفريق: فيها فقط ما وافق كل عضو على مشاركته.'},
+    path:['اسم الفريق','أول ملف شخصي','أول فكرة','مستودع الفريق الخاص','عضو ثانٍ','اتفاق الملكية','أول عميل دفع أو التزم'], pathOf:function(a, b){ return 'ما اكتمل: ' + a + ' من ' + b; },
+    detail:'كل فكرة خطوة بخطوة', problem:'المشكلة', risk:'الافتراض الأخطر', pass:'لتجتاز الفكرة هذه المرحلة', rest:'كل المراحل وشروطها', docs:'المستندات', talk:'قيد النقاش', record:'سجل الفكرة', own:'اتفاق الملكية', needNow:'مطلوب الآن', byStage:function(n){ return 'لاحقاً، في المرحلة ' + n; }, join:'الانضمام إلى الفريق', joinSteps:['ملف مختصر','القبول','الدخول إلى المستودع وتثبيت المهارات','مشاركة الملف','الأسبوع الأول: رسالة أسبوعية، ودور أو مهمة'], nextStep:'الخطوة التالية',
+    tests:[['تحديد من يعاني المشكلة','وصف حالة حقيقية واحدة على الأقل','كتابة الافتراض الأخطر'],['تلخيص محادثات مع أشخاص لديهم المشكلة','شخص دفع أو طلب مسبقاً أو التزم كتابةً','اتفاق مكتوب على الملكية والإيراد'],['عميل محتمل حقيقي استخدمها','تحل المشكلة المحددة في المرحلة 1','تقدير تكلفة خدمة عميل واحد'],['عميل دفع السعر المتفق عليه','تسليم ما وُعد به','معرفة من أين جاء العميل'],['عملاء دفعوا في أكثر من فترة','الدخل يغطي تكاليف التشغيل','شخص غير القائد يستطيع إدارة أسبوع عادي']],
+    questions:'أسئلة تنتظر إجابة', everyone:'الفريق كله', answerHow:'للإجابة: أرفق هذه الصفحة في محادثة جديدة مع Claude واكتب إجابتك.',
     who:'من يعمل على ماذا', lead:'قائد', helper:'مساعد', challenger:'ناقد', proposed:'مقترح (لم يوافق بعد)', table:'اعرضها كجدول',
     stages:['الفكرة','التحقق','البناء','أول إيراد','التكرار'], ideas:'الأفكار حسب المرحلة', checks:function(n){ return 'تحقق ' + n + ' من 15 شرطاً'; }, noOwn:'الملكية غير متفق عليها',
     paused:'متوقف مؤقتاً', stopped:'متوقف', next:'التالي', cover:'من يستطيع قيادة ماذا', gap:'لا أحد لديه دليل بعد', member:'العضو',
-    members:'الأعضاء', brings:'يقدم', needs:'يحتاج', hours:'ساعات أسبوعياً', over:'أكثر من المتاح', incl:'يشمل أدواراً مقترحة', unknown:'الساعات غير معروفة',
+    members:'الأعضاء', brings:'يقدم', needs:'يحتاج', hours:'ساعات أسبوعياً', over:'أكثر من المتاح', incl:'يشمل أدواراً مقترحة',
     promises:'التعهدات المفتوحة', strength:'قوة الفريق', customers:'العملاء', level:{paid:'دفع', committed:'التزم', none:'لم يدفع أو يلتزم أحد بعد'}, ago:function(n){ return n === 0 ? 'اليوم' : 'منذ ' + n + (n > 2 && n < 11 ? ' أيام' : ' يوماً'); }, check:'مراجعة الثلاثين يوماً', left:function(n){ return n < 0 ? 'حان الموعد، فاختاروا: تغيير الفكرة أو إيقافها مؤقتاً أو إنهاءها' : 'الأيام المتبقية: ' + n; },
-    stale:function(n){ return 'الخريطة قديمة: عمر أحدث سجل ' + n + ' يوماً. أرسلوا رسائل هذا الأسبوع ثم حدّثوها.'; }, hidden:'لا تُعرض النسبة لأن السجلات قديمة.', people:function(n){ return 'عدد الأعضاء: ' + n + '. يبدأ الفريق بشخص واحد ويكبر عند الحاجة، والرقم 7 اتجاه وليس شرطاً.'; },
-    means:'تقيس ما هو مسجّل اليوم مما يحتاجه الفريق، لا الموهبة ولا احتمال النجاح، ولا تُحسب لشخص بعينه.', basis:function(n){ return 'متوسط المقاييس المتاحة: ' + n + ' من أصل 7'; }, nodata:'لا بيانات بعد', weakest:'الأولى بالتقوية', move:'أفضل خطوة تالية (اقتراح)',
+    stale:function(n){ return 'الصفحة قديمة: عمر أحدث سجل ' + n + ' يوماً. أرسلوا رسائل هذا الأسبوع ثم حدّثوها.'; }, hidden:'لا تُعرض النسبة لأن السجلات قديمة.', people:function(n){ return 'عدد الأعضاء: ' + n + '. يبدأ الفريق بشخص واحد ويكبر عند الحاجة، والرقم 7 اتجاه وليس شرطاً.'; },
+    means:'تقيس ما هو مسجّل اليوم مما يحتاجه الفريق، لا الموهبة ولا احتمال النجاح، ولا تُحسب لشخص بعينه.', basis:function(n){ return 'متوسط المقاييس المتاحة: ' + n + ' من أصل 7'; }, weakest:'الأولى بالتقوية', move:'الخطوات التالية (اقتراح)',
     m:['أفكار دفع لها عميل أو التزم','مراحل يغطيها دليل','مراحل يغطيها شخصان على الأقل','أعضاء ضمن وقتهم','تعهدات أُنجزت','احتياجات الأفكار المغطاة','أفكار لها اتفاق ملكية'], needs2:'ما تحتاجه الأفكار', kind:{skill:'مهارة', experience:'خبرة', field:'مجال مهني'}, covered:'مغطى', open:'لا أحد بعد', until:'ملتزم حتى', limits:'الحدود', spent:'الساعات الفعلية آخر أسبوع', need:'الاحتياج', type:'النوع', none:'لا يوجد', role:'الدور', idea:'الفكرة', due:'الموعد',
     more:function(n){ return 'عرض الباقي: ' + n; }, thoughts:'من أضاف ماذا', thoughtCol:'الإضافة', became:'ما آلت إليه', withClaude:'(مع Claude)', thought:{gap:'فجوة', doubt:'شك', solution:'حل', cheaper:'طريقة أقل تكلفة', test:'اختبار', link:'ربط'}, state:{'new':'جديدة', testing:'قيد الاختبار', used:'استُخدمت', dropped:'تُركت'},
-    studies:'دراسة الأفكار', pages:['المشكلة','الوضع الحالي','العملاء','المخاطر','الحل','التكاليف','التشغيل'], sure:{high:'ثقة عالية', medium:'ثقة متوسطة', low:'ثقة منخفضة'},
+    pages:['المشكلة','الوضع الحالي','العملاء','المخاطر','الحل','التكاليف','التشغيل'], sure:{high:'ثقة عالية', medium:'ثقة متوسطة', low:'ثقة منخفضة'},
     helpers:'من يمكنهم المساعدة', who2:'من', through:'عن طريق', helps:'يساعد في', stateCol:'الحالة', hstate:{idea:'مقترح', asked:'طُلب منه', helped:'ساعد', later:'ليس الآن'},
     decisions:'القرارات', decision:'القرار', decided:'التاريخ', review:'موعد المراجعة', happened:'ما حدث', ways:'كيف نعمل',
     welcome:'أهلاً', only:'هذه الصفحة خاصة بك وحدك، ونرجو عدم إرسالها إلى أحد. وفيها ما اتفق الفريق على عرضه في هذه المرحلة، لا كل شيء.', whyYou:'لماذا دعوناك', know:'ما يجب معرفته قبل اتخاذ القرار', firstTask:'المهمة الأولى المقترحة', later:'ما سنعرضه لاحقاً',
     built:'ما بُني حتى الآن', what:'ماذا', full:'الملف الكامل', builtBy:'ما بُني وأُثبت', works:'العمل الحالي', hadThoughts:'الإضافات', wrote:'صفحات الدراسة',
     combine:'جرّبوا توزيعاً آخر', combineHelp:'غيّروا الأدوار لتروا ما ينقص كل فكرة ومن تجاوز وقته. لا يُحفظ شيء هنا، والساعات تقديرية للأدوار الجديدة. كل عضو يوافق على دوره بنفسه.', reset:'العودة إلى التوزيع الحالي', copy:'انسخوا هذا النص إلى Claude لتسجيل التوزيع:', proposal:'توزيع مقترح:', noLead:'لا يوجد قائد', twoLeads:'أكثر من قائد', noChallenger:'لا يوجد ناقد', uncovered:'احتياجات غير مغطاة', saidNo:'الرغبة المسجلة: لا', good:'الأدوار الأساسية مغطاة', maxIdeas:'أقصى عدد من الأفكار', leadsTwo:'قيادة أكثر من فكرة', wants:'الرغبة', notAsked:'لم يُسأل بعد', wish:{lead:'قيادة', help:'مساعدة', advise:'مشورة', no:'لا'}
   } : {
-    map:'Team map', updated:'Updated', by:'by', sample:'Sample data, shown only to preview the layout',
+    map:'Team page', updated:'Updated', by:'by', empty:'Nothing here yet. Open a chat in Claude and write: Start Power of 7', placeAt:{computer:'This page is only on your computer. Nobody else sees it unless you share it.', team:'The team\'s page: it holds only what each member agreed to share.'},
+    path:['Team name','First profile','First idea','Private team repository','A second member','Ownership agreement','First customer who paid or committed'], pathOf:function(a, b){ return a + ' of ' + b + ' in place'; },
+    detail:'Each idea, step by step', problem:'Problem', risk:'Riskiest assumption', pass:'To pass this stage', rest:'All stages and their checks', docs:'Documents', talk:'Being discussed', record:'Idea record', own:'Ownership agreement', needNow:'needed now', byStage:function(n){ return 'later, in stage ' + n; }, join:'Joining the team', joinSteps:['Short profile','Accepted','Access and skills','Profile shared','First week: one weekly message, and a role or a task'], nextStep:'next step',
+    tests:[['Who has the problem is named','One real case is described','The riskiest assumption is written down'],['Talks with people who have the problem are summarised','Someone paid, pre-ordered or committed in writing','Ownership and revenue are agreed in writing'],['A real potential customer has used it','It solves the problem from stage 1','The cost of serving one customer is estimated'],['A customer paid the agreed price','What was promised was delivered','The team knows where that customer came from'],['Customers paid in more than one period','Income covers the running costs','Someone other than the lead can run a normal week']],
+    questions:'Questions to answer', everyone:'The whole team', answerHow:'To answer: attach this page to a new chat with Claude and write your answer.',
     who:'Who is working on what', lead:'Lead', helper:'Helper', challenger:'Challenger', proposed:'Proposed (not yet agreed)', table:'Show as a table',
     stages:['Idea','Validation','Build','First revenue','Repeat'], ideas:'Ideas by stage', checks:function(n){ return n + ' of 15 checks met'; }, noOwn:'Ownership not agreed',
     paused:'Paused', stopped:'Stopped', next:'Next', cover:'Who can lead what', gap:'No one has evidence yet', member:'Member',
-    members:'Members', brings:'Brings', needs:'Needs', hours:'hours a week', over:'over what was offered', incl:'includes proposed roles', unknown:'Hours unknown',
+    members:'Members', brings:'Brings', needs:'Needs', hours:'hours a week', over:'over what was offered', incl:'includes proposed roles',
     promises:'Open promises', strength:'Team strength', customers:'Customers', level:{paid:'Paid', committed:'Committed', none:'No one has paid or committed yet'}, ago:function(n){ return n === 0 ? 'today' : n + (n === 1 ? ' day ago' : ' days ago'); }, check:'30-day check', left:function(n){ return n < 0 ? 'due: change the idea, pause it or stop it' : n + (n === 1 ? ' day left' : ' days left'); },
     stale:function(n){ return 'Out of date: the newest record is ' + n + ' days old. Send this week\'s messages, then refresh.'; }, hidden:'The percentage is hidden because the records are old.', people:function(n){ return 'Members: ' + n + '. A team can start with one person and grow when it needs to; 7 is a direction, not a requirement.'; },
-    means:'Measures how much of what a team needs is on record today. It does not measure talent or the chance of success, and is never worked out for one person.', basis:function(n){ return 'average of ' + n + ' of 7 measures'; }, nodata:'No data yet', weakest:'Strengthen first', move:'Best next move (suggestion)',
+    means:'Measures how much of what a team needs is on record today. It does not measure talent or the chance of success, and is never worked out for one person.', basis:function(n){ return 'average of ' + n + ' of 7 measures'; }, weakest:'Strengthen first', move:'Next steps (suggested)',
     m:['Ideas with a customer who paid or committed','Stages covered by evidence','Stages covered by two people','Members within their time','Promises kept','Needs of the ideas covered','Ideas with an ownership agreement'], needs2:'What the ideas need', kind:{skill:'Skill', experience:'Experience', field:'Field of work'}, covered:'Covered', open:'Nobody yet', until:'Committed until', limits:'Limits', spent:'Hours spent last week', need:'Need', type:'Kind', none:'None', role:'Role', idea:'Idea', due:'By',
     more:function(n){ return 'Show ' + n + ' more'; }, thoughts:'Who thought of what', thoughtCol:'Thought', became:'What became of it', withClaude:'(with Claude)', thought:{gap:'Gap', doubt:'Doubt', solution:'Solution', cheaper:'Cheaper way', test:'Test', link:'Link'}, state:{'new':'New', testing:'Testing', used:'Used', dropped:'Dropped'},
-    studies:'What has been studied', pages:['Problem','Today','Customers','Risks','Solution','Costs','Running'], sure:{high:'Sure', medium:'Fairly sure', low:'Not sure'},
+    pages:['Problem','Current situation','Customers','Risks','Solution','Costs','Running'], sure:{high:'Sure', medium:'Fairly sure', low:'Not sure'},
     helpers:'People who can help', who2:'Who', through:'Through', helps:'Can help with', stateCol:'State', hstate:{idea:'Idea', asked:'Asked', helped:'Helped', later:'Not now'},
     decisions:'Decisions', decision:'Decision', decided:'Date', review:'Review on', happened:'What happened', ways:'How we work',
     welcome:'Welcome', only:'This page was made for you only, so please do not pass it on. It holds what the team agreed to show at this step, not everything.', whyYou:'Why we invited you', know:'What to know before you decide', firstTask:'Suggested first task', later:'What we will show you later',
@@ -141,7 +105,7 @@
   };
   document.documentElement.lang = ar ? 'ar' : 'en';
   document.documentElement.dir = ar ? 'rtl' : 'ltr';
-  document.title = T.map + ' · ' + D.team;
+  document.title = T.map + (D.team ? ' · ' + D.team : '');
 
   var members = D.members || [], projects = D.projects || [], promises = D.promises || [];
   var guest = D.guest; /* a page for one new person: shows only what is in the data, and no empty sections */
@@ -165,24 +129,25 @@
   function add(id, title, kids){ parts[id] = section(title, kids); }
 
   var app = document.getElementById('app');
-  app.appendChild(el('h1', {}, (guest ? T.welcome + ' ' + guest.name : T.map) + ' · ' + D.team));
+  app.appendChild(el('h1', {}, (guest ? T.welcome + ' ' + guest.name : T.map) + (D.team ? ' · ' + D.team : '')));
   if (guest) app.appendChild(el('div', {'class':'banner'}, T.only));
-  app.appendChild(el('div', {'class':'muted'}, T.updated + ' ' + D.updated + (D.updatedBy ? ' ' + T.by + ' ' + D.updatedBy : '')));
+  if (D.updated) app.appendChild(el('div', {'class':'muted'}, T.updated + ' ' + D.updated + (D.updatedBy ? ' ' + T.by + ' ' + D.updatedBy : '')));
   if (D.sources) app.appendChild(el('div', {'class':'muted small'}, D.sources));
-  if (D.sample) app.appendChild(el('div', {'class':'banner'}, T.sample));
+  if (!guest && T.placeAt[D.place]) app.appendChild(el('div', {'class':'small'}, T.placeAt[D.place]));
 
   /* customers first; ages are counted from the day the page is opened */
   function age(d){ var t = Date.parse(d + 'T00:00:00'); var now = new Date(); now.setHours(0, 0, 0, 0); return isNaN(t) ? null : Math.round((now - t) / 864e5); }
-  var old = age(D.lastRecord || D.updated), stale = !D.sample && old !== null && old > 14;
+  var old = age(D.lastRecord || D.updated), stale = old !== null && old > 14;
   if (stale) app.appendChild(el('div', {'class':'banner'}, '⚠ ' + T.stale(old)));
+  function team2(p){ var ids = {}; (p.roles || []).forEach(function(r){ ids[r.member] = 1; }); return Object.keys(ids).length > 1; }
   function hasProof(p){ return p.proof && (p.proof.level === 'paid' || p.proof.level === 'committed'); }
-  add('customers', T.customers, projects.filter(function(p){ return p.status === 'active'; }).map(function(p){
+  if (projects.some(function(p){ return p.status === 'active'; })) add('customers', T.customers, projects.filter(function(p){ return p.status === 'active'; }).map(function(p){
     var ok = hasProof(p), days = ok ? age(p.proof.date) : null, left = p.check30 && !ok ? age(p.check30) : null;
     return el('div', {'class':'idea'}, [el('strong', {}, p.name),
       el('div', {'class':ok ? '' : 'warn'}, (ok ? '✓ ' : '⚠ ') + T.level[ok ? p.proof.level : 'none'] + (ok && p.proof.what ? ': ' + p.proof.what : '')),
       days !== null && days >= 0 ? el('div', {'class':'muted small'}, T.ago(days)) : '',
       left !== null ? el('div', {'class':left >= 0 ? 'warn small' : 'muted small'}, T.check + ': ' + T.left(-left - (left >= 0 ? 1 : 0))) : '']);
-  }).concat(projects.some(function(p){ return p.status === 'active'; }) ? [] : [el('div', {'class':'muted'}, T.none)]));
+  }));
 
   /* 0. team strength: counts from the records, never per person */
   var act = projects.filter(function(p){ return p.status === 'active'; });
@@ -195,21 +160,42 @@
     [count(timed, function(m){ return Math.max(load(m.id), m.spent || 0) <= m.hours; }), timed.length],
     D.kept ? [D.kept.done, D.kept.due] : [0, 0],
     [count(needs, function(x){ return x.n.covered; }), needs.length],
-    [count(act, function(p){ return p.ownershipAgreed; }), act.length]];
+    [count(act, function(p){ return team2(p) && p.ownershipAgreed; }), count(act, team2)]];
   var known = measures.filter(function(x){ return x[1] > 0; });
   function pct(x){ return Math.round(x[0] / x[1] * 100); }
   var total = known.length ? Math.round(known.reduce(function(s, x){ return s + x[0] / x[1] * 100; }, 0) / known.length) : 0;
   var low = known.length ? Math.min.apply(null, known.map(pct)) : 100;
-  add('strength', T.strength, [
+  /* what is in place, in one line, until everything is */
+  if (!guest) (function(){
+    var done = [!!D.team, members.some(function(m){ return (m.built || []).length || (m.profile || []).length || m.hours; }), projects.length > 0,
+      D.place === 'team', members.length > 1, act.some(team2) && act.filter(team2).every(function(p){ return p.ownershipAgreed; }), projects.some(hasProof)];
+    var n = count(done, function(x){ return x; });
+    if (n && n < done.length) app.appendChild(el('div', {'class':'path small'}, [el('strong', {}, T.pathOf(n, done.length))].concat(done.map(function(ok, i){
+      return el('span', {'class':ok ? 'yes' : 'muted'}, (ok ? '✓ ' : '○ ') + T.path[i]);
+    }))));
+  })();
+
+  /* a team number, so only once there are two members and an active idea */
+  if (act.length && members.length > 1) add('strength', T.strength, [
     stale ? el('div', {'class':'warn'}, T.hidden) : el('div', {}, [el('strong', {'class':'total'}, '\u2066' + total + '%\u2069'), el('span', {'class':'muted small'}, ' ' + T.basis(known.length))]),
     el('div', {'class':'small'}, T.people(members.length)),
-    el('div', {'class':'cards'}, measures.map(function(x, i){
-      var has = x[1] > 0, weak = has && low < 100 && pct(x) === low, fill = el('i'); fill.style.width = has ? pct(x) + '%' : '0';
+    el('div', {'class':'cards'}, measures.map(function(x, i){ return [x, i]; }).filter(function(y){ return y[0][1] > 0; }).map(function(y){
+      var x = y[0], i = y[1], weak = low < 100 && pct(x) === low, fill = el('i'); fill.style.width = pct(x) + '%';
       return el('div', {'class':'idea small'}, [el('div', {}, T.m[i]), el('div', {'class':weak ? 'bar over' : 'bar'}, fill),
-        el('div', {'class':weak ? 'warn' : 'muted'}, has ? '\u2066' + x[0] + ' / ' + x[1] + '\u2069' + (weak ? ' · ' + T.weakest : '') : T.nodata)]);
+        el('div', {'class':weak ? 'warn' : 'muted'}, '\u2066' + x[0] + ' / ' + x[1] + '\u2069' + (weak ? ' · ' + T.weakest : ''))]);
     })),
     el('p', {'class':'muted small'}, T.means)]);
-  if (!stale && D.suggestion && D.suggestion.move) add('move', T.move, [el('strong', {}, D.suggestion.move), el('div', {'class':'muted small'}, D.suggestion.why || '')]);
+
+  /* next steps and open questions: on the page from the first day */
+  var best = !stale && D.suggestion && D.suggestion.move ? D.suggestion : null;
+  if (best || (D.steps || []).length) add('move', T.move, [
+    best ? el('div', {'class':'idea'}, [el('strong', {}, best.move), el('div', {'class':'muted small'}, best.why || '')]) : '',
+    (D.steps || []).length ? el('ol', {}, D.steps.map(function(s){
+      return el('li', {}, [s.what, el('span', {'class':'muted small'}, [s.who ? name(s.who) : '', s.by || '', s.why || ''].filter(Boolean).map(function(x){ return ' · ' + x; }).join(''))]);
+    })) : '']);
+  if ((D.questions || []).length) add('questions', T.questions, [el('ol', {}, D.questions.map(function(q){
+    return el('li', {}, [q.ask, el('span', {'class':'muted small'}, (q.who || members.length > 1 ? ' · ' : '') + (q.who ? name(q.who) : members.length > 1 ? T.everyone : '') + (q.idea ? ' · ' + q.idea : '') + (q.why ? ' · ' + q.why : ''))]);
+  })), el('div', {'class':'muted small'}, T.answerHow)]);
 
   /* 1. members on one side, ideas on the other, one line per role */
   var live = projects.filter(function(p){ return p.status !== 'stopped'; });
@@ -260,7 +246,7 @@
     return live.some(function(p){ return p.status === 'active' && (p.roles || []).some(function(r){ return r.member === id && !r.agreed; }); });
   }
   members.forEach(function(m, i){
-    node(m.id, mx, y(i, members.length), m.name, m.hours ? line(frac(committed(m.id), m.hours) + ' ' + T.hours) : T.unknown, side);
+    node(m.id, mx, y(i, members.length), m.name, m.hours ? line(frac(committed(m.id), m.hours) + ' ' + T.hours) : '', side);
   });
   live.forEach(function(p, i){
     node('p' + i, px, y(i, live.length), p.name, T.stages[p.stage - 1] || '', -side);
@@ -278,19 +264,65 @@
   live.forEach(function(p){ (p.roles || []).forEach(function(r){
     roleRows.push([p.name, name(r.member), (T[r.role] || r.role) + (r.agreed ? '' : ' · ' + T.proposed), r.hours || '']);
   }); });
-  add('who', T.who, [legend, el('div', {'class':'scroll'}, svg),
+  if (roleRows.length) add('who', T.who, [legend, el('div', {'class':'scroll'}, svg),
     el('details', {}, [el('summary', {'class':'small muted'}, T.table), table([T.idea, T.member, T.role, T.hours], roleRows)])]);
 
-  /* 2. ideas by stage */
-  add('ideas', T.ideas, el('div', {'class':'scroll'}, el('div', {'class':'stages'}, T.stages.map(function(s, i){
+  /* 1b. each idea: stage, checks, documents and what is being discussed */
+  function met(p, k){ return !!(p.checks && p.checks[k]); }
+  function checksOf(p){ return p.checks ? Object.keys(p.checks).filter(function(k){ return p.checks[k]; }).length : (p.checksMet || 0); }
+  function tests(p, s){ return el('ul', {'class':'plain'}, T.tests[s].map(function(words, i){
+    var k = (s + 1) + '.' + (i + 1), ok = met(p, k);
+    return el('li', {'class':ok ? '' : 'muted'}, (p.checks ? (ok ? '✓ ' : '○ ') : '· ') + ((p.checkWords || {})[k] || words) + (ok && p.checks[k] !== true ? ': ' + p.checks[k] : ''));
+  })); }
+  function open_(label, url){ return /^https:\/\//.test(url || '') ? el('a', {href:url, rel:'noopener', target:'_blank'}, label) : label; }
+  function docs(p){
+    var due = [1, 1, 2, 2, 3, 3, 5], list = [[T.record, 1, true, '', p.link]];
+    T.pages.forEach(function(x, i){ var g = (p.pages || {})[String(i + 1)]; list.push([x, due[i], !!g, g ? [T.sure[g.sure], g.answer, g.by ? name(g.by) : ''].filter(Boolean).join(' · ') : '', g && g.link]); });
+    if (team2(p)) list.push([T.own, 2, !!p.ownershipAgreed, '', '']);
+    list.sort(function(x, y){ return x[1] - y[1]; });
+    return el('ul', {'class':'plain'}, list.map(function(d){
+      var now = !d[2] && d[1] <= p.stage;
+      return el('li', {'class':d[2] ? '' : now ? 'warn' : 'muted'}, [d[2] ? '✓ ' : now ? '⚠ ' : '○ ', open_(d[0], d[4]), d[2] ? (d[3] ? ': ' + d[3] : '') : ' · ' + (now ? T.needNow : T.byStage(d[1]))]);
+    }));
+  }
+  if (!guest && live.length) add('detail', T.detail, live.map(function(p){
+    var talk = (D.thoughts || []).filter(function(t){ return t.idea === p.name && (t.state === 'new' || t.state === 'testing'); }).map(function(t){ return t.what + ' · ' + (t.by || []).map(name).join(ar ? '، ' : ', ') + ' · ' + T.state[t.state]; })
+      .concat((D.questions || []).filter(function(q){ return q.idea === p.name; }).map(function(q){ return q.ask + (q.who ? ' · ' + name(q.who) : ''); }));
+    return el('div', {'class':'idea'}, [el('h3', {}, p.name),
+      p.status !== 'active' ? el('div', {'class':'warn small'}, T[p.status] || p.status) : '',
+      el('div', {'class':'path small'}, T.stages.map(function(s, i){
+        var n = i + 1, all = [1,2,3].every(function(c){ return met(p, n + '.' + c); }), here = p.stage === n;
+        return el('span', {'class':here ? 'here' : n < p.stage ? '' : 'muted'}, (all ? '✓ ' : here ? '● ' : n < p.stage && p.checks ? '⚠ ' : n < p.stage ? '· ' : '○ ') + n + '. ' + s);
+      })),
+      el('div', {'class':'muted small'}, T.checks(checksOf(p))),
+      p.problem ? el('div', {}, T.problem + ': ' + p.problem) : '', p.risk ? el('div', {}, T.risk + ': ' + p.risk) : '', p.next ? el('div', {}, T.next + ': ' + p.next) : '',
+      el('div', {'class':'cards'}, [
+        el('div', {'class':'small'}, [el('h4', {}, T.pass), tests(p, p.stage - 1)]),
+        el('div', {'class':'small'}, [el('h4', {}, T.docs), docs(p)]),
+        talk.length ? el('div', {'class':'small'}, [el('h4', {}, T.talk), el('ul', {'class':'plain'}, talk.map(function(x){ return el('li', {}, x); }))]) : '']),
+      el('details', {}, [el('summary', {'class':'small muted'}, T.rest), el('div', {'class':'cards'}, T.stages.map(function(s, i){ return el('div', {'class':'small'}, [el('h4', {}, (i + 1) + '. ' + s), tests(p, i)]); }))])]);
+  }));
+
+  /* 1c. members still joining; nobody who has not been accepted ever appears here */
+  var joining = members.filter(function(m){ return m.joining && m.joining.length < 5; });
+  if (!guest && joining.length) add('join', T.join, joining.map(function(m){
+    var next = [1,2,3,4,5].filter(function(n){ return m.joining.indexOf(n) < 0; })[0];
+    return el('div', {'class':'idea'}, [el('h3', {}, m.name), el('ul', {'class':'plain small'}, T.joinSteps.map(function(s, i){
+      var ok = m.joining.indexOf(i + 1) >= 0;
+      return el('li', {'class':ok || next === i + 1 ? '' : 'muted'}, (ok ? '✓ ' : '○ ') + (i + 1) + '. ' + s + (next === i + 1 ? ' · ' + T.nextStep : ''));
+    }))]);
+  }));
+
+  /* 2. ideas by stage: the overview, once there is more than one */
+  if (guest ? projects.length : projects.length > 1 || (projects.length && !live.length)) add('ideas', T.ideas, el('div', {'class':'scroll'}, el('div', {'class':'stages'}, T.stages.map(function(s, i){
     return el('div', {'class':'col'}, [el('h3', {}, (i + 1) + '. ' + s)].concat(
       projects.filter(function(p){ return p.stage === i + 1; }).map(function(p){
-        var fill = el('i'); fill.style.width = Math.min(100, (p.checksMet || 0) / 15 * 100) + '%';
+        var fill = el('i'); fill.style.width = Math.min(100, checksOf(p) / 15 * 100) + '%';
         return el('div', {'class':'idea small'}, [
           el('strong', {}, p.name), guest && p.about ? el('div', {}, p.about) : '',
-          p.checksMet == null && guest ? '' : el('div', {}, [el('div', {'class':'bar'}, fill), el('div', {'class':'muted'}, T.checks(p.checksMet || 0))]),
+          p.checksMet == null && !p.checks && guest ? '' : el('div', {}, [el('div', {'class':'bar'}, fill), el('div', {'class':'muted'}, T.checks(checksOf(p)))]),
           p.status && p.status !== 'active' ? el('div', {'class':'warn'}, T[p.status] || p.status) : '',
-          p.ownershipAgreed || (guest && p.ownershipAgreed == null) ? '' : el('div', {'class':'warn'}, '⚠ ' + T.noOwn),
+          p.ownershipAgreed || (guest ? p.ownershipAgreed == null : !team2(p)) ? '' : el('div', {'class':'warn'}, '⚠ ' + T.noOwn),
           p.next ? el('div', {}, T.next + ': ' + p.next) : ''
         ]);
       })));
@@ -313,7 +345,7 @@
     var any = members.some(function(m){ return (m.evidence || {})[String(i + 1)]; });
     return el('td', {'class':'warn small'}, any ? '' : '⚠ ' + T.gap);
   })));
-  add('cover', T.cover, el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, coverHead)].concat(coverRows, [gapRow]))));
+  if (members.some(function(m){ return Object.keys(m.evidence || {}).length; })) add('cover', T.cover, el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, coverHead)].concat(coverRows, [gapRow]))));
 
   /* 4. members, each with the full profile they shared and their part in the ideas */
   function list(items){ return el('ul', {}, items.map(function(t){ return el('li', {}, t); })); }
@@ -334,7 +366,7 @@
     if (due.length) row(T.promises, list(due));
     return rows.length ? el('details', {}, [el('summary', {}, T.full), el('dl', {}, rows)]) : '';
   }
-  add('members', T.members, el('div', {'class':'cards'}, members.map(function(m){
+  if (members.length) add('members', T.members, el('div', {'class':'cards'}, members.map(function(m){
     var used = committed(m.id), over = m.hours && Math.max(used, m.spent || 0) > m.hours;
     var fill = el('i'); fill.style.width = m.hours ? Math.min(100, used / m.hours * 100) + '%' : '0';
     return el('div', {'class':'idea small', id:'member-' + m.id}, [
@@ -344,17 +376,16 @@
       m.limits ? el('div', {}, T.limits + ': ' + m.limits) : '',
       m.until ? el('div', {}, T.until + ': ' + m.until) : '',
       m.spent != null ? el('div', {}, T.spent + ': ' + m.spent) : '',
-      guest && !m.hours ? '' : el('div', {'class':over ? 'bar over' : 'bar'}, fill),
-      guest && !m.hours ? '' : el('div', {'class':over ? 'warn' : 'muted'}, m.hours ? (over ? '⚠ ' : '') + frac(used, m.hours) + ' ' + T.hours + (over ? ' · ' + T.over : '') + (proposed(m.id) ? ' · ' + T.incl : '') : T.unknown),
+      !m.hours ? '' : el('div', {'class':over ? 'bar over' : 'bar'}, fill),
+      !m.hours ? '' : el('div', {'class':over ? 'warn' : 'muted'}, (over ? '⚠ ' : '') + frac(used, m.hours) + ' ' + T.hours + (over ? ' · ' + T.over : '') + (proposed(m.id) ? ' · ' + T.incl : '')),
       fullProfile(m)
     ]);
   })));
 
   /* 5. open promises */
   var open = promises.filter(function(p){ return !p.done; }).sort(function(a, b){ return String(a.by).localeCompare(String(b.by)); });
-  add('promises', T.promises, open.length
-    ? table([T.member, '', T.due], open.map(function(p){ return [name(p.member), p.what, p.by || '']; }))
-    : el('div', {'class':'muted'}, T.none));
+  if (open.length) add('promises', T.promises,
+    table([T.member, '', T.due], open.map(function(p){ return [name(p.member), p.what, p.by || '']; })));
 
   /* 6. thinking: who thought of what, what has been studied, who could help, what was decided */
   function newest(list){ return (list || []).slice().sort(function(a, b){ return String(b.date || '').localeCompare(String(a.date || '')); }); }
@@ -368,13 +399,6 @@
       el('td', {'class':t.state === 'new' ? 'warn' : t.state === 'dropped' ? 'muted' : ''}, word(T.state, t.state) + (t.result ? ': ' + t.result : ''))];
   });
   if (thoughts.length) add('thoughts', T.thoughts, folded([T.idea, T.thoughtCol, T.member, T.type, T.became], thoughts, 8));
-
-  var studied = projects.filter(function(p){ return p.status === 'active' && p.pages; });
-  if (studied.length) add('studies', T.studies, el('div', {'class':'scroll'}, el('table', {}, [el('tr', {}, [el('th', {}, T.idea)].concat(T.pages.map(function(x){ return el('th', {}, x); })))].concat(
-    studied.map(function(p){ return el('tr', {}, [el('th', {}, p.name)].concat(T.pages.map(function(x, i){
-      var g = p.pages[String(i + 1)];
-      return el('td', {'class':g ? 'small' : 'muted small'}, g ? [el('strong', {}, '✓ ' + T.sure[g.sure]), g.answer ? el('div', {}, g.answer) : '', el('div', {'class':'muted'}, name(g.by))] : '–');
-    }))); })))));
 
   if ((D.helpers || []).length) add('helpers', T.helpers, table([T.idea, T.who2, T.through, T.helps, T.stateCol], D.helpers.map(function(h){
     return [h.idea || '', h.who, name(h.through), h.helps || '', el('td', {'class':h.state === 'helped' ? 'yes' : ''}, word(T.hstate, h.state) + (h.next ? ': ' + h.next : ''))];
@@ -396,24 +420,25 @@
   }), 8));
 
   /* 6c. try a combination: nothing is saved, the text goes back to Claude */
-  if (!guest && act.length && members.length) (function(){
+  if (!guest && act.length && members.length > 1) (function(){
     var pick = {}, cells = [], box = el('div'), text = el('textarea', {readonly:'', 'aria-label':T.copy});
-    var kinds = ['lead','helper','challenger'];
-    function now(p, id){ var r = (p.roles || []).filter(function(x){ return x.member === id; })[0]; return r || null; }
-    function hoursFor(p, id, role){ var r = now(p, id); return r && r.role === role && r.hours ? r.hours : {lead:4, helper:2, challenger:1}[role]; }
-    function fillIn(){ act.forEach(function(p, i){ members.forEach(function(m){ var r = now(p, m.id); pick[i + '|' + m.id] = r ? r.role : ''; }); }); cells.forEach(function(c){ c.s.value = pick[c.k]; }); }
+    var kinds = ['lead','helper','challenger','helper+challenger'];
+    function now(p, id){ return (p.roles || []).filter(function(x){ return x.member === id; }); }
+    function hoursFor(p, id, roles){ return roles.split('+').reduce(function(s, role){ var r = now(p, id).filter(function(x){ return x.role === role; })[0]; return s + (r && r.hours ? r.hours : {lead:4, helper:2, challenger:1}[role]); }, 0); }
+    function words(v){ return v.split('+').map(function(r){ return T[r]; }).join(' + '); }
+    function fillIn(){ act.forEach(function(p, i){ members.forEach(function(m){ var has = now(p, m.id).map(function(x){ return x.role; }); pick[i + '|' + m.id] = kinds.indexOf(has.join('+')) >= 0 ? has.join('+') : has.length > 1 && has.indexOf('lead') < 0 ? 'helper+challenger' : has.indexOf('lead') >= 0 ? 'lead' : ''; }); }); cells.forEach(function(c){ c.s.value = pick[c.k]; }); }
     function show(){
       box.textContent = ''; var lines = [];
       act.forEach(function(p, i){
         var on = members.filter(function(m){ return pick[i + '|' + m.id]; }), warn = [];
-        function has(role){ return on.filter(function(m){ return pick[i + '|' + m.id] === role; }); }
+        function has(role){ return on.filter(function(m){ return pick[i + '|' + m.id].split('+').indexOf(role) >= 0; }); }
         if (has('lead').length !== 1) warn.push(has('lead').length ? T.twoLeads : T.noLead);
         if (!has('challenger').length) warn.push(T.noChallenger);
         var miss = (p.needs || []).filter(function(n){ return n.by ? !n.by.some(function(id){ return pick[i + '|' + id]; }) : !n.covered; }).map(function(n){ return n.what; });
         if (miss.length) warn.push(T.uncovered + ': ' + miss.join(ar ? '، ' : ', '));
         on.forEach(function(m){ if ((p.interest || {})[m.id] === 'no') warn.push(m.name + ': ' + T.saidNo); });
         box.appendChild(el('div', {'class':'idea small'}, [el('strong', {}, p.name)].concat(warn.length ? warn.map(function(w){ return el('div', {'class':'warn'}, '⚠ ' + w); }) : [el('div', {}, '✓ ' + T.good)])));
-        lines.push(p.name + ': ' + (on.map(function(m){ return m.name + ' (' + T[pick[i + '|' + m.id]] + ')'; }).join(ar ? '، ' : ', ') || T.none));
+        lines.push(p.name + ': ' + (on.map(function(m){ return m.name + ' (' + words(pick[i + '|' + m.id]) + ')'; }).join(ar ? '، ' : ', ') || T.none));
       });
       members.forEach(function(m){
         var mine = act.map(function(p, i){ return [p, pick[i + '|' + m.id]]; }).filter(function(x){ return x[1]; });
@@ -428,7 +453,7 @@
     var rows = members.map(function(m){
       return el('tr', {}, [el('th', {}, m.name)].concat(act.map(function(p, i){
         var k = i + '|' + m.id, wish = (p.interest || {})[m.id];
-        var s = el('select', {'aria-label':m.name + ' · ' + p.name}, [el('option', {value:''}, '–')].concat(kinds.map(function(r){ return el('option', {value:r}, T[r]); })));
+        var s = el('select', {'aria-label':m.name + ' · ' + p.name}, [el('option', {value:''}, '–')].concat(kinds.map(function(r){ return el('option', {value:r}, words(r)); })));
         s.addEventListener('change', function(){ pick[k] = s.value; show(); }); cells.push({k:k, s:s});
         return el('td', {}, [s, el('div', {'class':'muted small'}, wish ? T.wants + ': ' + (T.wish[wish] || wish) : T.notAsked)]);
       })));
@@ -448,9 +473,7 @@
     if (guest.task) g.push(el('h3', {}, T.firstTask), el('p', {}, guest.task));
     if ((guest.later || []).length) g.push(el('h3', {}, T.later), list(guest.later));
     add('welcome', T.whyYou, g);
-    ['customers','strength','move','who','cover','promises','helpers','decisions','ways'].forEach(function(k){ delete parts[k]; });
-    if (!members.length) delete parts.members;
-    if (!projects.length) delete parts.ideas;
+    ['customers','strength','move','questions','who','cover','promises','helpers','decisions','ways'].forEach(function(k){ delete parts[k]; });
   }
 
   /* 7. the team's own sections: text, a list or a table */
@@ -462,7 +485,7 @@
 
   /* 8. the team's order. Customers can move but not be hidden. */
   var L = D.layout || {}, hide = (L.hide || []).filter(function(k){ return k !== 'customers'; });
-  var usual = ['welcome','customers','strength','move','built','who','combine','ideas','thoughts','helpers','needs','studies','cover','members','promises','decisions','ways'];
+  var usual = ['welcome','customers','move','questions','detail','join','strength','built','who','combine','ideas','thoughts','helpers','needs','cover','members','promises','decisions','ways'];
   var nav = app.appendChild(el('nav', {'class':'small'}));
   (L.order || []).concat(usual, Object.keys(parts)).forEach(function(k){
     if (parts[k] && hide.indexOf(k) < 0) {
@@ -471,6 +494,7 @@
     }
     delete parts[k];
   });
+  if (!app.querySelector('section')) app.appendChild(section(D.team || T.map, el('p', {}, T.empty)));
 })();
 </script>
 </body>

@@ -20,7 +20,7 @@ Each page has one writer, and nobody writes two at once. Suggest the writer from
 
 ## Thinking a page through
 
-Take the earliest page still missing, unless a check of the current stage needs a later one. If the project record already answers a page, leave it. Aim for about ten minutes, one question at a time:
+Take the earliest page that is still missing and that nobody is writing, unless a check of the current stage needs a later one. If the project record already answers a page, leave it. Aim for about ten minutes, one question at a time:
 
 1. **Their view first.** Ask what they think, and how sure they are, before you give a view or show anyone else's. Otherwise everyone repeats the first answer.
 2. **Then challenge it.** Pick the two that matter most: What is nobody looking at? What would prove this wrong? Is there a simpler or cheaper way to the same result? What would a customer say to this?

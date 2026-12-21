@@ -2,10 +2,10 @@
 
 ## Private until shared
 
-Whatever a member tells you starts as **only for them**. It becomes a team fact only when they choose to share it.
+Whatever a member tells you starts as **only for them**, and every record is first saved **on their own computer**. It becomes a team fact only when they say yes to sharing that exact text. `sharing.md` has the folders, the steps and the team repository.
 
 - **Ask before anything goes into a record:** "Share with the team, or only for you?" / "نشاركها مع الفريق ولا ليك إنت بس؟" For a profile, ask line by line where they hesitate; for a contribution or task, once for the whole text.
-- **Only for them** means you may use it to answer them, in their own chat. Never put it, or a hint of it, in a record, a map, a brief or a message to others, not even as a reason ("she is busy for a personal reason"). If they want it kept, give them `my-notes.md` to store on their own device, never in the shared space.
+- **Only for them** means you may use it to answer them, in their own chat. Never put it, or a hint of it, in a record, a map, a brief or a message to others, not even as a reason ("she is busy for a personal reason"). If they want it kept, give them `my-notes.md` for `only-mine/` on their own computer, never in the shared space.
 - **No assumptions.** What you infer is a question to ask them, not a fact. If nobody confirmed it, leave it out or write that it is not known.
 - **Other people:** use what they shared in the records. If a member tells you something about someone else, do not record it; that person decides. The one exception is someone outside who could help, described without a name, as `people.md` says.
 - **Say when sharing would help.** If something they keep private would clearly help the team, tell them so, to them only and once: what it would change, and a wording that gives away less ("I can take less work after June"). They decide.
@@ -21,7 +21,7 @@ Settle this before you give any upload steps, and before you write anything ther
 
 ## What gets recorded
 
-A team needs only three: **profile, weekly message and project**. Use the others when there is a reason: a session record if you meet, a decision record for a big choice, a separate contribution for work worth keeping on its own. Folders are made when the first file goes in.
+The file names below are the same on the member's computer (in `only-mine/`, and in `shared/` once shared) and in the shared space. "Who sees it" applies after it is shared. A team needs only three: **profile, weekly message and project**. Use the others when there is a reason: a session record if you meet, a decision record for a big choice, a separate contribution for work worth keeping on its own. Folders are made when the first file goes in.
 
 | Record | Who writes it | When | Who sees it | File |
 |---|---|---|---|---|
@@ -34,8 +34,8 @@ A team needs only three: **profile, weekly message and project**. Use the others
 | Decision | Whoever leads the decision | For decisions that are hard to undo or costly (see `decisions.md`) | Members | `decisions/YYYY-MM-DD-short-title.md` |
 | Skill feedback | Any member | When a skill got in the way or missed something | Members | `feedback/YYYY-MM-DD-name-short-title.md` |
 | Team settings | The contact | When the team starts or changes | Members | `team.md` |
-| Private notes | The member | If they want them | Only that member | `my-notes.md`, never in the shared space |
-| Team map | Whoever refreshes it, using the map skill | After profiles, projects or promises change | Members | `team-map.html` (one file, replaced each time) |
+| Private notes | The member | If they want them | Only that member | `only-mine/my-notes.md`, never in the shared space |
+| Team page (the map) | Whoever changed something, with any of the skills | From the first conversation, then after every change | Members | `team-map.html` (one file, replaced each time) |
 | Candidate review | The contact | On receiving a profile | The contact only | Outside the shared space |
 
 ## Rules
@@ -69,7 +69,7 @@ The skills are a starting point. Each team should shape them, and what one team 
 3. **Apply it.** Write it under "How we work" / "كيف نعمل" in the `team.md` at the top of the shared space, as one plain sentence. Every skill reads that file first, so it works for everyone at once with nothing to reinstall. Members without a shared space get the new `team.md` as a file. The contact makes the edit after the team agrees.
 4. **Pass it on.** If it would help any team, offer the contact a short text to post as an issue on the public Power of 7 page. It holds no names, team, idea or customer, and they read it and post it themselves.
 
-Where a step in a skill says something different, "How we work" wins, in every skill and record. It can change wording, order, timing, the map, the steps for newcomers and what is recorded. It can never switch off the sharing rules, the private-space check, or the stop on taking money before ownership is agreed: if it says so, tell the contact and keep the rule.
+Where a step in a skill says something different, "How we work" wins, in every skill and record. It can change wording, order, timing, the map, the steps for newcomers and what is recorded. It can never switch off the sharing rules, allow sharing without a yes each time, the private-space check, or the stop on taking money before ownership is agreed: if it says so, tell the contact and keep the rule.
 
 **New versions.** `team.md` in the skill files ends with their version, and the start page shows the team's current one. If the skill's own is older, say so once and point to the start page. When the contact makes new files, they replace the five files, change the number on the start page, and say so in the next brief.
 

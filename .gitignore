@@ -5,6 +5,8 @@ __pycache__/
 # Private team files. They never belong in this public repository.
 *.local.md
 skills/*/references/team.md
+/only-mine/
+/shared/
 /members/
 /contributions/
 /sessions/

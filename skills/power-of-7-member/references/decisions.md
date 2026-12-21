@@ -9,10 +9,11 @@ Take the first of these that is true. It is what holds the team back most:
 1. Private information is somewhere it should not be.
 2. Money is about to come in, or already has, and ownership is not agreed in writing.
 3. Someone has more work than the time or limits they gave, or a promise is overdue. If it is not the person asking, give only the recorded figures and suggest asking them; do not guess why.
-4. The 30-day check has come and no customer has paid or committed.
-5. The riskiest assumption has not been tested with a real customer.
-6. The current stage needs something nobody on the team has. Look first for one introduction (`people.md`).
-7. The next check of the stage has no evidence.
+4. A second person has joined, or is about to, and there is no team repository (`sharing.md`).
+5. The 30-day check has come and no customer has paid or committed.
+6. The riskiest assumption has not been tested with a real customer.
+7. The current stage needs something nobody on the team has. Look first for one introduction (`people.md`).
+8. The next check of the stage has no evidence.
 
 Then choose the smallest action that would change that. Prefer one that can be undone and that teaches something. Never give someone more hours than they have left. Do not repeat a suggestion they already heard in this chat, or one that is already a dated task that is not late: give the next one. If one missing fact would change the suggestion, ask for it first, one question. Stopping or waiting is a real option: say so when the evidence points there.
 

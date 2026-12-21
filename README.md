@@ -2,7 +2,7 @@
 
 **Two or three people, one real problem, one paying customer in 30 days.** These add-ons for Claude (called *skills*) help a small team think well together and stay on that path, in Arabic and English. What counts is not who works longest, but who spots the gap, finds the solution or sees a cheaper way.
 
-You need a Claude account and about 30 minutes. You do not need to know any code. **Start alone and keep everything on your own computer. You can add people and a shared folder later.**
+You need a Claude account and about 30 minutes. You do not need to know any code. **Start alone. Everything is kept on your own computer, and nothing reaches anyone else until you say yes to it.**
 
 **This page is public. Never write anything about your team here.**
 
@@ -31,7 +31,7 @@ Choose one `.skill` file, and repeat for all five. If Claude accepts only ZIP fi
 
 ### 3. Start
 
-Open a new chat and write **"Start Power of 7"**. Claude asks who you are, helps you write a one-page profile in about 10 minutes, and tells you the next step.
+Open a new chat and write **"Start Power of 7"**. Claude first explains what this is and how it works, and gives you **your team's page**: what is known so far, the next steps and the questions still open. It is almost empty on the first day and fills up as you go. Then Claude helps you write a short profile, in about 10 minutes.
 
 From here you can follow Claude. Claude does not carry anything over between chats, so when you open a new one, attach the files it is about.
 
@@ -39,19 +39,36 @@ From here you can follow Claude. Claude does not carry anything over between cha
 
 | When | Write to Claude | What happens |
 |---|---|---|
+| Day 1 | "Start Power of 7" | It explains how this works, makes your page and writes your profile with you |
 | Day 1 | "We have an idea" | It asks about the problem, and shows what the idea needs and the next step |
 | First days | "Let's study this idea" | One short page at a time. It asks what you think first, then challenges it |
 | Before building anything | Talk to five people who have the problem | For example, ask three shop owners how they handle it today and what it costs them |
+| At any stage | "What do we still have to write or discuss?" | The checks, documents and open questions of the stage you are in, and which to take first |
 | When you need a hand | "Who could help us?" | It finds the one introduction that matters now. That person need not join |
 | When you need a partner | "Invite someone" | See below |
 | In the first week with a partner | "Let's settle ownership" | It asks the questions one by one. It will not help collect money before you have agreed |
 | Every week, each member | "My week" | What you did, what you noticed, what is next. A few short replies |
 | Every week, one member | "Prepare the weekly session" | It puts everyone's thoughts side by side, with who could answer each |
 | With more people or ideas | "Who should work on which idea?" | Two different mixes to choose from, with what each would lack |
-| Any time | "Show the team map" | One page with customers, ideas, what is built, everyone's full profile and who thought of what |
+| Any time, from day 1 | "Show the team page" | What you have so far, the next steps and the questions to answer. For each idea: its stage, the documents it needs and what is being discussed. Later also customers, what is built and full profiles. Never sample data |
+| Before a second person joins | "Make our team repository" | It explains why you need one and helps you make it. See below |
+| Any time | "What have I shared?" | What the team can read, and what is only on your computer |
 | Day 30 | "Where are we?" | If nobody has paid or committed, change the idea, pause it or stop it |
 
-In Arabic: «ابدأ Power of 7»، «عندنا فكرة»، «ندرس الفكرة»، «مين ممكن يساعدنا»، «اعزم حد»، «نتفق على الملكية»، «أسبوعي»، «حضّر الجلسة»، «خريطة الفريق»، «مين يشتغل على إيه»، «المشروع وصل فين».
+In Arabic: «ابدأ Power of 7»، «عندنا فكرة»، «ندرس الفكرة»، «مين ممكن يساعدنا»، «اعزم حد»، «نتفق على الملكية»، «أسبوعي»، «حضّر الجلسة»، «صفحة الفريق»، «اعمل مستودع للفريق»، «أنا شاركت إيه»، «مين يشتغل على إيه»، «المشروع وصل فين».
+
+## Your computer and the team
+
+| On your computer | In the team repository |
+|---|---|
+| Everything you write with Claude, in a folder called `only-mine` | Only the texts you said yes to, one by one |
+| Only you read it | Every member reads it |
+
+The chats themselves stay in your own Claude account.
+
+When there are two of you, neither can see what the other found. A **private GitHub repository**, an online folder only invited people can open, is the layer in the middle: one place for ideas, promises and decisions, who added what, and the same page for everyone. It costs a free account and about 10 minutes. Claude explains this after your profile, and helps you make it now or later. It is always a new, private one, never this public page.
+
+Before anything goes there, Claude shows you the exact text and waits for your yes. A yes covers that text only. GitHub keeps old versions, so members can still open something you delete later.
 
 ## Bringing someone in
 
@@ -62,17 +79,17 @@ Do these in order. **Do not give anyone access to your records before the last s
 3. **Try one small task together,** for a week or two. Skip this with someone you already work with.
 4. **Welcome them as a member.** Write "Make our start page". Claude gives you a page that tells them what to install and what to say, and you send it with the five `.skill` files, by email or in a chat, like any other file.
 
-Two people can send each other files. When that becomes a nuisance, set up a [shared space](GUIDE.md#a-shared-space).
+Make the [team repository](GUIDE.md#the-team-repository) before this step. Until you have one, you can send each other files.
 
 ## What you can count on
 
-- **Private until shared.** What you tell Claude is only for you until you choose to share it. Claude asks.
+- **Private until shared.** What you write is saved on your computer first. The team sees it only after your yes to that exact text.
 - **No scores.** Nobody is ranked: not people who might join, not members.
 - **Always a next step,** with the reason, the cost and how sure it is.
 - **The right model.** Claude says when a step deserves a stronger model. You switch it yourself, next to the send button.
 - **Any size.** One person can start. 7 is a direction, not a requirement.
 
-More in the [guide](GUIDE.md): a shared space, starting another team, changing how the skills work, reviewing someone you do not know, and what is recorded.
+More in the [guide](GUIDE.md): the team repository, starting another team, changing how the skills work, reviewing someone you do not know, and what is recorded.
 
 ## License
 

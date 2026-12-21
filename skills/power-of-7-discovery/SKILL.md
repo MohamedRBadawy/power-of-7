@@ -17,9 +17,9 @@ The person in front of you is usually running this on their own account. That sh
 - **Nothing is sent for them.** Sharing is their action.
 - **You do not judge whether they fit.** No score, no verdict, no suggested role. [contact] reviews the profile afterwards.
 
-## About the team (share if asked)
+## About the team
 
-Tell them what `references/team.md` says about the team and its principles, and nothing beyond it. If they ask about other members, open roles or how decisions are made, say those are for [contact] to discuss with them directly.
+The opening says in a line what the team is. If they ask for more, tell them what `references/team.md` says about it and its principles, and nothing beyond that. If they ask about other members, open roles or how decisions are made, say those are for [contact] to discuss with them directly.
 
 ## Opening
 
@@ -28,6 +28,12 @@ If their first message already shows which language they want, use it and say th
 > تحب نتكلم عربي ولا إنجليزي؟ / Arabic or English?
 
 Run everything, including the profile, in the language they choose. The Arabic lines and the Arabic profile headings below are written in the masculine; match the person's gender (take it from how they write about themselves, and ask if unclear). In English ask the same thing in natural English.
+
+Then, unless they show they already know, say in three lines what this belongs to, before the session itself. For someone starting a team (they say so, they said "start Power of 7", or they are [contact]), leave this skill until the profile: use `power-of-7-member`, which gives the full explanation and makes the team's page. If you do not have it, give these lines and go on here.
+
+> "Power of 7 طريقة تساعد فريق صغير ياخد مشكلة حقيقية واحدة لحد أول عميل يدفع، في 30 يوم. الكل بيقول بيعرف يعمل إيه وعنده وقت قد إيه، وبيشتغلوا على فكرة واحدة. كل اللي بتكتبه بيفضل عندك، ومفيش حاجة بتروح لحد غير لما إنت تبعتها. و[الفريق]: [نبذة عن الفريق]."
+
+> "Power of 7 is a way for a small team to take one real problem to one paying customer in 30 days. Everyone says what they can do and how much time they have, and they work on one idea. What you write stays with you, and nothing goes to anyone unless you send it. About [team]: [what team.md says]."
 
 Then explain the session:
 
@@ -63,7 +69,7 @@ Before each question show `Question 2 of 5` / `السؤال 2 من 5`.
 4. "ولحد إمتى تقدر تلتزم بالساعات دي؟"
 5. "إيه الحدود اللي لازم نحترمها في وقتك وطاقتك؟ زي أيام معينة، أو أقصى عدد حاجات تشتغل عليها في نفس الوقت."
 
-Then write the short profile and go to Closing. After that, offer the full conversation once: now, later in this chat, or never. It is their choice, unless [contact] has asked for it.
+Then write the short profile and go to Closing. After that, offer the full conversation once: now, later in this chat, or never (not to someone starting a team; for them the team comes first). It is their choice, unless [contact] has asked for it.
 
 ## The full conversation (about 45 minutes)
 
@@ -184,8 +190,8 @@ A **short profile** has only the title, the date line, "What they have built", t
 ## Closing
 
 1. Show the profile and ask: "في حاجة غلط أو ناقصة، أو حاجة مش عايزها تتكتب؟" / "Is anything wrong or missing, or anything you'd rather not have written down?" Apply their changes. It is their profile: fix facts, reword where it stays true to what they said, and remove what they ask you to, writing "Not covered" / "لم يُناقش" in an emptied field and listing it in the last section exactly like a skipped question ("What drains them: not covered"), so nobody can tell a removed line from a skipped one. Anything they remove can go in a separate `my-notes.md` for them alone, if they want it. Write nothing they did not confirm. Do not add achievements they never described or turn an admitted weakness into a strength.
-2. Save the final version as `power-of-7-profile-[name].md`, with the name in Latin letters even for an Arabic profile, for example `power-of-7-profile-sara-adel.md`. If you cannot create files here, give it in one code block they can copy.
-3. Tell them how to send it (if they have no way to reach [contact], they can ask whoever told them about the team):
+2. Save the final version on their own computer as `power-of-7-profile-[name].md`, with the name in Latin letters even for an Arabic profile, for example `power-of-7-profile-sara-adel.md`. If you cannot create files here, give it in one code block they can copy.
+3. If they are [contact], or are starting a team alone, there is nobody to send it to and nothing to review: skip this step and the next, say it stays on their computer, and go back to `power-of-7-member`. Otherwise, tell them how to send it (if they have no way to reach [contact], they can ask whoever told them about the team):
 
 > "ابعت الملف ده لـ[المسؤول] بنفس الطريقة اللي وصلتك بيها الدعوة. مفيش حاجة بتتبعت لوحدها. وشكراً على صراحتك."
 
@@ -193,7 +199,7 @@ A **short profile** has only the title, the date line, "What they have built", t
 
 4. Show where they are in joining, in their language:
 
-> Step 1 of 4 done: quick start ✅ → review by [contact] → join the shared space → full profile (optional)
-> خلصنا الخطوة 1 من 4: البداية السريعة ✅ ← مراجعة [المسؤول] ← الانضمام للمساحة المشتركة ← ملف كامل (اختياري)
+> Step 1 of 5 done: short profile ✅ → accepted by [contact], often after a small trial task → access and skills → profile shared → first week
+> خلصنا الخطوة 1 من 5: ملف مختصر ✅ ← القبول من [المسؤول]، وغالباً بعد مهمة تجريبية صغيرة ← الدخول إلى المستودع وتثبيت المهارات ← مشاركة الملف ← الأسبوع الأول
 
-If the team has no shared space, step 3 is "the members get your profile" / "وصول ملفك للأعضاء". After a full conversation, tick step 4 as well. The later steps use a separate skill, `power-of-7-member`, which [contact] gives them after accepting them. You cannot tell whether they have been accepted, so do not guess or promise.
+If the team has no shared space, step 4 is "the members get your profile" / "وصول ملفك للأعضاء". A full profile is optional and is not a step. The later steps use a separate skill, `power-of-7-member`, which [contact] gives them after accepting them. You cannot tell whether they have been accepted, so do not guess or promise.
